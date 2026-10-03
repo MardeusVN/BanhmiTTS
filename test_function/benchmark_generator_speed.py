@@ -56,9 +56,7 @@ GENERATOR_CONFIG = dict(
 
 def build_generator(kind: str) -> torch.nn.Module:
     if kind == "hifigan":
-        return Generator(initial_channel=INTER_CHANNELS, use_snake=False, **GENERATOR_CONFIG)
-    if kind == "hifigan_snake":
-        return Generator(initial_channel=INTER_CHANNELS, use_snake=True, **GENERATOR_CONFIG)
+        return Generator(initial_channel=INTER_CHANNELS, **GENERATOR_CONFIG)
     if kind == "bigvgan":
         return BigVGANGenerator(initial_channel=INTER_CHANNELS, **GENERATOR_CONFIG)
     if kind == "bigvgan_lite":
@@ -117,7 +115,7 @@ def main() -> None:
     print(f"torch.get_num_threads() = {torch.get_num_threads()} (CPU-only run)\n")
 
     rows = []
-    for kind in ("hifigan", "hifigan_snake", "bigvgan", "bigvgan_lite", "vocos"):
+    for kind in ("hifigan", "bigvgan", "bigvgan_lite", "vocos"):
         model = build_generator(kind)
         n_params = sum(p.numel() for p in model.parameters())
 

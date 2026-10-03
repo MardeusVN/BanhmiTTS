@@ -1,16 +1,16 @@
 # Same TextEncoder/PosteriorEncoder/Flow/DurationPredictor width as
-# banhmiv1.yaml (full VITS2 recipe: transformer-in-flow coupling + duration
-# discriminator + noise-scaled MAS, always on, no toggle) -- the only
-# difference is the Generator/discriminator pair: Vocos (ConvNeXt backbone
-# + ISTFT head, banhmi_train/Vocos/) instead of the HiFi-GAN-family
+# configs/default.yaml (full VITS2 recipe: transformer-in-flow coupling +
+# duration discriminator + noise-scaled MAS, always on, no toggle) -- the
+# only difference is the Generator/discriminator pair: Vocos (ConvNeXt
+# backbone + ISTFT head, banhmi_train/Vocos/) instead of the HiFi-GAN-family
 # Generator + MPD/MRD. Benchmarked in test_function/ as both faster
 # (~3x Generator fwd+bwd, ~41% lighter discriminator D-step) and lower
-# loss_mel than banhmiv1.yaml's use_snake+use_mrd recipe -- see
+# loss_mel than the HiFi-GAN + SnakeBeta + MRD recipe -- see
 # conversation/commit history for the actual numbers, not re-derived here.
 #
-# use_vocos overrides use_snake/use_mrd/resblock/upsample_* entirely (all
-# omitted below -- VocosGenerator has no Snake/LeakyReLU choice and never
-# upsamples via ConvTranspose1d, so those keys would be silently unused).
+# use_vocos overrides resblock/upsample_* entirely (all omitted below --
+# VocosGenerator has no Snake/LeakyReLU choice and never upsamples via
+# ConvTranspose1d, so those keys would be silently unused).
 #
 # Usage:
 #   python -m banhmi_train.train --dataset-dir <dir> --config configs/banhmi_vocos.yaml --batch-size <N> ...
@@ -26,8 +26,7 @@ p_dropout: 0.1
 
 # Vocos Generator + Vocos's own discriminators (5-branch MPD without
 # DiscriminatorS + DAC-style multi-band MultiResolutionDiscriminator),
-# always paired together -- not optional the way use_mrd is for the
-# HiFi-GAN-family recipe. dim/intermediate_dim/num_layers match the
+# always paired together. dim/intermediate_dim/num_layers match the
 # released Vocos 24kHz checkpoint's own config (~13.9M Generator params).
 use_vocos: true
 vocos_dim: 512

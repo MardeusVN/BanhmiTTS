@@ -30,9 +30,8 @@ def spectrogram_torch(
 
     # cuFFT (what torch.stft dispatches to on CUDA) rejects bf16/fp16 tensors
     # outright ("cuFFT doesn't support tensor of type: BFloat16"), so under
-    # bf16-mixed precision (this project's own intended training mode -- see
-    # configs/banhmiv1.yaml's precision: bf16-mixed) this crashes unless the
-    # STFT itself runs in fp32. Autocast disabled + explicit .float() forces
+    # bf16 mixed precision (this project's training mode, --precision bf16)
+    # this crashes unless the STFT itself runs in fp32. Autocast disabled + explicit .float() forces
     # that regardless of the ambient precision context; the magnitude output
     # then upcasts whatever downstream op consumes it back to bf16 as normal.
     with torch.autocast(device_type=y.device.type, enabled=False):

@@ -56,7 +56,6 @@ class SynthesizerTrn(nn.Module):
         flow_kernel_size: int = 5,
         flow_dilation_rate: int = 1,
         flow_n_flows: int = 4,
-        use_snake: bool = False,
         # Per-stage expansion ratio for resblock="mb" (ResBlockInverted) --
         # see Generator's own docstring/comment for why this needs to vary
         # by stage: T grows 8x/8x/4x across the 3 upsample stages while
@@ -66,8 +65,8 @@ class SynthesizerTrn(nn.Module):
         mb_expansion: typing.Union[int, typing.Tuple[int, ...]] = 6,
         # Vocos Generator (ConvNeXt backbone + ISTFT head -- see
         # banhmi_train/Vocos/generator.py) instead of the HiFi-GAN-family
-        # Generator above -- mutually exclusive with use_snake/resblock/
-        # upsample_* (all silently unused in this branch, kept as required
+        # Generator above -- mutually exclusive with resblock/upsample_*
+        # (all silently unused in this branch, kept as required
         # args above only because VitsModel always computes/passes them).
         # vocos_n_fft/vocos_hop_length must match the training pipeline's
         # own filter_length/hop_length (VitsModel's hparams) -- the ISTFT
@@ -113,7 +112,6 @@ class SynthesizerTrn(nn.Module):
                 upsample_initial_channel,
                 upsample_kernel_sizes,
                 gin_channels=gin_channels,
-                use_snake=use_snake,
                 mb_expansion=mb_expansion,
             )
         self.enc_q = PosteriorEncoder(

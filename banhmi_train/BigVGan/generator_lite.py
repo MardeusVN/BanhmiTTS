@@ -9,13 +9,11 @@ before/after a strided `ConvTranspose1d`. That's where Snake's new
 high-frequency content actually risks aliasing against a *changing* sample
 rate. The resblocks (18 of the 22 activation calls in `generator.py`'s
 medium config) run entirely within one fixed resolution and reuse
-`use_snake=True`'s plain SnakeBeta (`vits.utils.resblocks.ResBlock1`/
-`ResBlock2` -- the exact resblocks the currently-running training job
-already uses), no anti-aliasing wrapper.
+`vits.utils.resblocks.ResBlock1`/`ResBlock2` with their default plain
+SnakeBeta, no anti-aliasing wrapper.
 
-Benchmark this against `generator.py` (full AMP) and `vits/modules/
-generator.py` (`use_snake=True`, no AMP at all) before trusting it's a good
-trade -- reduced AMP coverage is a real design choice, not free.
+Benchmark this against `generator.py` (full AMP) before trusting it's a
+good trade -- reduced AMP coverage is a real design choice, not free.
 """
 import typing
 

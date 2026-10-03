@@ -159,7 +159,7 @@ def main() -> None:
 
     results = [
         run_one(kind, spec, y, y_mel_target, args.steps, args.log_every, args.out_dir)
-        for kind in ("hifigan", "hifigan_snake", "bigvgan", "bigvgan_lite", "vocos")
+        for kind in ("hifigan", "bigvgan", "bigvgan_lite", "vocos")
     ]
 
     print("\n=== Summary: adversarial training (lower loss_mel = better) ===")

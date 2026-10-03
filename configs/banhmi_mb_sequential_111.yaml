@@ -43,11 +43,9 @@ upsample_rates: [8, 8, 4]
 upsample_initial_channel: 256
 upsample_kernel_sizes: [16, 16, 8]
 
-# ResBlockInverted uses SnakeBeta internally regardless of this flag (see
-# its own constructor), but pre_up_snakes/final_snake elsewhere in Generator
-# only use SnakeBeta when this is true -- must be true here to match the
-# validated overfit-test config, which used SnakeBeta throughout.
-use_snake: true
+# SnakeBeta activations (throughout the Generator) and the MRD discriminator
+# come with the inverted-residual resblock automatically -- see
+# INVERTED_RESBLOCKS in banhmi_train/vits/modules/generator.py.
 
 # Flow (ResidualCouplingBlock) -- always VITS2-style transformer-in-flow,
 # no plain-WN-flow toggle exists anymore.
@@ -65,6 +63,3 @@ mas_noise_scale_decay: 0.000002
 posterior_encoder_kernel_size: 5
 posterior_encoder_dilation_rate: 1
 posterior_encoder_layers: 16
-
-# MRD -- ON, same precedent as configs/banhmi_mbconv.yaml / banhmi_mrf.yaml.
-use_mrd: true

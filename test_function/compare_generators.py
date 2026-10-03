@@ -413,9 +413,7 @@ class _HiFiGANInvertedMRF(torch.nn.Module):
 
 def build_generator(kind: str, spec_channels: int) -> torch.nn.Module:
     if kind == "hifigan":
-        return Generator(initial_channel=spec_channels, use_snake=False, **GENERATOR_CONFIG)
-    if kind == "hifigan_snake":
-        return Generator(initial_channel=spec_channels, use_snake=True, **GENERATOR_CONFIG)
+        return Generator(initial_channel=spec_channels, **GENERATOR_CONFIG)
     if kind == "bigvgan":
         return BigVGANGenerator(initial_channel=spec_channels, **GENERATOR_CONFIG)
     if kind == "bigvgan_lite":
@@ -839,7 +837,7 @@ def main() -> None:
     save_wav(args.out_dir / "original.wav", y)
 
     kinds = tuple(args.kinds.split(",")) if args.kinds else (
-        "hifigan", "hifigan_snake", "bigvgan", "bigvgan_lite", "vocos",
+        "hifigan", "bigvgan", "bigvgan_lite", "vocos",
     )
     results = [
         run_one(kind, spec, y_mel_target, args.steps, args.log_every, args.out_dir, cos_gt, sin_gt, args.lambda_phi, args.lr)

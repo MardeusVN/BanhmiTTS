@@ -25,8 +25,7 @@ class LayerNorm(nn.Module):
 class LeakyReLUActivation(nn.Module):
     """Vanilla HiFi-GAN/VITS activation (no Snake at all), matching the
     signature of SnakeBeta so it can be used as a drop-in `activation_cls`
-    -- this is what plain Piper/EdgeTTS's `use_snake=False` path uses
-    instead of the Snake variant.
+    -- used by the Generator with the HiFi-GAN resblocks ("1"/"2").
     """
 
     _SLOPE = 0.1
@@ -45,7 +44,8 @@ class SnakeBeta(nn.Module):
     reused for both roles.
 
     Not present in EdgeTTS (which uses plain Snake1d) -- this is a
-    BanhmiTTS-only addition, opt-in via `use_snake`.
+    BanhmiTTS-only addition, used by the Generator with the
+    inverted-residual resblocks ("mb"/"mrf").
     """
 
     # Bounds alpha/beta to [_min, _max] instead of BigVGAN's usual

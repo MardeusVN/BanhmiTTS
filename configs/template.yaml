@@ -35,11 +35,8 @@
                                           # Piper-community-validated departure from the
                                           # academic baseline. No published config goes lower.
 # upsample_kernel_sizes: [16, 16, 8]
-# use_snake: false                       # SnakeBeta activation (BigVGAN-style) -- BanhmiTTS's
-                                          # own novelty layered on top of the VITS2 baseline
-                                          # below. Code default is off (plain LeakyReLU, vanilla
-                                          # Piper baseline); configs/banhmi.yaml turns this on
-                                          # explicitly for this project's actual training runs.
+# (Activation and MRD follow the resblock type: "1"/"2" -> LeakyReLU, no MRD;
+#  "mb"/"mrf" -> SnakeBeta + MRD. Not separately configurable.)
 
 # Flow (ResidualCouplingBlock) -- part of the exported model. Always
 # VITS2-style transformer-in-flow coupling; no plain-WN-flow toggle exists
@@ -64,11 +61,6 @@
                                   # matches EdgeTTS/vanilla Piper's own hardcoded value
 # posterior_encoder_kernel_size: 5
 # posterior_encoder_dilation_rate: 1
-# use_mrd: false                 # UnivNet-style multi-resolution STFT discriminator --
-                                  # BigVGAN-style novelty, pairs with use_snake above.
-                                  # Code default off, banhmi.yaml turns it on explicitly.
-                                  # The duration discriminator (VITS2 baseline) is always
-                                  # active now -- no toggle exists anymore.
 
 # ------------------------------------------------------------------------
 # Pure data-loading / bookkeeping -- zero effect on model quality

@@ -10,10 +10,9 @@
 # (transformer-in-flow coupling + duration discriminator + noise-scaled MAS)
 # is baked permanently into the architecture -- not a toggle, always on --
 # since the project builds on VITS2 rather than replicating EdgeTTS's
-# opt-in --use-vits2. BigVGAN-style novelty (SnakeBeta activation + MRD
-# discriminator) is deliberately OFF here -- it's this project's own
-# addition on top of the VITS2 baseline, opt-in via configs/banhmi.yaml,
-# not baked into the default.
+# opt-in --use-vits2. With the HiFi-GAN resblock "2" below, the Generator
+# uses LeakyReLU and training uses MPD only (no MRD) -- that pairing is
+# fixed by the resblock type, not a separate setting.
 #
 # Usage:
 #   python -m banhmi_train.train --dataset-dir <dir> --config configs/default.yaml --batch-size <N> ...
@@ -35,11 +34,6 @@ upsample_rates: [8, 8, 4]
 upsample_initial_channel: 256
 upsample_kernel_sizes: [16, 16, 8]
 
-# BigVGAN-style novelty -- off by default here (this project's own addition
-# on top of VITS2, not part of the baseline). Generator activation is plain
-# LeakyReLU when false, SnakeBeta when true.
-use_snake: false
-
 # Flow (ResidualCouplingBlock) -- always VITS2-style transformer-in-flow,
 # no plain-WN-flow toggle exists anymore.
 flow_kernel_size: 5
@@ -56,8 +50,3 @@ mas_noise_scale_decay: 0.000002
 posterior_encoder_kernel_size: 5
 posterior_encoder_dilation_rate: 1
 posterior_encoder_layers: 16
-
-# MRD -- pairs with use_snake as part of the BigVGAN-novelty bundle, off by
-# default. The duration discriminator (VITS2 baseline) is always active,
-# no toggle exists anymore.
-use_mrd: false

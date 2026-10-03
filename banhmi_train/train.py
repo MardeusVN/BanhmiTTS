@@ -15,7 +15,7 @@ Usage:
     # catch-all accepts them by name.
     python -m banhmi_train.train \
         --dataset-dir training_output/ljspeech/medium \
-        --config configs/banhmi.yaml \
+        --config configs/banhmi_mb_sequential_111.yaml \
         --batch-size 16 --accelerator gpu --devices 1
 """
 import argparse
@@ -50,18 +50,6 @@ def main() -> None:
     parser.add_argument(
         "--config", type=Path,
         help="YAML file of parameter overrides, applied on top of --quality and every other flag",
-    )
-    parser.add_argument(
-        "--use-bigvgan", action=argparse.BooleanOptionalAction, default=None,
-        help=(
-            "Bundle the BigVGAN paper's own recipe (SnakeBeta activation + MPD + MRD) as one "
-            "switch -- equivalent to --use-snake --use-mrd together (matches EdgeTTS's own "
-            "--use-bigvgan). --no-use-bigvgan gives the vanilla-Piper baseline: plain LeakyReLU "
-            "(no Snake) + MPD only, no MRD. Leave unset to control them individually. CLI-only: "
-            "this bundling logic lives in this file's main(), not in VitsModel, so "
-            "`use_bigvgan: true` inside a --config YAML has no effect -- set use_snake/use_mrd "
-            "there instead."
-        ),
     )
     Trainer.add_argparse_args(parser)
     VitsModel.add_model_specific_args(parser)
@@ -174,10 +162,6 @@ def main() -> None:
         dict_args["upsample_rates"] = (8, 8, 2, 2)
         dict_args["upsample_initial_channel"] = 512
         dict_args["upsample_kernel_sizes"] = (16, 16, 4, 4)
-
-    if args.use_bigvgan is not None:
-        dict_args["use_snake"] = args.use_bigvgan
-        dict_args["use_mrd"] = args.use_bigvgan
 
     if args.config is not None:
         with open(args.config, "r", encoding="utf-8") as config_yaml_file:

@@ -34,6 +34,7 @@ from .length_bucket_sampler import LengthBucketBatchSampler
 from .losses import discriminator_loss, feature_loss, generator_loss, kl_loss
 from .modules.discriminators import MultiPeriodDiscriminator, MultiResolutionDiscriminator
 from .modules.duration_discriminator import DurationDiscriminator
+from .modules.generator import INVERTED_RESBLOCKS
 from .modules.synthesizer import SynthesizerTrn
 from .utils.commons import slice_segments
 
@@ -109,27 +110,11 @@ class VitsModel(pl.LightningModule):
         flow_n_flows: int = 4,
         mas_noise_scale_initial: float = 0.01,
         mas_noise_scale_decay: float = 2e-6,
-        # SnakeBeta activation + MRD (BigVGAN-style, bundled together via
-        # --use-bigvgan/`use_bigvgan` in train.py) is BanhmiTTS's own
-        # novelty on top of the VITS2 baseline above -- opt-in (off by
-        # default at this code level), not baked into the default like the
-        # VITS2 pieces above. configs/banhmi.yaml turns it on explicitly for
-        # this project's actual training runs. Part of the exported model.
-        use_snake: bool = False,
-        # Discriminators are training-only (never exported), so this only
-        # trades off training speed/memory against how much adversarial
-        # signal the generator gets -- same category as PosteriorEncoder.
-        # Pairs with use_snake as part of the BigVGAN-novelty bundle -- off
-        # by default here for the same reason.
-        use_mrd: bool = False,
         # Vocos Generator (ConvNeXt backbone + ISTFT head, no time-domain
         # upsampling -- banhmi_train/Vocos/) + Vocos's own discriminators
         # (5-branch MPD without DiscriminatorS + DAC-style multi-band MRD)
-        # instead of everything above -- overrides use_snake (not
-        # applicable, VocosGenerator has no activation choice) and use_mrd
-        # (Vocos's own MRD is always paired, not optional, when this is
-        # set). Benchmarked faster AND lower loss_mel than --use-snake
-        # --use-mrd in test_function/ -- see configs/banhmi_vocos.yaml.
+        # instead of the HiFi-GAN-family Generator/discriminators -- see
+        # configs/banhmi_vocos.yaml.
         # vocos_n_fft/vocos_hop_length aren't separate knobs here: the
         # ISTFT head is built from this model's own filter_length/
         # hop_length below, since it must match the rest of the mel/spec
@@ -145,8 +130,8 @@ class VitsModel(pl.LightningModule):
         # is 1.0, but the actual released 24kHz checkpoint's config
         # (configs/vocos.yaml) overrides it to 0.1, which is what produced
         # their published results, so that's the default here too. Only
-        # applied when use_vocos=True -- the existing use_mrd bundle's
-        # equal-weight sum is this project's own original design, untouched.
+        # applied when use_vocos=True -- the HiFi-GAN-family MRD keeps its
+        # original equal-weight sum.
         vocos_mrd_loss_coeff: float = 0.1,
         # training
         dataset: Optional[List[Union[str, Path]]] = None,
@@ -203,7 +188,6 @@ class VitsModel(pl.LightningModule):
             flow_kernel_size=self.hparams.flow_kernel_size,
             flow_dilation_rate=self.hparams.flow_dilation_rate,
             flow_n_flows=self.hparams.flow_n_flows,
-            use_snake=self.hparams.use_snake,
             use_vocos=self.hparams.use_vocos,
             vocos_n_fft=self.hparams.filter_length,
             vocos_hop_length=self.hparams.hop_length,
@@ -219,7 +203,7 @@ class VitsModel(pl.LightningModule):
             self.model_d = MultiPeriodDiscriminator(use_spectral_norm=self.hparams.use_spectral_norm)
             self.model_d_mrd = (
                 MultiResolutionDiscriminator(use_spectral_norm=self.hparams.use_spectral_norm)
-                if self.hparams.use_mrd
+                if self.hparams.resblock in INVERTED_RESBLOCKS
                 else None
             )
         self.model_d_dur = DurationDiscriminator(
@@ -591,8 +575,8 @@ class VitsModel(pl.LightningModule):
                 loss_gen_mrd, _ = gen_loss_fn(y_d_hat_g_mrd)
                 # Only Vocos's own recipe down-weights MRD's contribution
                 # (vocos/experiment.py: loss_gen_mp + mrd_loss_coeff *
-                # loss_gen_mrd) -- the project's own use_mrd bundle keeps
-                # its original equal-weight sum (coeff=1.0).
+                # loss_gen_mrd) -- the HiFi-GAN-family MRD keeps its
+                # original equal-weight sum (coeff=1.0).
                 mrd_coeff = self.hparams.vocos_mrd_loss_coeff if self.hparams.use_vocos else 1.0
                 loss_gen_all = loss_gen_all + mrd_coeff * (loss_gen_mrd + loss_fm_mrd)
                 self.log("loss_gen_mrd", loss_gen_mrd)
@@ -789,16 +773,8 @@ class VitsModel(pl.LightningModule):
         parser.add_argument("--mas-noise-scale-initial", type=float, default=0.01)
         parser.add_argument("--mas-noise-scale-decay", type=float, default=2e-6)
         parser.add_argument(
-            "--use-snake", action=argparse.BooleanOptionalAction, default=False,
-            help="SnakeBeta activation (BigVGAN) in the Generator instead of plain LeakyReLU -- BanhmiTTS's own novelty on top of the VITS2 baseline, off by default here (configs/banhmi.yaml turns it on explicitly). --use-snake for the BigVGAN recipe, default is the vanilla-Piper LeakyReLU baseline",
-        )
-        parser.add_argument(
-            "--use-mrd", action=argparse.BooleanOptionalAction, default=False,
-            help="UnivNet-style multi-resolution STFT discriminator -- pairs with --use-snake as part of the BigVGAN-novelty bundle, off by default here (configs/banhmi.yaml turns it on explicitly). Training-only, no effect on the exported model",
-        )
-        parser.add_argument(
             "--use-vocos", action=argparse.BooleanOptionalAction, default=False,
-            help="Vocos Generator (ConvNeXt backbone + ISTFT head, no time-domain upsampling) + Vocos's own discriminators (5-branch MPD, no DiscriminatorS + DAC-style multi-band MRD) instead of the HiFi-GAN-family Generator/discriminators. Overrides --use-snake (not applicable) and --use-mrd (Vocos's own MRD is always on, not optional, when this is set) -- see configs/banhmi_vocos.yaml",
+            help="Vocos Generator (ConvNeXt backbone + ISTFT head, no time-domain upsampling) + Vocos's own discriminators (5-branch MPD, no DiscriminatorS + DAC-style multi-band MRD) instead of the HiFi-GAN-family Generator/discriminators -- see configs/banhmi_vocos.yaml",
         )
         parser.add_argument("--vocos-dim", type=int, default=512, help="Vocos ConvNeXt backbone width, only used with --use-vocos")
         parser.add_argument("--vocos-intermediate-dim", type=int, default=1536, help="Vocos ConvNeXt block MLP width, only used with --use-vocos")

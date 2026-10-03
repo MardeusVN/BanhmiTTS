@@ -30,8 +30,7 @@ p_dropout: 0.1
 
 # Vocos Generator + Vocos's own discriminators (5-branch MPD without
 # DiscriminatorS + DAC-style multi-band MultiResolutionDiscriminator),
-# always paired together -- not optional the way use_mrd is for the
-# HiFi-GAN-family recipe. dim/intermediate_dim/num_layers match the
+# always paired together. dim/intermediate_dim/num_layers match the
 # released Vocos 24kHz checkpoint's own config (~13.9M Generator params).
 use_vocos: true
 vocos_dim: 512

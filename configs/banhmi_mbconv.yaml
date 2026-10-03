@@ -49,11 +49,9 @@ upsample_rates: [8, 8, 4]
 upsample_initial_channel: 256
 upsample_kernel_sizes: [16, 16, 8]
 
-# ResBlockInverted uses SnakeBeta internally regardless of this flag (see
-# its own constructor), but pre_up_snakes/final_snake elsewhere in Generator
-# only use SnakeBeta when this is true -- must be true here to match the
-# validated overfit-test config, which used SnakeBeta throughout.
-use_snake: true
+# SnakeBeta activations (throughout the Generator) and the MRD discriminator
+# come with the inverted-residual resblock automatically -- see
+# INVERTED_RESBLOCKS in banhmi_train/vits/modules/generator.py.
 
 # Flow (ResidualCouplingBlock) -- always VITS2-style transformer-in-flow,
 # no plain-WN-flow toggle exists anymore.
@@ -71,16 +69,3 @@ mas_noise_scale_decay: 0.000002
 posterior_encoder_kernel_size: 5
 posterior_encoder_dilation_rate: 1
 posterior_encoder_layers: 16
-
-# MRD -- ON. Originally left off here to match configs/default.yaml and
-# isolate the generator-architecture change as the only variable vs the
-# "hifigan" baseline overfit-tests -- but that "MRD is independent of this
-# novelty" assumption was never itself tested (unlike expansion/kernel/
-# blocks_per_stage/zero-init, all validated by overfit-test before this file
-# existed). EdgeTTS's Config H (this project's own established precedent for
-# "HiFi-GAN + Snake done well") bundles Snake with MRD rather than testing
-# them apart, so enabling both together here matches that precedent instead
-# of guessing they're separable. mrd_coeff for this non-Vocos path is
-# banhmi_train/vits/training.py's own default (1.0, equal-weight sum with
-# the MPD losses) -- no override needed here.
-use_mrd: true

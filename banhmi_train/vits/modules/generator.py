@@ -1,9 +1,8 @@
 """HiFi-GAN-style vocoder decoder: upsamples the flow's latent sequence
 (one vector per output frame) directly to a raw waveform via transposed
-convolutions + residual dilated-conv blocks. `use_snake` selects between
-plain LeakyReLU (this class's default -- the vanilla-Piper baseline) and
-BigVGAN's SnakeBeta activation, which is BanhmiTTS's own opt-in novelty
-on top.
+convolutions + residual blocks. The activation follows the resblock type:
+LeakyReLU for the HiFi-GAN resblocks ("1"/"2"), SnakeBeta for the
+inverted-residual ones ("mb"/"mrf").
 """
 import typing
 
@@ -15,6 +14,12 @@ from torch.nn.utils import remove_weight_norm, weight_norm
 from ..utils.commons import init_weights
 from ..utils.normalization import LeakyReLUActivation, SnakeBeta
 from ..utils.resblocks import ResBlock1, ResBlock2, ResBlockInverted
+
+# The inverted-residual resblocks were designed and trained as one bundle
+# with SnakeBeta activations and the MRD discriminator (see VitsModel); the
+# HiFi-GAN resblocks use LeakyReLU and no MRD. Every released checkpoint
+# follows this pairing, so it is fixed here rather than exposed as flags.
+INVERTED_RESBLOCKS = ("mb", "mrf")
 
 
 class Generator(nn.Module):
@@ -28,7 +33,6 @@ class Generator(nn.Module):
         upsample_initial_channel: int,
         upsample_kernel_sizes: typing.Tuple[int, ...],
         gin_channels: int = 0,
-        use_snake: bool = False,
         mb_expansion: typing.Union[int, typing.Tuple[int, ...]] = 6,
         mb_kernel_size: int = 3,
         mb_blocks_per_stage: int = 2,
@@ -49,8 +53,7 @@ class Generator(nn.Module):
         self.resblock_mode = resblock
         self.num_kernels = len(resblock_kernel_sizes)
         self.conv_pre = Conv1d(initial_channel, upsample_initial_channel, 7, 1, padding=3)
-        # Matches plain Piper/EdgeTTS's use_snake=False path: no Snake at all.
-        activation_cls = SnakeBeta if use_snake else LeakyReLUActivation
+        activation_cls = SnakeBeta if resblock in INVERTED_RESBLOCKS else LeakyReLUActivation
 
         self.ups = nn.ModuleList()
         self.pre_up_snakes = nn.ModuleList()
