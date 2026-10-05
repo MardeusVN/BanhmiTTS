@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "origin": "Project-specific workflow created for the author",
+  "skills": {
+    "evidence-audit": {
+      "SKILL.md": "d36a7fb852146310f91ad5a4593245fc0855b216f586be3fc7fdea43fdf7ab7a",
+      "agents/openai.yaml": "b4c0e17bd34619fe71c477d63efd03dd6f56c4f2e51e1fcd5f9e835d1b82a1cb",
+      "references/ledger.md": "626381c3850731677f0b13a36397f5f9b0b1b1ab548f24036e06a3a227a58c00",
+      "scripts/check_evidence.py": "8e76b60db3f5b537efd31b97240e75df9dc3bb628e5eb517203d816dd62cc20f"
+    },
+    "research-compact": {
+      "SKILL.md": "724c7d33a8ef5fde7a4cd19c648201631585a91c0b9d55af807af7568b3c65e3",
+      "agents/openai.yaml": "b4824728c164e286986fc8d0070412902c57b2dee44be8744d264d66aa27aac7",
+      "references/checkpoint.md": "09dabc8a3235184e5add3bd97954045ffc7249bf055be742e0bbb911075c2bc9",
+      "scripts/checkpoint.py": "33342cb977b444958c3bc26fe62c82dc47d5d4e84190c349854dc67c85d6ea3f"
+    },
+    "research-workflow": {
+      "SKILL.md": "ce6c48cb02f54b5941b83a40344bafb98d489d1baa040772585de3f389b055b2",
+      "agents/openai.yaml": "3249d70b126e32fd2c4b6a812aec7e6ebd5a882b9d7150f46d0067913d78f1e1"
+    }
+  }
+}

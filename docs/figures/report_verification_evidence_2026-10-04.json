@@ -1,0 +1,67 @@
+{
+  "piper_checkpoint": {
+    "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/piper/download/checkpoints/en_US-ljspeech-medium/lj-med_1000.ckpt",
+    "epoch": 999,
+    "global_step": 1114000,
+    "hparams": {
+      "batch_size": 22,
+      "validation_split": 0.05,
+      "num_test_examples": 0,
+      "max_phoneme_ids": 400,
+      "precision": 32,
+      "gpus": null,
+      "devices": "1",
+      "num_speakers": 1,
+      "resblock": "2",
+      "resblock_kernel_sizes": [
+        3,
+        5,
+        7
+      ],
+      "resblock_dilation_sizes": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "upsample_rates": [
+        8,
+        8,
+        4
+      ],
+      "upsample_kernel_sizes": [
+        16,
+        16,
+        8
+      ],
+      "upsample_initial_channel": 256,
+      "use_sdp": true
+    }
+  },
+  "lightning_global_step": [
+    {
+      "line": 86,
+      "context": "\n    @property\n    def global_step(self) -> int:\n        lightning_module = self.trainer.lightning_module\n        if lightning_module is None or lightning_module.automatic_optimization:\n            return self.batch_loop.optimizer_loop.optim_progress.optimizer_steps\n        return self.batch_loop.manual_loop.optim_step_progress.total.completed\n\n    @property\n    def _is_training_done(self) -> bool:\n        max_steps_reached = _is_max_limit_reached(self.global_step, self.max_steps)"
+    }
+  ],
+  "lightning_optimizer_progress": [
+    {
+      "line": 371,
+      "context": "\n        if not should_accumulate:\n            self.optim_progress.optimizer.step.increment_completed()\n\n    def _on_before_zero_grad(self, optimizer: torch.optim.Optimizer) -> None:"
+    },
+    {
+      "line": 395,
+      "context": "            \"optimizer_zero_grad\", self.trainer.current_epoch, batch_idx, optimizer, opt_idx\n        )\n        self.optim_progress.optimizer.zero_grad.increment_completed()\n\n    def _training_step(self, kwargs: OrderedDict) -> ClosureResult:"
+    }
+  ],
+  "method": "Read-only safe checkpoint metadata and installed Lightning source inspection; no model inference or training.",
+  "date": "2026-10-04"
+}

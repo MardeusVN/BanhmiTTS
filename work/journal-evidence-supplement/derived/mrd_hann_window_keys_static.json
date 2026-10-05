@@ -1,0 +1,42 @@
+{
+ "method": "zipfile read of data.pkl bytes + regex search for key strings; no unpickling",
+ "results": {
+  "baseline": {
+   "pickle_entry": "archive/data.pkl",
+   "pickle_bytes": 418386,
+   "mrd_hann_window_keys": [],
+   "n_mrd_keys": 0,
+   "any_mrd_key": false
+  },
+  "mrf": {
+   "pickle_entry": "archive/data.pkl",
+   "pickle_bytes": 474738,
+   "mrd_hann_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "n_mrd_keys": 82,
+   "any_mrd_key": true
+  },
+  "seq": {
+   "pickle_entry": "archive/data.pkl",
+   "pickle_bytes": 456895,
+   "mrd_hann_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "n_mrd_keys": 82,
+   "any_mrd_key": true
+  },
+  "piper": {
+   "pickle_entry": "archive/data.pkl",
+   "pickle_bytes": 361967,
+   "mrd_hann_window_keys": [],
+   "n_mrd_keys": 0,
+   "any_mrd_key": false
+  }
+ },
+ "note": "Regex matches were trimmed to the key name (trailing pickle opcode bytes removed). Presence of persistent buffers in the saved state means the Hann-window DiscriminatorR code was active when these checkpoints were written; with Lightning's default strict state restore, every 'Restored all states' resume of the same run implies the buffer also existed in the checkpoint being resumed."
+}

@@ -1,0 +1,42 @@
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+=== intra_op_num_threads=2 ===
+  Sentence (153 phonemes): it is of the first importance that the letter used
+    FP32                                  :    156.6ms (+/-9.9)  RTF=0.0348
+    INT8 flow+enc_p+dp (dec=FP32)         :    136.2ms (+/-8.8)  RTF=0.0330
+  Sentence (227 phonemes): notably as when numbers filled Newgate in anticipa
+    FP32                                  :    293.2ms (+/-12.9)  RTF=0.0396
+    INT8 flow+enc_p+dp (dec=FP32)         :    257.7ms (+/-14.8)  RTF=0.0383
+  Sentence (233 phonemes): a scaffold was erected in front of that prison for
+    FP32                                  :    262.5ms (+/-9.3)  RTF=0.0419
+    INT8 flow+enc_p+dp (dec=FP32)         :    235.5ms (+/-12.4)  RTF=0.0350
+  Sentence (147 phonemes): He had all the characteristics of the poisoner -- 
+    FP32                                  :    157.5ms (+/-6.6)  RTF=0.0375
+    INT8 flow+enc_p+dp (dec=FP32)         :    136.6ms (+/-6.8)  RTF=0.0306
+  Sentence (313 phonemes): Lieutenant Day of the Dallas police dusted this ca
+    FP32                                  :    363.3ms (+/-11.1)  RTF=0.0453
+    INT8 flow+enc_p+dp (dec=FP32)         :    338.4ms (+/-12.3)  RTF=0.0424
+  --- average speedup relative to FP32 ---
+    FP32                                  : 1.00x
+    INT8 flow+enc_p+dp (dec=FP32)         : 1.12x
+
+=== intra_op_num_threads=1 ===
+  Sentence (153 phonemes): it is of the first importance that the letter used
+    FP32                                  :    231.4ms (+/-14.0)  RTF=0.0515
+    INT8 flow+enc_p+dp (dec=FP32)         :    194.4ms (+/-14.7)  RTF=0.0472
+  Sentence (227 phonemes): notably as when numbers filled Newgate in anticipa
+    FP32                                  :    415.9ms (+/-16.0)  RTF=0.0561
+    INT8 flow+enc_p+dp (dec=FP32)         :    349.1ms (+/-14.3)  RTF=0.0519
+  Sentence (233 phonemes): a scaffold was erected in front of that prison for
+    FP32                                  :    377.8ms (+/-16.0)  RTF=0.0603
+    INT8 flow+enc_p+dp (dec=FP32)         :    320.8ms (+/-13.4)  RTF=0.0476
+  Sentence (147 phonemes): He had all the characteristics of the poisoner -- 
+    FP32                                  :    225.1ms (+/-9.0)  RTF=0.0536
+    INT8 flow+enc_p+dp (dec=FP32)         :    186.6ms (+/-9.2)  RTF=0.0418
+  Sentence (313 phonemes): Lieutenant Day of the Dallas police dusted this ca
+    FP32                                  :    507.0ms (+/-13.8)  RTF=0.0633
+    INT8 flow+enc_p+dp (dec=FP32)         :    447.5ms (+/-17.6)  RTF=0.0561
+  --- average speedup relative to FP32 ---
+    FP32                                  : 1.00x
+    INT8 flow+enc_p+dp (dec=FP32)         : 1.17x

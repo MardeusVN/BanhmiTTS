@@ -1,0 +1,139 @@
+accelerator: gpu
+accumulate_grad_batches: null
+amp_backend: native
+amp_level: null
+auto_lr_find: false
+auto_scale_batch_size: false
+auto_select_gpus: false
+batch_size: 16
+benchmark: null
+betas: !!python/tuple
+- 0.8
+- 0.99
+c_kl: 1.0
+c_mel: 45
+check_val_every_n_epoch: 1
+checkpoint_epochs: 1
+config: !!python/object/apply:pathlib.PosixPath
+- configs
+- banhmi_mrf.yaml
+dataset:
+- !!python/object/apply:pathlib.PosixPath
+  - training_output
+  - ljspeech
+  - medium
+  - dataset.jsonl
+dataset_dir: !!python/object/apply:pathlib.PosixPath
+- training_output
+- ljspeech
+- medium
+default_root_dir: /home/capstone/mrf_111_run_500ep
+detect_anomaly: false
+deterministic: null
+devices: '2'
+enable_checkpointing: true
+enable_model_summary: true
+enable_progress_bar: true
+eps: 1.0e-09
+fast_dev_run: false
+filter_channels: 768
+filter_length: 1024
+flow_dilation_rate: 1
+flow_kernel_size: 5
+flow_n_flows: 4
+gpus: null
+gradient_clip_algorithm: null
+gradient_clip_val: null
+hidden_channels: 192
+hop_length: 256
+inter_channels: 192
+ipus: null
+kernel_size: 3
+learning_rate: 0.0002
+limit_predict_batches: null
+limit_test_batches: null
+limit_train_batches: null
+limit_val_batches: null
+log_every_n_steps: 50
+logger: true
+lr_decay: 0.999875
+mas_noise_scale_decay: 2.0e-06
+mas_noise_scale_initial: 0.01
+max_epochs: 500
+max_phoneme_ids: null
+max_steps: -1
+max_time: null
+mb_expansion:
+- 1
+- 1
+- 1
+mel_channels: 80
+mel_fmax: null
+mel_fmin: 0.0
+min_epochs: null
+min_steps: null
+move_metrics_to_cpu: false
+multiple_trainloader_mode: max_size_cycle
+n_heads: 2
+n_layers: 6
+num_audio_samples: 5
+num_nodes: 1
+num_processes: null
+num_sanity_val_steps: 2
+num_symbols: 256
+num_test_examples: 500
+num_val_examples: 100
+num_workers: 1
+overfit_batches: 0.0
+p_dropout: 0.1
+plugins: null
+posterior_encoder_dilation_rate: 1
+posterior_encoder_kernel_size: 5
+posterior_encoder_layers: 16
+precision: bf16
+profiler: null
+quality: medium
+reload_dataloaders_every_n_epochs: 0
+replace_sampler_ddp: false
+resblock: mrf
+resblock_dilation_sizes:
+- - 1
+  - 2
+- - 2
+  - 6
+- - 3
+  - 12
+resblock_kernel_sizes:
+- 3
+- 5
+- 7
+resume_from_checkpoint: null
+sample_rate: 22050
+seed: 1234
+segment_size: 8192
+strategy: ddp
+sync_batchnorm: false
+tpu_cores: null
+track_grad_norm: -1
+upsample_initial_channel: 256
+upsample_kernel_sizes:
+- 16
+- 16
+- 8
+upsample_rates:
+- 8
+- 8
+- 4
+use_bigvgan: null
+use_f0: false
+use_mrd: true
+use_snake: true
+use_spectral_norm: false
+use_vocos: false
+val_check_interval: null
+vocos_dim: 512
+vocos_intermediate_dim: 1536
+vocos_mrd_loss_coeff: 0.1
+vocos_num_layers: 8
+weights_save_path: null
+win_length: 1024

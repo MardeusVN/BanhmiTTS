@@ -1,0 +1,262 @@
+{
+ "manifest_hash": {
+  "checked": 332,
+  "mismatch_or_missing": []
+ },
+ "lock_hash": {
+  "checked": 330,
+  "upstream_skills": [
+   "citation-management",
+   "literature-review",
+   "peer-review",
+   "scientific-critical-thinking",
+   "scientific-visualization",
+   "scientific-writing",
+   "statistical-analysis",
+   "venue-templates"
+  ],
+  "local_skills": [
+   "evidence-audit",
+   "research-compact",
+   "research-workflow"
+  ],
+  "upstream_source": [
+   "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "154988403bb5a18e9d3c0ce4e6d5e2e4b184a298"
+  ],
+  "mismatch_or_missing": []
+ },
+ "skills": {
+  ".agents/research-workflow": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "research-workflow",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 0,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/evidence-audit": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "evidence-audit",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 2,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/research-compact": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "research-compact",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 1,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/scientific-critical-thinking": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "scientific-critical-thinking",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 8,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/scientific-writing": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "scientific-writing",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 29,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/literature-review": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "literature-review",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 10,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/citation-management": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "citation-management",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 19,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/statistical-analysis": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "statistical-analysis",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 6,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/scientific-visualization": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "scientific-visualization",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 16,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/peer-review": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "peer-review",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 21,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".agents/venue-templates": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "venue-templates",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 24,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/research-workflow": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "research-workflow",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 0,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/evidence-audit": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "evidence-audit",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 2,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/research-compact": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "research-compact",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 1,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/scientific-critical-thinking": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "scientific-critical-thinking",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 8,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/scientific-writing": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "scientific-writing",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 29,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/literature-review": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "literature-review",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 10,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/citation-management": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "citation-management",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 19,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/statistical-analysis": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "statistical-analysis",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 6,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/scientific-visualization": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "scientific-visualization",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 16,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/peer-review": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "peer-review",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 21,
+   "missing_referenced": [],
+   "license_files": []
+  },
+  ".claude/venue-templates": {
+   "skill_md": true,
+   "front_matter": true,
+   "name": "venue-templates",
+   "name_matches_dir": true,
+   "has_description": true,
+   "referenced_paths": 24,
+   "missing_referenced": [],
+   "license_files": []
+  }
+ },
+ "codex_vs_claude": {
+  "files_codex": 165,
+  "files_claude": 165,
+  "only_codex": [],
+  "only_claude": [],
+  "content_differs": []
+ },
+ "py_compile": {
+  "files": 88,
+  "errors": {}
+ }
+}

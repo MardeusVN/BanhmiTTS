@@ -1,0 +1,12 @@
+{
+  "local_links_checked": 82,
+  "all_links_exist": true,
+  "syntax_checked": 5,
+  "four_report_copies_match_hashes": true,
+  "documents": {
+    "CHECKLIST_UU_TIEN_PAPER_Q2.md": "2f7c1047f7c6f64d0da8e2d109d7f80a393ff67f44e5678c8c942d2a5be7beec",
+    "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md": "b36ce8be1eec551fd3f72473e464e863565e447998fdd3df5214a3494aa15193",
+    "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md": "feafb6b6205e16355982ca9446e907a974f61822070f8c454846a37b4b09b972",
+    "Q05_EXPORT_ONNX_VA_KIEM_CHUNG.md": "15932ce129a3886ccb3b2bf40eb1cdc6563a3c8de26e72f432bc62941a33b86e"
+  }
+}

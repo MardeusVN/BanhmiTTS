@@ -1,0 +1,91 @@
+Scope and evidence
+Baseline means BanhmiTTS epoch 1489 (validation mel loss 19.7882), not the original Piper lj-med_1000 checkpoint and not the historical epoch-773 baseline.
+
+Checkpoint: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt. SHA-256: 921b0f6d7bfc82e40a056bcf095ae11efeec576c3f21280eb9cd15712b0ad7b2.
+
+On 2026-10-04, the checkpoint was read with weights_only=True and mmap=True; the SHA-256 agrees with the saved 2026-10-01 evidence. Transformer flow and duration-discriminator tensor keys are present. Snake, F0, MRD, and speaker-embedding keys are absent.
+
+Figures describe current source behavior using the baseline checkpoint configuration. They do not establish the historical training commit or reproduce an experiment. Current local source commit: 0a9bec22e314023e7c3a01f52fc8844f9e323e2c; architecture files were clean when inspected.
+
+Inputs, masks, and speaker scope
+Training inputs are phoneme IDs [B,L], their lengths, cached linear magnitude spectrograms [B,513,T], spectrogram lengths, and reference waveforms [B,1,N]. Length-derived masks exclude padded token and frame positions.
+
+A single speaker is used: n_speakers=1 and gin_channels=0. No speaker embedding or speaker-conditioning branch is instantiated. Inference receives text IDs and lengths after the external phonemization frontend.
+
+Text encoder and conditional prior (enc_p)
+Embedding table: 256 entries by 192 channels, scaled by sqrt(192). This is vocabulary capacity, not a claim that the dataset contains 256 distinct linguistic phonemes.
+
+Six Transformer encoder blocks, each with 2-head self-attention using relative-position embeddings (window_size=4), residual additions and layer normalization; a convolutional feed-forward network uses 192 -> 768 -> 192 channels, kernel 3, ReLU, and dropout 0.1. window_size limits the relative-position embedding table, not the attention span.
+
+The hidden states h have 192 channels. A 1x1 convolution projects h to 384 channels, split into the diagonal Gaussian prior mean and log standard deviation, each [B,192,L].
+
+Posterior encoder (enc_q; training only)
+A 1x1 convolution maps 513 spectrogram channels to 192. The WaveNet-style stack contains 16 gated convolution layers with kernel 5, dilation_rate=1 (all dilations equal 1), weight normalization, tanh/sigmoid gating, and residual/skip connections.
+
+A 1x1 projection produces 384 channels for posterior mean and log standard deviation. Reparameterization samples z = mu_q + exp(log_sigma_q) * epsilon, masked to valid frames; z has 192 channels.
+
+Acoustic normalizing flow
+Four TransformerCouplingLayer modules alternate with four channel flips. Each coupling splits 192 channels into 96/96. The unchanged half passes through a 1x1 projection (96 -> 192), then h + Transformer(h), then a 4-layer WaveNet-style network (kernel 5, dilation 1), and a 1x1 projection (192 -> 96).
+
+Each flow Transformer has 1 encoder block, 2 heads, hidden width 192, convolutional FFN width 384, FFN kernel 1, and dropout 0. The text-encoder Transformer is a separate network with different depth and FFN width.
+
+mean_only=True: the transformed half is x1 + m(x0), not an affine coupling with a learned scale. The reverse subtracts m(x0); log determinant is zero. Channel flips exchange the two halves between transformations.
+
+During training zp=f(z) supplies alignment and KL supervision; the decoder receives a crop of z directly. At inference a text-conditioned sample zp passes through f inverse to obtain the decoder latent.
+
+Monotonic alignment and duration targets
+MAS maximizes the sum of frame/token Gaussian log-likelihoods computed from zp and the token prior. It runs without gradients. Noise is randn_like(scores) * std(scores) * max(0.01 - global_step * 0.000002, 0). The schedule is expressed in the code global_step, not epochs.
+
+Summing the hard alignment over frames yields token durations w. The same alignment expands token-level prior statistics to frame resolution. The KL calculation consumes zp, posterior log standard deviation, and these expanded prior statistics.
+
+Inference uses duration prediction and generate_path, not MAS search. Duration values are exp(logw) times length_scale, rounded up to integer frames. Current infer() also clamps extreme/nonfinite duration values; this numerical safeguard is not a separate architectural module.
+
+Flow-based stochastic duration predictor (dp)
+This implementation retains the VITS-style flow-based SDP and adds duration adversarial supervision. It is not the adversarial-only duration predictor described in the VITS2 paper.
+
+Text conditioning detaches h, then applies 1x1 convolution, a 3-layer DDSConv stack, and 1x1 projection, all at width 192. DDSConv uses kernel-3 depthwise convolutions at dilations 1,3,9; channel LayerNorm and GELU; pointwise convolutions; dropout 0.5; residual connections.
+
+The duration-density flow has a 2-channel ElementwiseAffine followed by four ConvFlow/Flip pairs. Each ConvFlow is a rational-quadratic spline coupling with 10 bins and tail bound 5, conditioned by 3-layer DDSConv (kernel 3; width 192; dropout 0).
+
+For training NLL/variational dequantization, the auxiliary posterior encodes target w with post_pre, post_convs, and post_proj, then an ElementwiseAffine plus four ConvFlow/Flip pairs. A sigmoid auxiliary u dequantizes w; Log and the density flow produce the likelihood objective including the posterior correction.
+
+Reverse sampling uses Gaussian duration noise and only the duration-density branch; the auxiliary post_* branch is unused. The current _sample list slicing also omits the first forward ConvFlow, so three ConvFlow modules execute in reverse sampling. The source comment calling this merely a skipped Flip is imprecise.
+
+A reverse sample is used during training for duration adversarial loss, as well as at inference for predicted duration. Current SDP math is forced to float32. Its text conditioning is detached, so duration losses do not backpropagate into enc_p through this branch.
+
+Duration discriminator (model_d_dur; training only)
+Detached text states pass through two Conv1d(k=3, 192 channels) -> ReLU -> LayerNorm -> Dropout(0.1) blocks. A 1x1 projection maps each real or predicted log-duration from 1 to 192 channels.
+
+The text and duration features concatenate to 384 channels, then pass through two Conv1d/ReLU/LayerNorm/Dropout blocks (384 -> 192 -> 192; k=3), followed by a per-token Linear(192,1) and Sigmoid.
+
+Real input is log(w+1e-6), obtained from MAS; fake input is SDP reverse-mode logw. Least-squares adversarial losses train the SDP and duration discriminator. A separate duration MSE regression objective is not present in this baseline.
+
+Waveform decoder (dec)
+See the decoder figure. Conv1d(k=7) maps 192 to 256 channels. Three stages apply LeakyReLU(0.1), weight-normalized ConvTranspose1d, and the average of three ResBlock2 branch outputs. Strides 8,8,4; kernels 16,16,8; padding 4,4,2; channels 256->128->64->32.
+
+Each stage uses kernels 3,5,7 with dilation pairs (1,2), (2,6), (3,12), respectively. In each ResBlock2, two consecutive steps independently add Conv(LeakyReLU(input)) back to the step input. These are two convolutions total per branch, not two pairs of convolutions.
+
+Final LeakyReLU and a bias-free Conv1d(k=7, 32->1) precede tanh. Total upsampling is 256, matching the spectrogram hop. For training, 32 latent frames yield 8192 audio samples; inference decodes the predicted frame sequence.
+
+The baseline already has multi-receptive-field fusion, but does not use the project MRF/SEQ inverted-residual decoder. No Snake, F0 conditioning, Vocos, or MRD is active in this baseline.
+
+Waveform discriminator bank (model_d; training only)
+The class called MultiPeriodDiscriminator contains six networks: one DiscriminatorS on raw waveform and five DiscriminatorP networks with periods 2,3,5,7,11. It does not contain the full three-scale HiFi-GAN MultiScaleDiscriminator.
+
+DiscriminatorS: Conv1d channels 1->16->64->256->1024->1024->1024, kernels 15,41,41,41,41,5, strides 1,4,4,4,4,1, groups 1,4,16,64,256,1; final Conv1d(1024->1,k=3). LeakyReLU slope 0.1 follows each intermediate convolution.
+
+Each DiscriminatorP reflect-pads to a multiple of its period and reshapes waveform into [B,1,N/period,period]. Five Conv2d layers use channels 1->32->128->512->1024->1024, kernels (5,1), temporal strides 3,3,3,3,1; final Conv2d kernel (3,1), 1024->1. Intermediate activations are LeakyReLU(0.1).
+
+Both types use weight normalization in this checkpoint (use_spectral_norm=False), and return discriminator scores plus intermediate feature maps. The same networks process real and generated crops; they are not separate real/fake parameter sets.
+
+Losses and crop correspondence
+Generator loss is waveform adversarial LSGAN + feature matching + 45*mel_L1 + KL + SDP variational duration loss + duration adversarial LSGAN. feature_loss() already multiplies the summed feature-map L1 term by 2. KL coefficient is 1.
+
+Discriminator loss sums waveform LSGAN and duration LSGAN losses. There is no MRD or F0 loss contribution for this baseline.
+
+Reference mel is computed by applying the 80-band mel filterbank and log compression to the full cached linear spectrogram, then cropped at latent index i for 32 frames. Generated mel is computed from the generated 8192-sample waveform. Reference waveform is sliced at sample i*256 with length 8192.
+
+The waveform decoder receives latent vectors, not mel spectrograms. Mel is used for reconstruction supervision. Inference does not require the reference waveform, linear spectrogram, posterior encoder, MAS, or any discriminator.
+
+Suggested manuscript paragraph
+The baseline adopts a single-speaker conditional variational architecture comprising a text encoder, a posterior encoder, a normalizing flow, a stochastic duration predictor, and a HiFi-GAN-style waveform decoder. The text encoder produces token-level Gaussian prior statistics, whereas the posterior encoder maps linear magnitude spectrograms to latent representations during training. A normalizing flow with Transformer-enhanced additive coupling layers maps posterior samples to the prior space, and noise-scaled monotonic alignment search establishes text-to-frame correspondence. The resulting durations supervise a flow-based stochastic duration predictor, which additionally receives adversarial supervision from a duration discriminator. The waveform decoder upsamples latent representations through three stages with factors of 8, 8, and 4, using parallel dense residual branches at each stage. Training combines mel reconstruction, KL divergence, duration likelihood, waveform adversarial, feature-matching, and duration adversarial objectives. During inference, predicted durations expand the text-conditioned prior, from which latent samples are drawn and transformed through the inverse flow before waveform generation.

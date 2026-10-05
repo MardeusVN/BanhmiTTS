@@ -1,0 +1,323 @@
+{
+ "q01_snapshot_time_utc": "2026-10-03T22:07:47Z (archive name q01_2026-10-03T220747Z)",
+ "summary": {
+  "files": 62,
+  "equal": 61,
+  "missing_in_q01": [],
+  "different": [
+   "/home/capstone/BanhmiTTS/banhmi_train/export_onnx.py"
+  ]
+ },
+ "files": {
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/__init__.py": {
+   "sha256_now": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256_q01_snapshot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/activations.py": {
+   "sha256_now": "bd3212101bb4b1c01dd64fbf656ec615177a8d3e4469e3ed5b9aa9cfe9b410ce",
+   "sha256_q01_snapshot": "bd3212101bb4b1c01dd64fbf656ec615177a8d3e4469e3ed5b9aa9cfe9b410ce",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/alias_free_torch/__init__.py": {
+   "sha256_now": "7fb78150d4a81beaf46bc5acde38122b65b7cd1673f4ddfba65973e989badaef",
+   "sha256_q01_snapshot": "7fb78150d4a81beaf46bc5acde38122b65b7cd1673f4ddfba65973e989badaef",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/alias_free_torch/act.py": {
+   "sha256_now": "c6fdf03baeb141d2984fb8fd3d3625fc69ac2cb2ad0651f8ad68f5db71669089",
+   "sha256_q01_snapshot": "c6fdf03baeb141d2984fb8fd3d3625fc69ac2cb2ad0651f8ad68f5db71669089",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/alias_free_torch/filter.py": {
+   "sha256_now": "d4bfd7a98b84e837c8ae9780c3706e9b080ec7f1108b6331978d0612f6ba0052",
+   "sha256_q01_snapshot": "d4bfd7a98b84e837c8ae9780c3706e9b080ec7f1108b6331978d0612f6ba0052",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/alias_free_torch/resample.py": {
+   "sha256_now": "7e97d8bbe61005eabb2b6f68963f99972f3400f52db7962698f2ecd980754f97",
+   "sha256_q01_snapshot": "7e97d8bbe61005eabb2b6f68963f99972f3400f52db7962698f2ecd980754f97",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/amp_block.py": {
+   "sha256_now": "0db541cc15fc0b1f0e2ca2445de487d74c6b90842a9ff1fca039cedeff7e5c77",
+   "sha256_q01_snapshot": "0db541cc15fc0b1f0e2ca2445de487d74c6b90842a9ff1fca039cedeff7e5c77",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/discriminators.py": {
+   "sha256_now": "73e1c057e741fa78ae1b253eba912099672334c6b686dbf4ebfc890f9136661c",
+   "sha256_q01_snapshot": "73e1c057e741fa78ae1b253eba912099672334c6b686dbf4ebfc890f9136661c",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/generator.py": {
+   "sha256_now": "29eeb774930107d04414ffd3017d0ad1d9fb641cfa832856c3b01f0a493c1162",
+   "sha256_q01_snapshot": "29eeb774930107d04414ffd3017d0ad1d9fb641cfa832856c3b01f0a493c1162",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/generator_lite.py": {
+   "sha256_now": "4df9e164d1bee62969c2d1d7b70a5f4e14e2f9453060ac0fa51a5450e44d4a82",
+   "sha256_q01_snapshot": "4df9e164d1bee62969c2d1d7b70a5f4e14e2f9453060ac0fa51a5450e44d4a82",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/BigVGan/utils.py": {
+   "sha256_now": "75acff5718fe8837e16617916b06ba6eefb8144225e090a517b730f8e31bc89b",
+   "sha256_q01_snapshot": "75acff5718fe8837e16617916b06ba6eefb8144225e090a517b730f8e31bc89b",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/__init__.py": {
+   "sha256_now": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256_q01_snapshot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/convnext.py": {
+   "sha256_now": "cfd31150cfb00e9a24ded975d87f1ed15da116b760879dc235fc3aeaba5f7389",
+   "sha256_q01_snapshot": "cfd31150cfb00e9a24ded975d87f1ed15da116b760879dc235fc3aeaba5f7389",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/discriminators.py": {
+   "sha256_now": "2d3141a6a391847a45a8b4ed99efc6ffab9864aefb9c15831c6ca3ffd76db157",
+   "sha256_q01_snapshot": "2d3141a6a391847a45a8b4ed99efc6ffab9864aefb9c15831c6ca3ffd76db157",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/generator.py": {
+   "sha256_now": "817734b236ce4bf1e4e745687c8396b30bf2c2e4525c2c7cdd6c472206287cde",
+   "sha256_q01_snapshot": "817734b236ce4bf1e4e745687c8396b30bf2c2e4525c2c7cdd6c472206287cde",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/heads.py": {
+   "sha256_now": "f77c3bdfcf2eaa601962f60858b70b90a87584c68cac0b522c4cdb0ed2d33a0d",
+   "sha256_q01_snapshot": "f77c3bdfcf2eaa601962f60858b70b90a87584c68cac0b522c4cdb0ed2d33a0d",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/losses.py": {
+   "sha256_now": "88756e5d25eefb3531bd44b4a507c16402dcf942bb4865dd980996703603db8c",
+   "sha256_q01_snapshot": "88756e5d25eefb3531bd44b4a507c16402dcf942bb4865dd980996703603db8c",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/stage_a.py": {
+   "sha256_now": "583293f118ccf86f20a3090ddc16e4c2950b5385712fafddb5ae25df89ccf2ba",
+   "sha256_q01_snapshot": "583293f118ccf86f20a3090ddc16e4c2950b5385712fafddb5ae25df89ccf2ba",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/Vocos/stage_b.py": {
+   "sha256_now": "7295ba7e7917bea23930b09c992ec64819b06816cd3a314bf8687903f047d78c",
+   "sha256_q01_snapshot": "7295ba7e7917bea23930b09c992ec64819b06816cd3a314bf8687903f047d78c",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/__init__.py": {
+   "sha256_now": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256_q01_snapshot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/audio_utils.py": {
+   "sha256_now": "c06c22422c3b5dae4c24412dd3cd244e09ca6913e5865a660612e38602bca892",
+   "sha256_q01_snapshot": "c06c22422c3b5dae4c24412dd3cd244e09ca6913e5865a660612e38602bca892",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/export_onnx.py": {
+   "sha256_now": "782fd750a3b562673949420262f5eb3ae861062475c30c253572e4babc28f4a5",
+   "sha256_q01_snapshot": "68bc2bca253893cddc15521a5b6d0ceaac770b48c1e5c3f6a28cd53ec559481c",
+   "equal": false
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/mel_processing.py": {
+   "sha256_now": "0a661f8672d5b2a844214da4c059ffea365d57b1679d8bdb57f1f4c05507429a",
+   "sha256_q01_snapshot": "0a661f8672d5b2a844214da4c059ffea365d57b1679d8bdb57f1f4c05507429a",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/mixed_lang.py": {
+   "sha256_now": "45373698d7e3bdbc0ee93cfa5a3b4f61abaa9cd5135f99e5f10c6ffaee69e288",
+   "sha256_q01_snapshot": "45373698d7e3bdbc0ee93cfa5a3b4f61abaa9cd5135f99e5f10c6ffaee69e288",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/preprocess/__init__.py": {
+   "sha256_now": "256202c00056a742fecd5fe9f1a89dd19105056b7d62a3e25c9c259a58a94596",
+   "sha256_q01_snapshot": "256202c00056a742fecd5fe9f1a89dd19105056b7d62a3e25c9c259a58a94596",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/preprocess/__main__.py": {
+   "sha256_now": "96c815fc36a107400a8f26a785d1afafd14f1074d68890442c841f8e8ac57e43",
+   "sha256_q01_snapshot": "96c815fc36a107400a8f26a785d1afafd14f1074d68890442c841f8e8ac57e43",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/preprocess/config.py": {
+   "sha256_now": "d80f91538d4c78a627462fa41338b9a5cd561d0d9cd66bc1856644497920a9be",
+   "sha256_q01_snapshot": "d80f91538d4c78a627462fa41338b9a5cd561d0d9cd66bc1856644497920a9be",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/preprocess/dataset.py": {
+   "sha256_now": "c75d086b23a45786f42c74193271428935f4a7c0c534da742c1f8f8e23239d37",
+   "sha256_q01_snapshot": "c75d086b23a45786f42c74193271428935f4a7c0c534da742c1f8f8e23239d37",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/preprocess/norm_audio.py": {
+   "sha256_now": "13354823affe0de64d16bedef32b7894cdbdba94a250d39fc4924fa617e2a882",
+   "sha256_q01_snapshot": "13354823affe0de64d16bedef32b7894cdbdba94a250d39fc4924fa617e2a882",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/preprocess/worker.py": {
+   "sha256_now": "0ef69a257724f20a6e2005897d70d5f6c0d85da3c8d359a99475174d7d3db891",
+   "sha256_q01_snapshot": "0ef69a257724f20a6e2005897d70d5f6c0d85da3c8d359a99475174d7d3db891",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/quantize_qat.py": {
+   "sha256_now": "fb19e5f68ed1fb92b8013902eed009da6839e2bc6bf0dedc67f05a700272eeb9",
+   "sha256_q01_snapshot": "fb19e5f68ed1fb92b8013902eed009da6839e2bc6bf0dedc67f05a700272eeb9",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/say.py": {
+   "sha256_now": "82517c098f123a81a446d452dec389cdcd29e01ff79d21bdf5dfc46a88c8f516",
+   "sha256_q01_snapshot": "82517c098f123a81a446d452dec389cdcd29e01ff79d21bdf5dfc46a88c8f516",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/train.py": {
+   "sha256_now": "11f0f84e84cf585eb7b9405ece72b7e43b3001d73bbc1dda8e87cbb360ce6c86",
+   "sha256_q01_snapshot": "11f0f84e84cf585eb7b9405ece72b7e43b3001d73bbc1dda8e87cbb360ce6c86",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/__init__.py": {
+   "sha256_now": "475a402bce7288fb54bdadd857eb29bc22d15d95a7d8d1fe177c2679baff7e55",
+   "sha256_q01_snapshot": "475a402bce7288fb54bdadd857eb29bc22d15d95a7d8d1fe177c2679baff7e55",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/dataset.py": {
+   "sha256_now": "8248f83202177a5ebf9b5b799bdf7fb0a3ed29b68970ce1480ba07172e06e9a2",
+   "sha256_q01_snapshot": "8248f83202177a5ebf9b5b799bdf7fb0a3ed29b68970ce1480ba07172e06e9a2",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/length_bucket_sampler.py": {
+   "sha256_now": "a765255d134654485e928270d3bf288135786fdf53aabb60d106e2d20e309ee4",
+   "sha256_q01_snapshot": "a765255d134654485e928270d3bf288135786fdf53aabb60d106e2d20e309ee4",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/losses.py": {
+   "sha256_now": "80f470ae903ff2defbb06212ea6738f3c99427f1921aff6dcbec13e1ca836627",
+   "sha256_q01_snapshot": "80f470ae903ff2defbb06212ea6738f3c99427f1921aff6dcbec13e1ca836627",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/__init__.py": {
+   "sha256_now": "dd6b85e428aa94ee43e0260238aa91e6ab4c8036be8ee12bb839ff840af99f10",
+   "sha256_q01_snapshot": "dd6b85e428aa94ee43e0260238aa91e6ab4c8036be8ee12bb839ff840af99f10",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/discriminators.py": {
+   "sha256_now": "1345013d6d27f8ecdbed62eb3a6f2acdec00e83784976752c73e062abb49e5d9",
+   "sha256_q01_snapshot": "1345013d6d27f8ecdbed62eb3a6f2acdec00e83784976752c73e062abb49e5d9",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/duration_discriminator.py": {
+   "sha256_now": "9dd037790c8c9a0d9040a9b5c22903f80d6dfdd391b28a4fbf25c2d252ee8f54",
+   "sha256_q01_snapshot": "9dd037790c8c9a0d9040a9b5c22903f80d6dfdd391b28a4fbf25c2d252ee8f54",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/duration_predictor.py": {
+   "sha256_now": "0858ce94c5a89a983f817cb27ded98fad817a12e4ce67963d4e9e2710340a0b7",
+   "sha256_q01_snapshot": "0858ce94c5a89a983f817cb27ded98fad817a12e4ce67963d4e9e2710340a0b7",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/f0_predictor.py": {
+   "sha256_now": "9e0765d4dba349c73a59a15b6214f810bbb1516ed7370dc8360df41b70e22174",
+   "sha256_q01_snapshot": "9e0765d4dba349c73a59a15b6214f810bbb1516ed7370dc8360df41b70e22174",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/flow_block.py": {
+   "sha256_now": "e25469c5747d7c106da112c505a752e52468280ef1e940e2336d04aec30e7fd9",
+   "sha256_q01_snapshot": "e25469c5747d7c106da112c505a752e52468280ef1e940e2336d04aec30e7fd9",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/generator.py": {
+   "sha256_now": "d92fb3703b21827d0a320f70e30b23af594003fe7092acca5f1315cb7b4ac475",
+   "sha256_q01_snapshot": "d92fb3703b21827d0a320f70e30b23af594003fe7092acca5f1315cb7b4ac475",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/posterior_encoder.py": {
+   "sha256_now": "44c55c22a82331c6a23d7f9de9e3e73cc94b690c7d8fec7a20c05d3dfa0f724b",
+   "sha256_q01_snapshot": "44c55c22a82331c6a23d7f9de9e3e73cc94b690c7d8fec7a20c05d3dfa0f724b",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/synthesizer.py": {
+   "sha256_now": "c3bc1d98df00d9e895f10a0091d4c6cb75bd9db6e8141cc62b734313f983a404",
+   "sha256_q01_snapshot": "c3bc1d98df00d9e895f10a0091d4c6cb75bd9db6e8141cc62b734313f983a404",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/modules/text_encoder.py": {
+   "sha256_now": "80e47395cf1f14a71cfb4d1bf39e45decbacae00dd7151e22cb387fe2ea8cb92",
+   "sha256_q01_snapshot": "80e47395cf1f14a71cfb4d1bf39e45decbacae00dd7151e22cb387fe2ea8cb92",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/quantize.py": {
+   "sha256_now": "e3b0225d96509abfefee641bb08b9b9a320af0b6c1742e0d44c74b7f99acc088",
+   "sha256_q01_snapshot": "e3b0225d96509abfefee641bb08b9b9a320af0b6c1742e0d44c74b7f99acc088",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/training.py": {
+   "sha256_now": "c61baedeb0f39748d5beee50d2a0df558189c044a69bc233a9c512589962c13c",
+   "sha256_q01_snapshot": "c61baedeb0f39748d5beee50d2a0df558189c044a69bc233a9c512589962c13c",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/__init__.py": {
+   "sha256_now": "775f0a8d0722c05730179ec0734dcb15316bedff5ff3651b6ac5052e3a8faf8a",
+   "sha256_q01_snapshot": "775f0a8d0722c05730179ec0734dcb15316bedff5ff3651b6ac5052e3a8faf8a",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/attention.py": {
+   "sha256_now": "334739158efc809c7491b52b4eb860ba4ca65a4840d13b28009c072af374db93",
+   "sha256_q01_snapshot": "334739158efc809c7491b52b4eb860ba4ca65a4840d13b28009c072af374db93",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/commons.py": {
+   "sha256_now": "bda1cc33fa003b3004561ad991a9711505e4011c075adf17e9692d47ed328c98",
+   "sha256_q01_snapshot": "bda1cc33fa003b3004561ad991a9711505e4011c075adf17e9692d47ed328c98",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/dds_conv.py": {
+   "sha256_now": "fa52cfa39d2c9c353b284e1c545ac0553d2abce544a836da9b2bda7713133d11",
+   "sha256_q01_snapshot": "fa52cfa39d2c9c353b284e1c545ac0553d2abce544a836da9b2bda7713133d11",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/flows.py": {
+   "sha256_now": "b1a9288187dc1401e3178781f6b67721d61719330890d873a0b29c401aadfa05",
+   "sha256_q01_snapshot": "b1a9288187dc1401e3178781f6b67721d61719330890d873a0b29c401aadfa05",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/monotonic_align/__init__.py": {
+   "sha256_now": "5b85b6c95be1f4f190cbd6b535189d3a2bb643a1bdd0c904e54e0d480c28a84b",
+   "sha256_q01_snapshot": "5b85b6c95be1f4f190cbd6b535189d3a2bb643a1bdd0c904e54e0d480c28a84b",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/monotonic_align/setup.py": {
+   "sha256_now": "fa4fdd1659678aa94fb0b63b76f29d5547a1bdca1b3c66f133f3fb070008bda5",
+   "sha256_q01_snapshot": "fa4fdd1659678aa94fb0b63b76f29d5547a1bdca1b3c66f133f3fb070008bda5",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/normalization.py": {
+   "sha256_now": "bfd7a6452714229f0d8d1d4469cd9856f62aa2f6f5f535fc3446fadd3f303420",
+   "sha256_q01_snapshot": "bfd7a6452714229f0d8d1d4469cd9856f62aa2f6f5f535fc3446fadd3f303420",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/resblocks.py": {
+   "sha256_now": "6c5c9422529a056a733a84d47739076ecb70dbbee3e84a6f6a9ee3a93444efe5",
+   "sha256_q01_snapshot": "6c5c9422529a056a733a84d47739076ecb70dbbee3e84a6f6a9ee3a93444efe5",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/transforms.py": {
+   "sha256_now": "bae6ebacb60e1071e2bdcc4661285c261b4ad09ce4b7a9af769d55bab68fcd26",
+   "sha256_q01_snapshot": "bae6ebacb60e1071e2bdcc4661285c261b4ad09ce4b7a9af769d55bab68fcd26",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/vits/utils/wavenet.py": {
+   "sha256_now": "b0d0a7dd2ba22d9ba2661224bf1410d417e4fb003d538250a64ba71dad10bb41",
+   "sha256_q01_snapshot": "b0d0a7dd2ba22d9ba2661224bf1410d417e4fb003d538250a64ba71dad10bb41",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/warm_length_cache.py": {
+   "sha256_now": "97ddc96829f7ef4d8bda57d51721c53b145fc3a40e66f98ccff7de25c553f8b4",
+   "sha256_q01_snapshot": "97ddc96829f7ef4d8bda57d51721c53b145fc3a40e66f98ccff7de25c553f8b4",
+   "equal": true
+  },
+  "/home/capstone/BanhmiTTS/banhmi_train/wavfile.py": {
+   "sha256_now": "bbfc8bbe3fe3630939d5ee37679e898be3cc4ee241d822a117f312ddb13cc271",
+   "sha256_q01_snapshot": "bbfc8bbe3fe3630939d5ee37679e898be3cc4ee241d822a117f312ddb13cc271",
+   "equal": true
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+  "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+  "epoch": 1489,
+  "counts": {
+    "model_g.enc_p.": 6341760,
+    "model_g.enc_q.": 7238016,
+    "model_g.flow.": 8297088,
+    "model_g.dp.": 1317168,
+    "model_g.dec.": 1664768,
+    "model_d.": 46747132,
+    "model_d_dur.": 555841,
+    "model_d_mrd.": 0,
+    "model_g.f0_predictor.": 0,
+    "model_g.emb_g.": 0
+  },
+  "flow_transformer_keys": [
+    "model_g.flow.flows.0.attn.attn_layers.0.emb_rel_k",
+    "model_g.flow.flows.0.attn.attn_layers.0.emb_rel_v",
+    "model_g.flow.flows.0.attn.attn_layers.0.conv_q.weight",
+    "model_g.flow.flows.0.attn.attn_layers.0.conv_q.bias",
+    "model_g.flow.flows.0.attn.attn_layers.0.conv_k.weight",
+    "model_g.flow.flows.0.attn.attn_layers.0.conv_k.bias",
+    "model_g.flow.flows.0.attn.attn_layers.0.conv_v.weight",
+    "model_g.flow.flows.0.attn.attn_layers.0.conv_v.bias"
+  ],
+  "duration_keys": [
+    "model_d_dur.conv_1.weight",
+    "model_d_dur.conv_1.bias",
+    "model_d_dur.norm_1.gamma",
+    "model_d_dur.norm_1.beta",
+    "model_d_dur.conv_2.weight",
+    "model_d_dur.conv_2.bias",
+    "model_d_dur.norm_2.gamma",
+    "model_d_dur.norm_2.beta"
+  ],
+  "decoder_snake_keys": [],
+  "example_shapes": {
+    "model_g.enc_p.emb.weight": [
+      256,
+      192
+    ],
+    "model_g.dec.conv_pre.weight": [
+      256,
+      192,
+      7
+    ],
+    "model_g.dec.conv_post.weight": [
+      1,
+      32,
+      7
+    ],
+    "model_g.enc_q.pre.weight": [
+      192,
+      513,
+      1
+    ],
+    "model_g.flow.flows.0.pre.weight": [
+      192,
+      96,
+      1
+    ],
+    "model_g.flow.flows.0.post.weight": [
+      96,
+      192,
+      1
+    ],
+    "model_d_dur.conv_1.weight": [
+      192,
+      192,
+      3
+    ]
+  },
+  "sha256": "921b0f6d7bfc82e40a056bcf095ae11efeec576c3f21280eb9cd15712b0ad7b2",
+  "inspection_date": "2026-10-04",
+  "method": "Read-only torch.load(weights_only=True, mmap=True), tensor shapes/state key inspection, and SHA-256. No model construction, training, inference, export, or evaluation.",
+  "counts_note": "State-dict element counts grouped by prefix, not a count of inference graph parameters."
+}

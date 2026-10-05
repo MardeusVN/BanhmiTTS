@@ -1,0 +1,15 @@
+{
+  "verified_utc": "2026-10-03T22:49:32.875187+00:00",
+  "checks_passed": 3959,
+  "local_links_checked": 32,
+  "protocol_sha256": "38482c2ca8377ce91bdb11449dd2e3aa1e27e425c74a5a4b20787d814cc0a1e1",
+  "scientific_readiness": false,
+  "open_gate_ids": [
+    "data_provenance",
+    "harvard_selection_history",
+    "ptq_acceptance_rule",
+    "artifact_lineage",
+    "runner_and_rng"
+  ],
+  "scope": "Offline metadata/content consistency only. No model/scorer execution and no new historical-provenance proof."
+}

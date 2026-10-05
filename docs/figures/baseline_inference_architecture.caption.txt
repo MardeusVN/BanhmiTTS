@@ -1,0 +1,1 @@
+Inference architecture of the BanhmiTTS baseline. Predicted durations determine the monotonic expansion of the text-conditioned Gaussian prior. Samples from the expanded prior pass through the inverse normalizing flow and the HiFi-GAN-style decoder to produce speech. The posterior encoder, MAS search, and discriminators are excluded from inference.

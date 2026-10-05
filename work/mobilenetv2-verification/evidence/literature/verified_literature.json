@@ -1,0 +1,239 @@
+{
+ "retrieved": "2026-10-04T18:08Z (arXiv abs + ar5iv HTML)",
+ "note": "Short verbatim passages (≤ ~400 chars) located in ar5iv full-text HTML; locator = surrounding section text. Full texts not stored.",
+ "papers": {
+  "1704.04861": {
+   "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+   "authors": [
+    "Howard, Andrew G.",
+    "Zhu, Menglong",
+    "Chen, Bo",
+    "Kalenichenko, Dmitry",
+    "Wang, Weijun",
+    "Weyand, Tobias",
+    "Andreetto, Marco",
+    "Adam, Hartwig"
+   ],
+   "arxiv_date": "2017/04/17",
+   "url": "https://arxiv.org/abs/1704.04861",
+   "passages": [
+    {
+     "pattern": "MobileNets are based on a streamlined architecture that uses depthwise separable convolutions",
+     "passage": "ogle.com Abstract We present a class of efficient models called MobileNets for mobile and embedded vision applications. MobileNets are based on a streamlined architecture that uses depthwise separable convolutions to build light weight deep neural networks. We introduce two simple global hyper-parameters that efficiently trade off between latency and accuracy. These hyper-parameters allow the model builder to ",
+     "nearest_preceding_heading_guess": null
+    }
+   ]
+  },
+  "2001.05685": {
+   "title": "SqueezeWave: Extremely Lightweight Vocoders for On-device Speech Synthesis",
+   "authors": [
+    "Zhai, Bohan",
+    "Gao, Tianren",
+    "Xue, Flora",
+    "Rothchild, Daniel",
+    "Wu, Bichen",
+    "Gonzalez, Joseph E.",
+    "Keutzer, Kurt"
+   ],
+   "arxiv_date": "2020/01/16",
+   "url": "https://arxiv.org/abs/2001.05685",
+   "passages": [
+    {
+     "pattern": "we replace 1D convolutions in the in_layer with depthwise separable convolutions",
+     "passage": "psampling. This way, we can further reduce the computational cost of the cond_layer s. 3.2 Depthwise convolutions Next, we replace 1D convolutions in the in_layer with depthwise separable convolutions. Depthwise separable convolutions are popularized by Howard et al. 2017 and are widely used in efficient computer vision models, including Sandler et al. 2018 ; Wu et al. 2019 . In this work we adopt",
+     "nearest_preceding_heading_guess": "3.2 Depthwise convolutions Next"
+    }
+   ]
+  },
+  "2005.08100": {
+   "title": "Conformer: Convolution-augmented Transformer for Speech Recognition",
+   "authors": [
+    "Gulati, Anmol",
+    "Qin, James",
+    "Chiu, Chung-Cheng",
+    "Parmar, Niki",
+    "Zhang, Yu",
+    "Yu, Jiahui",
+    "Han, Wei",
+    "Wang, Shibo",
+    "Zhang, Zhengdong",
+    "Wu, Yonghui",
+    "Pang, Ruoming"
+   ],
+   "arxiv_date": "2020/05/16",
+   "url": "https://arxiv.org/abs/2005.08100",
+   "passages": [
+    {
+     "pattern": "The convolution module contains a pointwise convolution with an expansion factor of 2",
+     "passage": "ulti-headed self-attention and convolution modules. This is followed by a post layernorm. Figure 2: Convolution module. The convolution module contains a pointwise convolution with an expansion factor of 2 projecting the number of channels with a GLU activation layer, followed by a 1-D Depthwise convolution. The 1-D depthwise conv is followed by a Batchnorm and then a swish activation layer. In this wo",
+     "nearest_preceding_heading_guess": "1 Introduction End"
+    }
+   ]
+  },
+  "2011.12985": {
+   "title": "FBWave: Efficient and Scalable Neural Vocoders for Streaming Text-To-Speech on the Edge",
+   "authors": [
+    "Wu, Bichen",
+    "He, Qing",
+    "Zhang, Peizhao",
+    "Koehler, Thilo",
+    "Keutzer, Kurt",
+    "Vajda, Peter"
+   ],
+   "arxiv_date": "2020/11/25",
+   "url": "https://arxiv.org/abs/2011.12985",
+   "passages": [
+    {
+     "pattern": "we adopted inverted residual blocks to replace the complex WaveNet-like functions",
+     "passage": "ad to significant MAC reduction. It also enables the model to operate in a streaming pipeline. In ConvFlow and GRUFlow, we adopted inverted residual blocks to replace the complex WaveNet-like functions used in WaveGlow [ 2 ] and SqueezeWave [ 8 ] , which leads to MAC reduction and faster training. FBWave achieves much better audio quality than SqueezeWave [ 8 ] , but remains to be computationally e",
+     "nearest_preceding_heading_guess": null
+    },
+    {
+     "pattern": "adoption of 1D inverted residual blocks \\(IRBs\\) in the ConvFlow",
+     "passage": " The diagram of an inverted residual block. A major difference between FBWave and either WaveGlow or SqueezeWave is the adoption of 1D inverted residual blocks (IRBs) in the ConvFlow. IRBs have become the de facto building block for efficient computer vision models [ 13 , 14 ] . As shown in Fig. 3 , an IRB consists of a point-wise convolution, a depthwise convolution with a kerne",
+     "nearest_preceding_heading_guess": "2.1 Conv"
+    }
+   ]
+  },
+  "2102.04040": {
+   "title": "LightSpeech: Lightweight and Fast Text to Speech with Neural Architecture Search",
+   "authors": [
+    "Luo, Renqian",
+    "Tan, Xu",
+    "Wang, Rui",
+    "Qin, Tao",
+    "Li, Jinzhu",
+    "Zhao, Sheng",
+    "Chen, Enhong",
+    "Liu, Tie-Yan"
+   ],
+   "arxiv_date": "2021/02/08",
+   "url": "https://arxiv.org/abs/2102.04040",
+   "passages": [
+    {
+     "pattern": "we use SepConv as an alternative of vanilla convolution",
+     "passage": "e separable convolution (SepConv) [ 19 ] is much more memory and computation efficient compared to vanilla convolution, we use SepConv as an alternative of vanilla convolution. The parameter size of vanilla convolution is where is the kernel size, is the input dimension and is the output dimension. The size of SepConv is . Following [ 20 ] , we adopt different kernel sizes",
+     "nearest_preceding_heading_guess": "2.2 Search Space Design There are"
+    }
+   ]
+  },
+  "2201.03545": {
+   "title": "A ConvNet for the 2020s",
+   "authors": [
+    "Liu, Zhuang",
+    "Mao, Hanzi",
+    "Wu, Chao-Yuan",
+    "Feichtenhofer, Christoph",
+    "Darrell, Trevor",
+    "Xie, Saining"
+   ],
+   "arxiv_date": "2022/01/10",
+   "url": "https://arxiv.org/abs/2201.03545",
+   "passages": [
+    {
+     "pattern": "In our case we use depthwise convolution",
+     "passage": "neck block. As this significantly reduces the FLOPs, the network width is expanded to compensate for the capacity loss. In our case we use depthwise convolution, a special case of grouped convolution where the number of groups equals the number of channels. Depthwise conv has been popularized by MobileNet Howard2017 and Xception Chollet2017 . We note that de",
+     "nearest_preceding_heading_guess": "2.3 Res"
+    },
+    {
+     "pattern": "inverted bottleneck",
+     "passage": "will be our baseline. We then study a series of design decisions which we summarized as 1) macro design, 2) ResNeXt, 3) inverted bottleneck, 4) large kernel size, and 5) various layer-wise micro designs. In Figure 2 , we show the procedure and the results we are able to achieve with each step of the “network modernization”. Since network",
+     "nearest_preceding_heading_guess": "2 Modernizing a ConvNet"
+    }
+   ]
+  },
+  "2203.02395": {
+   "title": "iSTFTNet: Fast and Lightweight Mel-Spectrogram Vocoder Incorporating Inverse Short-Time Fourier Transform",
+   "authors": [
+    "Kaneko, Takuhiro",
+    "Tanaka, Kou",
+    "Kameoka, Hirokazu",
+    "Seki, Shogo"
+   ],
+   "arxiv_date": "2022/03/04",
+   "url": "https://arxiv.org/abs/2203.02395",
+   "passages": [
+    {
+     "pattern": "we applied our ideas to three HiFi-GAN variants",
+     "passage": "st from black-box modeling and avoiding redundant estimations of high-dimensional spectrograms. During our experiments, we applied our ideas to three HiFi-GAN variants and made the models faster and more lightweight with a reasonable speech quality. 1 1 1 Audio samples are available at https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/istftnet/ . Index Ter",
+     "nearest_preceding_heading_guess": null
+    }
+   ]
+  },
+  "2206.09920": {
+   "title": "WOLONet: Wave Outlooker for Efficient and High Fidelity Speech Synthesis",
+   "authors": [
+    "Wang, Yi",
+    "Si, Yi"
+   ],
+   "arxiv_date": "2022/06/20",
+   "url": "https://arxiv.org/abs/2206.09920",
+   "passages": [
+    {
+     "pattern": "depthwise dynamic convolutional kernel",
+     "passage": " WOLONet. In this network, we develop a novel lightweight block that uses a location-variable, channel-independent, and depthwise dynamic convolutional kernel with sinusoidally activated dynamic kernel weights. To demonstrate the effectiveness and generalizability of our method, we perform an ablation study to verify our novel design and make a subjective ",
+     "nearest_preceding_heading_guess": null
+    }
+   ]
+  },
+  "2210.15975": {
+   "title": "Lightweight and High-Fidelity End-to-End Text-to-Speech with Multi-Band Generation and Inverse Short-Time Fourier Transform",
+   "authors": [
+    "Kawamura, Masaya",
+    "Shirahata, Yuma",
+    "Yamamoto, Ryuichi",
+    "Tachibana, Kentaro"
+   ],
+   "arxiv_date": "2022/10/28",
+   "url": "https://arxiv.org/abs/2210.15975",
+   "passages": [
+    {
+     "pattern": "is the most computationally expensive",
+     "passage": "e bottleneck. The investigation revealed that the decoder part, which transforms latent acoustic features to waveforms, is the most computationally expensive. Therefore, to focus on speeding up the decoder module of VITS, we first replaced a part of the decoder computation with a simple inverse short-time Fourier transform (iSTFT), inspired by iSTFTNet [ ",
+     "nearest_preceding_heading_guess": "1 Introduction Text"
+    }
+   ]
+  },
+  "2306.00814": {
+   "title": "Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis",
+   "authors": [
+    "Siuzdak, Hubert"
+   ],
+   "arxiv_date": "2023/06/01",
+   "url": "https://arxiv.org/abs/2306.00814",
+   "passages": [
+    {
+     "pattern": "Each block consists of a depthwise convolution, followed by an inv",
+     "passage": "r. It first embeds the input features into a hidden dimensionality and then applies a stack of 1D convolutional blocks. Each block consists of a depthwise convolution, followed by an inverted bottleneck that projects features into a higher dimensionality using pointwise convolution. GELU (Gaussian Error Linear Unit) activations are used within the bottleneck, and Layer Normalization ",
+     "nearest_preceding_heading_guess": "3.2 Model Backbone Vocos adapts ConvNeXt"
+    }
+   ]
+  }
+ },
+ "non_arxiv": {
+  "DeepGAN (doi:10.1145/3653876.3653893)": {
+   "metadata_source": "Crossref API (title, 7 authors, Proc. 2024 8th ICDSP, ACM, pp. 112-117, issued 2024-02-23)",
+   "abstract_source": "Semantic Scholar Graph API (ACM page returned HTTP 403)",
+   "abstract_excerpt": "we introduce an extension to HiFi-GAN, named DeepGAN, which utilizes depthwise separable convolution as the primary unit within the network, introduces a novel upsample module, and incorporates a lightweight excitation generation network",
+   "verification_level": "abstract (secondary API copy); full text not read"
+  },
+  "Tang et al. 2022, Journal of Signal Processing 38(9):1988-1998, doi:10.16798/j.issn.1003-0530.2022.09.021": {
+   "source": "journal article page (signal.ejournal.org.cn), fetched 2026-10-04",
+   "abstract_summary_from_page": "multi-scale convolution for Mel spectrograms and depthwise separable convolution replacing standard convolutions in HiFi-GAN; parameters reduced ~67.72%; GPU/CPU speed +11.72%/+28.98%; MOS and PESQ slightly improved",
+   "verification_level": "abstract (as rendered by fetch tool); full text not read"
+  },
+  "MISRNet (Interspeech 2022, pp.1631-1635, doi:10.21437/Interspeech.2022-11152)": {
+   "source": "ISCA archive abstract page + PDF read 2026-10-04",
+   "passages": [
+    "§1 p.1632: 'We also show that MISRNets achieve better speech quality than networks with other lightweight modules (i.e., depthwise separable convolution (DSC) [28, 29, 30, 31]).'",
+    "§3.2(4) + Table 5 p.1634: HiFi-DSC MOS 3.52±0.12 vs HiFi-MISR 4.07±0.10 (HiFi-GAN V2 4.09±0.10, Table 2); 'HiFi-DSC/iSTFT-DSC performed more poorly than HiFi-MISR/iSTFT-MISR'"
+   ],
+   "verification_level": "full text (PDF pages 1-4)"
+  },
+  "WaveNeXt (ASRU 2023)": {
+   "source": "NICT demo page with abstract + IEEE Xplore link 10389765, fetched 2026-10-04",
+   "abstract_excerpt": "Vocos ... ConvNeXt layers ... WaveNeXt, in which the inverse STFT layer in Vocos is replaced with a trainable linear layer",
+   "verification_level": "abstract"
+  }
+ }
+}

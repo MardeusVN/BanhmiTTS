@@ -1,0 +1,20 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{baseline_training_architecture.pdf}
+  \caption{Training architecture of the BanhmiTTS baseline. Posterior latents directly condition the waveform decoder, while their flow-transformed representations support monotonic alignment and KL supervision. The flow-based duration predictor is trained with duration likelihood and duration adversarial objectives. Waveform discrimination uses one scale discriminator and five period discriminators. Mel spectrograms are used only for reconstruction supervision in the illustrated path.}
+  \label{fig:baseline-training-architecture}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{baseline_inference_architecture.pdf}
+  \caption{Inference architecture of the BanhmiTTS baseline. Predicted durations determine the monotonic expansion of the text-conditioned Gaussian prior. Samples from the expanded prior pass through the inverse normalizing flow and the HiFi-GAN-style decoder to produce speech. The posterior encoder, MAS search, and discriminators are excluded from inference.}
+  \label{fig:baseline-inference-architecture}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{baseline_decoder_architecture.pdf}
+  \caption{Waveform decoder of the BanhmiTTS baseline. Three upsampling stages use factors of 8, 8, and 4, respectively. Each stage averages three dense ResBlock2 branches with kernels 3, 5, and 7 and dilation pairs (1,2), (2,6), and (3,12). Each branch consists of two residual convolution steps.}
+  \label{fig:baseline-decoder-architecture}
+\end{figure*}

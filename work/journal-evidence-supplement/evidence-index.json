@@ -1,0 +1,655 @@
+{
+ "created_utc": "2026-10-05T09:29:52.141194+00:00",
+ "package": "work/journal-evidence-supplement",
+ "method_note": "Read-only. No checkpoint unpickled in this round (bytes hashed; pickle bytes searched for key strings). Earlier rounds (2026-10-04/05) read checkpoints with torch.load(weights_only=False); fields derived from those reads are labelled in the reports.",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256_now": "3a3d00859c299349e1f745b8861d42337821f4cb0bfb4c7e94b1a3316f0d5fac",
+   "bytes": 4070,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "counts-and-data-provenance.md",
+   "sha256_now": "da66f8ca76b4c59ae1f614ee35bab80cf0b8d137b1ce332f45f807f31066e4e5",
+   "bytes": 6628,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "gap-crosswalk.md",
+   "sha256_now": "bbd4771949a9b0261a54c95e0ce9d9cc3d6fa753fd1ed2594ff6d2a7f681c248",
+   "bytes": 7278,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "missing-information.md",
+   "sha256_now": "5efeb86128315af73a74f7a7171d330b362042152fba19cb08a6b56639879919",
+   "bytes": 2526,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "run-artifact-binding.md",
+   "sha256_now": "64c7f884cd6e15140b97c360698d0d794413c941e2aaeb470ed40f543ccf9ad9",
+   "bytes": 6410,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "runtime-metadata.md",
+   "sha256_now": "7de476cd48dd4487b48a2a39b6217a50440dda20be5510212d6d4e4e70ea0197",
+   "bytes": 5866,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "training-confounders.md",
+   "sha256_now": "18454b5c976aa168dc040d0cbe28e32271f5336834a3945cb3a742f01f38a939",
+   "bytes": 5191,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "derived/copied_source_files.json",
+   "sha256_now": "614fd07a992605191750cc9753a86cde2f42f385b036c5d6d19209a942c2cc9e",
+   "bytes": 8250,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/harvard_runtime_fingerprints.json",
+   "sha256_now": "3a4fe1f14e6641e81d70c1fe8417561725782cec6735adbc033f16764f66b951",
+   "bytes": 2188,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/large_artifact_hashes_now.json",
+   "sha256_now": "c61cbf77c62391cd49375e2a5016fbbb66f74cc127f013fec03effde07d1960b",
+   "bytes": 1811,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/mrd_hann_window_keys_static.json",
+   "sha256_now": "e56706fe5646c52740aae25898ec777dd9c80e5c606893ceb19ba7a904b77a11",
+   "bytes": 1478,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/training_log_events.json",
+   "sha256_now": "569931cf827c96d9665ec68d795de205d7b8cda2ecff1e4f2e5c7375e7c8aeb4",
+   "bytes": 3231,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/wsl_source_vs_q01_snapshot.json",
+   "sha256_now": "bbc575c11ed45a04a9ffd3c05d2f93a50743766be1088d36d4aab6edc98aec36",
+   "bytes": 16922,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "scripts/build_index.py",
+   "sha256_now": "cf0550da44add55d4f3c071fd3cd676b626e250933dd703ccc15d7c094f80be5",
+   "bytes": 8034,
+   "source_type": "script_this_round",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Read-only collection/indexing."
+  },
+  {
+   "path": "scripts/collect_supplement.py",
+   "sha256_now": "c5806279bd840895fe35dae6d5e333e65703a1721abeefe3a59cfa9d056687e1",
+   "bytes": 9527,
+   "source_type": "script_this_round",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Read-only collection/indexing."
+  },
+  {
+   "path": "source-files/transcript_excerpts_2026-10-03.md",
+   "sha256_now": "2a2b266eed6c50f45c51b68ac9a9af4e584cfdc8b25edef79c890ac0b0db213b",
+   "bytes": 4553,
+   "source_type": "transcript_record: verbatim tool_use/tool_result",
+   "original_locator": "C:/Users/duyng/.claude/projects/c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl lines L33343, L33590-33591, L33634-33635, L33639, L33645",
+   "origin_recorded": {
+    "record_sha256": "per entry in file",
+    "runtime_hash": null
+   },
+   "limits": "Transcript file itself not included (growing)."
+  },
+  {
+   "path": "source-files/count_scripts/count_flops.py",
+   "sha256_now": "dc0a97b5290feb01fe1eb75b10f36e18cde4191c796cfe8dcff2c428ee866822",
+   "bytes": 3427,
+   "source_type": "original_raw: counting script (current bytes)",
+   "original_locator": "WSL:/tmp/count_flops.py",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-19T21:15:06Z",
+    "first_output_record": "transcript L28903 2026-09-19T21:15:09Z",
+    "runtime_hash": null
+   },
+   "limits": "Byte-equal to origin on 2026-10-05; mtime is an observation only, not proof these bytes ran at the recorded output."
+  },
+  {
+   "path": "source-files/count_scripts/count_flops_seq.py",
+   "sha256_now": "e12ac83c9aad68ef8959885e47f3213996576dc6f179307a5895cb71d05c82ea",
+   "bytes": 4496,
+   "source_type": "original_raw: counting script (current bytes)",
+   "original_locator": "WSL:/tmp/count_flops_seq.py",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-30T17:50:44Z",
+    "first_output_record": "transcript L32267 2026-09-30T17:50:49Z",
+    "runtime_hash": null
+   },
+   "limits": "Byte-equal to origin on 2026-10-05; mtime is an observation only, not proof these bytes ran at the recorded output."
+  },
+  {
+   "path": "source-files/count_scripts/count_outputs_transcript_records.md",
+   "sha256_now": "d8e2a937d3ebbbdbfa2e2ebaf3eb4aa497de81218e47a249c5106477fae4f249",
+   "bytes": 6536,
+   "source_type": "transcript_record: verbatim tool output",
+   "original_locator": "C:/Users/duyng/.claude/projects/c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl lines L23613, L28740, L28903, L32267, L33836",
+   "origin_recorded": {
+    "record_sha256": "per entry in file",
+    "runtime_hash": null
+   },
+   "limits": "Captured by the assistant session; record sha256 given per entry."
+  },
+  {
+   "path": "source-files/count_scripts/count_params.py",
+   "sha256_now": "b99362400bad34430de8a56745f72ed0f893bd861dfc4bd699376f0bd1fcd455",
+   "bytes": 2029,
+   "source_type": "original_raw: counting script (current bytes)",
+   "original_locator": "WSL:/home/capstone/scripts/harvard/count_params.py",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-10-03T20:33:15Z",
+    "first_output_record": "transcript L33836 2026-10-03T20:33:22Z",
+    "runtime_hash": null
+   },
+   "limits": "Byte-equal to origin on 2026-10-05; mtime is an observation only, not proof these bytes ran at the recorded output."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__baseline_v2_noclip__lightning_logs__version_0__hparams.yaml",
+   "sha256_now": "2be9f7a691e21e0a8b7d3812d4022e6652dda21de162daba2804a1dc7df773eb",
+   "bytes": 2530,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/baseline_v2_noclip/lightning_logs/version_0/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-26T17:44:44.696579+00:00",
+    "source_ctime_utc": "2026-08-26T17:44:44.696579+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__baseline_v2_noclip__lightning_logs__version_1__hparams.yaml",
+   "sha256_now": "cbbe229293aa30e974b99fea9d4403bebef582b8214896d9b86f0d0f78c92f2c",
+   "bytes": 2610,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/baseline_v2_noclip/lightning_logs/version_1/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-27T03:59:54.061899+00:00",
+    "source_ctime_utc": "2026-08-27T03:59:54.061899+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__baseline_v2_noclip__lightning_logs__version_2__hparams.yaml",
+   "sha256_now": "98d7c437c5fb5228d9907277ff71784ebbf82aac74a1af9559cb2f89e5646e09",
+   "bytes": 2611,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/baseline_v2_noclip/lightning_logs/version_2/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-31T21:08:39.798170+00:00",
+    "source_ctime_utc": "2026-08-31T21:08:39.798170+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__mrf_111_run_500ep__lightning_logs__version_0__hparams.yaml",
+   "sha256_now": "5577fe34e2389a2a24e8e8688ebc86107f4dd08b002f3ed2bc35022b28f08b37",
+   "bytes": 2569,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/mrf_111_run_500ep/lightning_logs/version_0/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-10T18:42:14.745107+00:00",
+    "source_ctime_utc": "2026-09-10T18:42:14.745107+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__mrf_111_run_500ep__lightning_logs__version_1__hparams.yaml",
+   "sha256_now": "c04a46cdf77ed3a2495a920f03f39ab312c953cf44756bf55ac2b2a8dc9d772d",
+   "bytes": 2620,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/mrf_111_run_500ep/lightning_logs/version_1/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-12T21:03:29.713916+00:00",
+    "source_ctime_utc": "2026-09-12T21:03:29.713916+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__mrf_111_run_500ep__lightning_logs__version_2__hparams.yaml",
+   "sha256_now": "1cff2daadc19705d72ed87b7dfe99dccb3e06d9847064acb9bf5fd57fc67420b",
+   "bytes": 2620,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/mrf_111_run_500ep/lightning_logs/version_2/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-16T03:22:29.644459+00:00",
+    "source_ctime_utc": "2026-09-16T03:22:29.644459+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__seq111_final__lightning_logs__version_0__hparams.yaml",
+   "sha256_now": "17143ce6077301bfe5edabc8fc79f0453ae9f38831cb184de05bdda34158a53c",
+   "bytes": 2578,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/seq111_final/lightning_logs/version_0/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-23T16:56:10.598467+00:00",
+    "source_ctime_utc": "2026-09-23T16:56:10.598467+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__seq111_final__lightning_logs__version_1__hparams.yaml",
+   "sha256_now": "fc1a8e56b696943a83b70a16ac929985492cc9602a955e379183e09b825fa4ef",
+   "bytes": 2623,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/seq111_final/lightning_logs/version_1/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-28T12:44:21.858691+00:00",
+    "source_ctime_utc": "2026-09-28T12:44:21.858691+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/hparams/home__capstone__seq111_final__lightning_logs__version_2__hparams.yaml",
+   "sha256_now": "fc1a8e56b696943a83b70a16ac929985492cc9602a955e379183e09b825fa4ef",
+   "bytes": 2623,
+   "source_type": "original_raw: Lightning hparams.yaml per session (contemporaneous)",
+   "original_locator": "/home/capstone/seq111_final/lightning_logs/version_2/hparams.yaml",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-29T15:34:01.707035+00:00",
+    "source_ctime_utc": "2026-09-29T15:34:01.707035+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Written by Lightning at session start; not hash-locked at the time."
+  },
+  {
+   "path": "source-files/launch_scripts/home__capstone__scripts__launch_baseline_v2_noclip.sh",
+   "sha256_now": "0abcb58f859d094fca10fa4047b63e6f5e7ccc51af14e5eb5f89e65ec0708a6b",
+   "bytes": 1162,
+   "source_type": "original_raw: launch/resume shell script",
+   "original_locator": "/home/capstone/scripts/launch_baseline_v2_noclip.sh",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-26T17:44:33.897448+00:00",
+    "source_ctime_utc": "2026-08-26T17:44:33.897448+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Current bytes of the script file; execution record is the training log."
+  },
+  {
+   "path": "source-files/launch_scripts/home__capstone__scripts__resume_baseline_v2_withclip.sh",
+   "sha256_now": "7e271fb64d90aff2c26d944aa9cb23a44a8a3fa9b0fa8e322188e14e4efab224",
+   "bytes": 1327,
+   "source_type": "original_raw: launch/resume shell script",
+   "original_locator": "/home/capstone/scripts/resume_baseline_v2_withclip.sh",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-27T03:59:44.749915+00:00",
+    "source_ctime_utc": "2026-08-27T03:59:44.749915+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Current bytes of the script file; execution record is the training log."
+  },
+  {
+   "path": "source-files/scorer_install_metadata_current/home__capstone__env__lib__python3.10__site-packages__openai_whisper-20250625.dist-info__METADATA",
+   "sha256_now": "0fe3c19a1d04c1bee90a86098ff295f44ba71d6e7c932104ab31a863454509ed",
+   "bytes": 9385,
+   "source_type": "current_environment: installed package metadata",
+   "original_locator": "/home/capstone/env/lib/python3.10/site-packages/openai_whisper-20250625.dist-info/METADATA",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-20T04:29:49.661585+00:00",
+    "source_ctime_utc": "2026-08-20T04:29:49.661585+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Describes the CURRENT install, not the historical run."
+  },
+  {
+   "path": "source-files/scorer_install_metadata_current/home__capstone__env__lib__python3.10__site-packages__utmosv2-1.3.1.dev0.dist-info__METADATA",
+   "sha256_now": "3f6cdccde66c335a1f8985114cc9e08b1c94e55feba0be80cbb0cd318a851745",
+   "bytes": 11403,
+   "source_type": "current_environment: installed package metadata",
+   "original_locator": "/home/capstone/env/lib/python3.10/site-packages/utmosv2-1.3.1.dev0.dist-info/METADATA",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-24T14:19:59.107533+00:00",
+    "source_ctime_utc": "2026-08-24T14:19:59.107533+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Describes the CURRENT install, not the historical run."
+  },
+  {
+   "path": "source-files/scorer_install_metadata_current/home__capstone__env__lib__python3.10__site-packages__utmosv2-1.3.1.dev0.dist-info__direct_url.json",
+   "sha256_now": "520ef75a8a5893ec4ff891fc27a647f122a432520c80521b122064175ac95039",
+   "bytes": 141,
+   "source_type": "current_environment: installed package metadata",
+   "original_locator": "/home/capstone/env/lib/python3.10/site-packages/utmosv2-1.3.1.dev0.dist-info/direct_url.json",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-08-24T14:19:59.139611+00:00",
+    "source_ctime_utc": "2026-08-24T14:19:59.139611+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Describes the CURRENT install, not the historical run."
+  },
+  {
+   "path": "source-files/training_logs/home__capstone__baseline_v2_noclip__train.log",
+   "sha256_now": "b4d27df464b78e5eb4076d6b2dc5b84258a6590c75b6616b8fed936a5312e505",
+   "bytes": 365436,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/home/capstone/baseline_v2_noclip/train.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-02T21:31:54.292449+00:00",
+    "source_ctime_utc": "2026-09-02T21:31:54.292449+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  },
+  {
+   "path": "source-files/training_logs/tmp__mrf_111_resume_1000.log",
+   "sha256_now": "231f8248dab8ac998f836afb0f798cbabc1a82fd8ce308c35e51b11a8511160e",
+   "bytes": 264021,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/tmp/mrf_111_resume_1000.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-14T16:42:19.550210+00:00",
+    "source_ctime_utc": "2026-09-14T16:42:19.550210+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  },
+  {
+   "path": "source-files/training_logs/tmp__mrf_111_resume_1500.log",
+   "sha256_now": "0878acc634a7b40cf533222eacec3a1042ce96358580f13dfca700a69db9c64c",
+   "bytes": 227798,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/tmp/mrf_111_resume_1500.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-17T23:06:34.965264+00:00",
+    "source_ctime_utc": "2026-09-17T23:06:34.965264+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  },
+  {
+   "path": "source-files/training_logs/tmp__mrf_111_train.log",
+   "sha256_now": "9a71b88d7893ce7d3e88679118525b6f2dd1a49278805d49d99fa34f65a1b061",
+   "bytes": 264874,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/tmp/mrf_111_train.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-12T14:55:38.912563+00:00",
+    "source_ctime_utc": "2026-09-12T14:55:38.912563+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  },
+  {
+   "path": "source-files/training_logs/tmp__seq111_final.log",
+   "sha256_now": "c833187802b81478f130d231436cfd1a781a65890371e7e8fab669795705e1db",
+   "bytes": 399843,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/tmp/seq111_final.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-28T12:37:45.233422+00:00",
+    "source_ctime_utc": "2026-09-28T12:37:45.233422+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  },
+  {
+   "path": "source-files/training_logs/tmp__seq111_final_resume2.log",
+   "sha256_now": "d77b72b23e8d8cd2538ed12ee2ae2f144e4f6284894a85a78083ba910ad25044",
+   "bytes": 64849,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/tmp/seq111_final_resume2.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-29T07:53:18.468843+00:00",
+    "source_ctime_utc": "2026-09-29T07:53:18.468843+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  },
+  {
+   "path": "source-files/training_logs/tmp__seq111_final_resume3.log",
+   "sha256_now": "e26726558473a33e5d8e25886c1b8d0725cc3995e86c6d2ed7a1775b9a4da25e",
+   "bytes": 48935,
+   "source_type": "original_raw: training stdout log (contemporaneous)",
+   "original_locator": "/tmp/seq111_final_resume3.log",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-09-30T04:54:18.084214+00:00",
+    "source_ctime_utc": "2026-09-30T04:54:18.084214+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
+  }
+ ],
+ "prior_package_files": [
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/JOURNAL_EVIDENCE_CONTEXT.md",
+   "exists_2026_10_05": true,
+   "sha256_now": "f733f3d73a9d07dcbbf50752159d7540d250a72129df94b4b63cce3be0a5ed9b"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence-manifest.csv",
+   "exists_2026_10_05": true,
+   "sha256_now": "681015f3fac122451ab29f11b299cab3a765224d354bdb2db93c1c247ae6b255"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/A_inventory/checkpoint_metadata_now.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "c08937674b438ce865c3d36b93ad69014f380202df14adc3f326b3469f743e9d"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/raw/harvard_run_all.log",
+   "exists_2026_10_05": true,
+   "sha256_now": "76a3e4101d21b3feb2c186153a9b0c03de5b3be40ef77b43e79834f159aac729"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/raw/scripts_original/run_all.sh",
+   "exists_2026_10_05": true,
+   "sha256_now": "eabf4254adb4b19eb40433c178b6f68034b7845345aa05c72667d798e031aaf0"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/raw/scripts_original/synth_banhmi.py",
+   "exists_2026_10_05": true,
+   "sha256_now": "23b2548d22689e180b4376708c87a804d136d45d4d62e2736ab483ee6de5d903"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/raw/scripts_original/synth_piper.py",
+   "exists_2026_10_05": true,
+   "sha256_now": "4f40fe06e3d68a75c39bd181871080bd8eac736e454dd36bb152f8d5be77897e"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/raw/scripts_original/score.py",
+   "exists_2026_10_05": true,
+   "sha256_now": "1bdd3994e68902dd1998f7b4c5934b1034bfb3ac77468e8524d1b8c547291c87"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/raw/scripts_original/build_harvard_testset.py",
+   "exists_2026_10_05": true,
+   "sha256_now": "ec1bdee9c0db0a42d763f476c01cacadcdea738b4ff3a9ac4b53153af3a3d86c"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/B_harvard/wav_inventory.csv",
+   "exists_2026_10_05": true,
+   "sha256_now": "d5741293a1d316c5904e1e65d0db06a8c9b8dcbcf912c231f62f8cdd85e2d4b6"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/C_data_split/data_split_checks_recomputed.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "83f654636cab447e03a333e719775ded5c28133fb2b40ca3300088b2afabfa89"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/C_data_split/prior_round_q03/TENSORBOARD_VAL_HEADS.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "269a28250a95286894f352e85ec7cbfcda5a417ed5bbbd437d6c8a242df48bb9"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/C_data_split/prior_round_q03/MRF_SPLIT_RECONSTRUCTED_VALIDATED.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "aea18304bb060613dadfaf7154ec4ecc57037fda148798ea07f3290757c8d277"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/C_data_split/prior_round_q03/baseline_v0_to_baseline_v2_flows.py.diff",
+   "exists_2026_10_05": true,
+   "sha256_now": "9ee5e7a0c44b3d70c44e1dde9835c7e4341623e8af91545d4caa3403a0c34d1c"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/C_data_split/prior_round_q03/mrf_v0_to_seq_v0_training.py.diff",
+   "exists_2026_10_05": true,
+   "sha256_now": "4fa58e1ed22406114650f4df7a681719b915c74db8cc314ccdb2dc59cee4bb7b"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/D_architecture/counts_banhmi_recomputed.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "e65450ba49e1d65d64bdac8ddb462afa129fb28ae6fad2f427fd0409c8815b36"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/D_architecture/counts_piper_recomputed.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "e7d1f94740a71827181536c390f36bbca2db0d16e2319b981f78e5c58d77eb91"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/E_onnx_ptq/onnx_inventory_inspected_now.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "86ae3c7488b35784441390d0f7c5d3c4bbff86316c41a9ec4d60e117af20a455"
+  },
+  {
+   "path_from_BanhmiTTS_root": "journal-evidence-package/evidence/E_onnx_ptq/historical_calibration60_recomputed.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "41154000e3430b0e26fbc7810d7e1538d54b3b4736f16be24e3d540da41403fa"
+  },
+  {
+   "path_from_BanhmiTTS_root": "work/mobilenetv2-verification/mobilenetv2-verification.md",
+   "exists_2026_10_05": true,
+   "sha256_now": "c05b14843afeab5cfc5ad2cfdc23084f05c25df5b2e322a07db73ad62d797edb"
+  },
+  {
+   "path_from_BanhmiTTS_root": "work/mobilenetv2-verification/author-responses.md",
+   "exists_2026_10_05": true,
+   "sha256_now": "b326177eb393bd71b66fd7f87f305a1e12fcb08e284507458e8e8005fd5db682"
+  },
+  {
+   "path_from_BanhmiTTS_root": "work/mobilenetv2-verification/expansion-sweep.md",
+   "exists_2026_10_05": true,
+   "sha256_now": "25f4c5df3cd7141a3182b99f29c28e3dc8dea609227113b7d56ab066419f56b3"
+  },
+  {
+   "path_from_BanhmiTTS_root": "work/mobilenetv2-verification/evidence-index.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "31ccdd5b612723da9eb1c279a4558c669a3cab16d6387e85ccd161c0fb29003f"
+  },
+  {
+   "path_from_BanhmiTTS_root": "docs/evidence/q01_2026-10-04/FILE_MANIFEST.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "0ea382ea865ee491762a63873b414db6c91fd5056590a114bb8d76096bd17677"
+  },
+  {
+   "path_from_BanhmiTTS_root": "docs/evidence/q03_q04_completion_2026-10-04/SOURCE_HISTORY_RECOVERY.json",
+   "exists_2026_10_05": true,
+   "sha256_now": "e1481dba3f5d49332bd90915eeab03a5b1b6852b07db847b4a7ca99d11c891a1"
+  }
+ ],
+ "large_artifacts_not_included": [
+  {
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+   "sha256_now": "921b0f6d7bfc82e40a056bcf095ae11efeec576c3f21280eb9cd15712b0ad7b2",
+   "bytes": 867027556,
+   "mtime_utc": "2026-09-02T20:46:28.071569+00:00",
+   "ctime_utc": "2026-09-02T20:46:28.071569+00:00",
+   "reason": "model weights / large file; hash only"
+  },
+  {
+   "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+   "sha256_now": "7ab302dcd80af326b567423751847855c958d1ab9d2a269ba3f7ca46e8fad466",
+   "bytes": 864465901,
+   "mtime_utc": "2026-09-17T13:20:38.423094+00:00",
+   "ctime_utc": "2026-09-17T13:20:38.423094+00:00",
+   "reason": "model weights / large file; hash only"
+  },
+  {
+   "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+   "sha256_now": "c4670261a9c775da54691ccccd6d6f20e10aed4aec99638eaa3125877917f385",
+   "bytes": 863851145,
+   "mtime_utc": "2026-09-29T23:19:08.022518+00:00",
+   "ctime_utc": "2026-09-29T23:19:08.022518+00:00",
+   "reason": "model weights / large file; hash only"
+  },
+  {
+   "path": "/home/capstone/piper_original/lj-med_1000.ckpt",
+   "sha256_now": "dcf2449bdbdaad09256a08dfac211c59f6b36ce8d3f244fd844a9eb1d7384c7c",
+   "bytes": 845889993,
+   "mtime_utc": "2026-09-30T19:38:56.339255+00:00",
+   "ctime_utc": "2026-09-30T19:38:56.339255+00:00",
+   "reason": "model weights / large file; hash only"
+  },
+  {
+   "path": "/home/dev/.cache/whisper/small.pt",
+   "sha256_now": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+   "bytes": 483617219,
+   "mtime_utc": "2026-08-20T04:32:44.555330+00:00",
+   "ctime_utc": "2026-08-20T04:32:44.555330+00:00",
+   "reason": "model weights / large file; hash only"
+  },
+  {
+   "path": "/home/dev/.cache/utmosv2/models/fusion_stage3/fold0_s42_best_model.pth",
+   "sha256_now": "c8149d988e4bbf3f347e6966b5d769de347a5f8c59ffca1dc4bd4bf5b8585e57",
+   "bytes": 818531314,
+   "mtime_utc": "2026-06-21T20:22:24.422153+00:00",
+   "ctime_utc": "2026-06-21T20:22:24.422153+00:00",
+   "reason": "model weights / large file; hash only"
+  }
+ ]
+}

@@ -1,0 +1,675 @@
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+DEBUG:banhmi_train.train:Namespace(dataset_dir='training_output/ljspeech/medium', checkpoint_epochs=1, quality='medium', config=PosixPath('configs/banhmi_mb_sequential_111.yaml'), use_bigvgan=None, logger=True, enable_checkpointing=True, default_root_dir='/home/capstone/seq111_final', gradient_clip_val=None, gradient_clip_algorithm=None, num_nodes=1, num_processes=None, devices='2', gpus=None, auto_select_gpus=False, tpu_cores=None, ipus=None, enable_progress_bar=True, overfit_batches=0.0, track_grad_norm=-1, check_val_every_n_epoch=1, fast_dev_run=False, accumulate_grad_batches=None, max_epochs=1500, min_epochs=None, max_steps=-1, min_steps=None, max_time=None, limit_train_batches=None, limit_val_batches=None, limit_test_batches=None, limit_predict_batches=None, val_check_interval=None, log_every_n_steps=50, accelerator='gpu', strategy='ddp', sync_batchnorm=False, precision='bf16', enable_model_summary=True, weights_save_path=None, num_sanity_val_steps=2, resume_from_checkpoint='/home/capstone/seq111_final/checkpoints/last.ckpt', profiler=None, benchmark=None, deterministic=None, reload_dataloaders_every_n_epochs=0, auto_lr_find=False, replace_sampler_ddp=True, detect_anomaly=False, auto_scale_batch_size=False, plugins=None, amp_backend='native', amp_level=None, move_metrics_to_cpu=False, multiple_trainloader_mode='max_size_cycle', batch_size=16, num_workers=1, num_val_examples=100, num_test_examples=500, num_audio_samples=5, max_phoneme_ids=None, hidden_channels=192, inter_channels=192, filter_channels=768, n_layers=6, n_heads=2, c_mel=45, c_kl=1.0, posterior_encoder_layers=16, posterior_encoder_kernel_size=5, posterior_encoder_dilation_rate=1, flow_n_flows=4, flow_kernel_size=5, flow_dilation_rate=1, mas_noise_scale_initial=0.01, mas_noise_scale_decay=2e-06, use_snake=False, use_mrd=False, use_vocos=False, vocos_dim=512, vocos_intermediate_dim=1536, vocos_num_layers=8, vocos_mrd_loss_coeff=0.1, use_f0=False, seed=1234)
+Using bfloat16 Automatic Mixed Precision (AMP)
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/checkpoint_connector.py:52: LightningDeprecationWarning: Setting `Trainer(resume_from_checkpoint=)` is deprecated in v1.5 and will be removed in v1.7. Please pass `Trainer.fit(ckpt_path=)` directly instead.
+  rank_zero_deprecation(
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+DEBUG:banhmi_train.train:Checkpoints: best (by val_loss_mel) + last, checked every 1 epoch(s)
+INFO:banhmi_train.train:Applying overrides from configs/banhmi_mb_sequential_111.yaml: {'hidden_channels': 192, 'inter_channels': 192, 'filter_channels': 768, 'n_heads': 2, 'n_layers': 6, 'kernel_size': 3, 'p_dropout': 0.1, 'resblock': 'mb', 'mb_expansion': [1, 1, 1], 'resblock_kernel_sizes': [3, 5, 7], 'resblock_dilation_sizes': [[1, 2], [2, 6], [3, 12]], 'upsample_rates': [8, 8, 4], 'upsample_initial_channel': 256, 'upsample_kernel_sizes': [16, 16, 8], 'use_snake': True, 'flow_kernel_size': 5, 'flow_dilation_rate': 1, 'flow_n_flows': 4, 'mas_noise_scale_initial': 0.01, 'mas_noise_scale_decay': 2e-06, 'posterior_encoder_kernel_size': 5, 'posterior_encoder_dilation_rate': 1, 'posterior_encoder_layers': 16, 'use_mrd': True}
+/home/capstone/env/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+DEBUG:banhmi_train.train:Namespace(dataset_dir='training_output/ljspeech/medium', checkpoint_epochs=1, quality='medium', config=PosixPath('configs/banhmi_mb_sequential_111.yaml'), use_bigvgan=None, logger=True, enable_checkpointing=True, default_root_dir='/home/capstone/seq111_final', gradient_clip_val=None, gradient_clip_algorithm=None, num_nodes=1, num_processes=None, devices='2', gpus=None, auto_select_gpus=False, tpu_cores=None, ipus=None, enable_progress_bar=True, overfit_batches=0.0, track_grad_norm=-1, check_val_every_n_epoch=1, fast_dev_run=False, accumulate_grad_batches=None, max_epochs=1500, min_epochs=None, max_steps=-1, min_steps=None, max_time=None, limit_train_batches=None, limit_val_batches=None, limit_test_batches=None, limit_predict_batches=None, val_check_interval=None, log_every_n_steps=50, accelerator='gpu', strategy='ddp', sync_batchnorm=False, precision='bf16', enable_model_summary=True, weights_save_path=None, num_sanity_val_steps=2, resume_from_checkpoint='/home/capstone/seq111_final/checkpoints/last.ckpt', profiler=None, benchmark=None, deterministic=None, reload_dataloaders_every_n_epochs=0, auto_lr_find=False, replace_sampler_ddp=True, detect_anomaly=False, auto_scale_batch_size=False, plugins=None, amp_backend='native', amp_level=None, move_metrics_to_cpu=False, multiple_trainloader_mode='max_size_cycle', batch_size=16, num_workers=1, num_val_examples=100, num_test_examples=500, num_audio_samples=5, max_phoneme_ids=None, hidden_channels=192, inter_channels=192, filter_channels=768, n_layers=6, n_heads=2, c_mel=45, c_kl=1.0, posterior_encoder_layers=16, posterior_encoder_kernel_size=5, posterior_encoder_dilation_rate=1, flow_n_flows=4, flow_kernel_size=5, flow_dilation_rate=1, mas_noise_scale_initial=0.01, mas_noise_scale_decay=2e-06, use_snake=False, use_mrd=False, use_vocos=False, vocos_dim=512, vocos_intermediate_dim=1536, vocos_num_layers=8, vocos_mrd_loss_coeff=0.1, use_f0=False, seed=1234)
+DEBUG:banhmi_train.train:Checkpoints: best (by val_loss_mel) + last, checked every 1 epoch(s)
+INFO:banhmi_train.train:Applying overrides from configs/banhmi_mb_sequential_111.yaml: {'hidden_channels': 192, 'inter_channels': 192, 'filter_channels': 768, 'n_heads': 2, 'n_layers': 6, 'kernel_size': 3, 'p_dropout': 0.1, 'resblock': 'mb', 'mb_expansion': [1, 1, 1], 'resblock_kernel_sizes': [3, 5, 7], 'resblock_dilation_sizes': [[1, 2], [2, 6], [3, 12]], 'upsample_rates': [8, 8, 4], 'upsample_initial_channel': 256, 'upsample_kernel_sizes': [16, 16, 8], 'use_snake': True, 'flow_kernel_size': 5, 'flow_dilation_rate': 1, 'flow_n_flows': 4, 'mas_noise_scale_initial': 0.01, 'mas_noise_scale_decay': 2e-06, 'posterior_encoder_kernel_size': 5, 'posterior_encoder_dilation_rate': 1, 'posterior_encoder_layers': 16, 'use_mrd': True}
+/home/capstone/env/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json
+Initializing distributed: GLOBAL_RANK: 1, MEMBER: 2/2
+Initializing distributed: GLOBAL_RANK: 0, MEMBER: 1/2
+----------------------------------------------------------------------------------------------------
+distributed_backend=nccl
+All distributed processes registered. Starting with 2 processes
+----------------------------------------------------------------------------------------------------
+
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:616: UserWarning: Checkpoint directory /home/capstone/seq111_final/checkpoints exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+Restoring states from the checkpoint path at /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+LOCAL_RANK: 1 - CUDA_VISIBLE_DEVICES: [0,1]
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/lightning_logs/version_1/hparams.yaml
+Restored all states from the checkpoint file at /home/capstone/seq111_final/checkpoints/last.ckpt
+/home/capstone/env/lib/python3.10/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/data_connector.py:236: PossibleUserWarning: The dataloader, val_dataloader 0, does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` (try 24 which is the number of cpus on this machine) in the `DataLoader` init to improve performance.
+  rank_zero_warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/data.py:98: UserWarning: Trying to infer the `batch_size` from an ambiguous collection. The batch size we found is 16. To avoid any miscalculations, use `self.log(..., batch_size=batch_size)`.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('mas_noise_scale', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_f0', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_mel', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_kl', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_dur', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_gen', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_fm', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_gen_mrd', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_dur_gen', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_gen_all', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_disc', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_disc_mrd', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_disc_dur', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/logger_connector/result.py:535: PossibleUserWarning: It is recommended to use `self.log('loss_disc_all', ..., sync_dist=True)` when logging on epoch level in distributed setting to accumulate the metric across devices.
+  warning_cache.warn(
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/trainer/connectors/data_connector.py:236: PossibleUserWarning: The dataloader, train_dataloader, does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` (try 24 which is the number of cpus on this machine) in the `DataLoader` init to improve performance.
+  rank_zero_warn(
+warning: audio amplitude out of range, auto clipped.
+/home/capstone/env/lib/python3.10/site-packages/torch/autograd/graph.py:979: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [1, 9, 96], strides() = [149664, 96, 1]
+bucket_view.sizes() = [1, 9, 96], strides() = [864, 96, 1] (Triggered internally at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/reducer.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/capstone/env/lib/python3.10/site-packages/torch/autograd/graph.py:979: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [1, 9, 96], strides() = [114528, 96, 1]
+bucket_view.sizes() = [1, 9, 96], strides() = [864, 96, 1] (Triggered internally at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/reducer.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/data.py:98: UserWarning: Trying to infer the `batch_size` from an ambiguous collection. The batch size we found is 4. To avoid any miscalculations, use `self.log(..., batch_size=batch_size)`.
+  warning_cache.warn(
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=1188-val_loss_mel=19.1579.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W928 22:45:25.001698000 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W928 22:50:05.448529368 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W928 23:07:27.819496968 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W928 23:54:02.899526886 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank1]:[W928 23:58:51.364995290 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 00:01:03.053824105 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 00:13:38.565214924 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 00:17:32.898284742 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 00:23:48.856675095 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 00:54:30.868930527 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 01:03:07.442019657 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 01:05:19.153141364 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 1 of 21160 steps so far (0.0047%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1224, 383, [223, 261, 209, 245, 271, 225, 211, 165, 223, 181, 171, 211, 181, 201, 185, 181])
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 1 of 21160 steps so far (0.0047%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1224, 383, [197, 245, 237, 197, 221, 173, 183, 201, 205, 165, 213, 189, 193, 183, 159, 193])
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 01:27:47.251992845 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 01:34:38.690022276 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 02:09:15.275886265 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 02:16:24.677298663 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+[rank0]:[W929 02:18:21.747061577 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+[rank0]:[W929 02:18:46.917543829 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 02:45:16.024995547 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 03:18:34.790435939 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 03:20:45.936851357 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 03:25:41.438705534 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank1]:[W929 03:29:48.844222811 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 03:31:52.072922864 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank1]:[W929 03:33:47.331367831 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 03:47:43.678057363 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 04:03:09.162390964 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=1256-val_loss_mel=19.1331.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 04:31:47.425502311 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 04:39:05.841803062 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 04:49:18.636875373 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 05:00:20.189849346 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 05:36:08.584233544 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank1]:[W929 05:36:21.991683600 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 05:58:08.964331482 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+[rank0]:[W929 05:59:05.324149267 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 06:06:12.908788375 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 06:44:07.842323343 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank0]:[W929 06:45:41.677029367 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 2 of 43896 steps so far (0.0046%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1282, 383, [135, 119, 127, 141, 97, 149, 143, 125, 121, 109, 115, 149, 111, 119, 105, 123])
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 2 of 43896 steps so far (0.0046%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1282, 383, [327, 283, 295, 293, 297, 303, 271, 239, 261, 243, 227, 291, 247, 247, 253, 299])
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 07:01:38.594606354 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 192937984 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 07:58:57.131152239 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 192937984 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 08:21:07.458310237 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=1298-val_loss_mel=19.1507.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 08:32:40.794445524 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 08:50:50.240899662 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 09:07:05.053908574 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 09:11:07.844918913 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank1]:[W929 09:12:11.837071730 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 09:17:39.389222381 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 09:43:16.788427176 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 09:54:37.333122143 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 3 of 56398 steps so far (0.0053%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1314, 341, [161, 187, 183, 157, 181, 167, 165, 165, 161, 141, 145, 149, 137, 147, 145, 137])
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 3 of 56398 steps so far (0.0053%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1314, 341, [335, 347, 335, 289, 307, 323, 283, 301, 307, 311, 331, 301, 299, 259, 291, 319])
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 10:03:43.696788006 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 10:14:13.338744641 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 192937984 bytes (free: 0, total: 12878086144).
+[rank1]:[W929 10:17:48.727818093 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 10:20:57.500493515 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 10:51:27.242588524 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 11:01:13.445308748 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=1326-val_loss_mel=19.1025.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 11:18:13.100873927 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 4 of 62684 steps so far (0.0064%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1330, 355, [229, 233, 217, 243, 203, 207, 207, 221, 211, 181, 209, 175, 185, 207, 179, 175])
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 4 of 62684 steps so far (0.0064%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1330, 355, [225, 197, 203, 231, 231, 199, 213, 165, 209, 193, 201, 203, 185, 171, 169, 163])
+[rank0]:[W929 11:29:03.349596594 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 11:39:58.225889817 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 12:00:28.812285823 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=1339-val_loss_mel=19.1020.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 12:31:19.341958254 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 12:38:41.695099461 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 12:57:45.129671988 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 13:15:24.804390962 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+[rank1]:[W929 13:18:51.237114254 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+warning: audio amplitude out of range, auto clipped.
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=1349-val_loss_mel=19.0479.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 5 of 70371 steps so far (0.0071%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1350, 202, [171, 167, 175, 187, 197, 171, 159, 167, 145, 127, 167, 157, 139, 151, 139, 165])
+WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 5 of 70371 steps so far (0.0071%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1350, 202, [331, 337, 351, 327, 333, 269, 337, 317, 307, 335, 321, 351, 321, 291, 335, 305])
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 13:28:26.540519411 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 13:40:45.381139117 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 13:50:36.507792838 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 14:04:23.401988929 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2097152 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank1]:[W929 14:31:03.207408559 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt
+[rank0]:[W929 14:50:39.369218031 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 195035136 bytes (free: 0, total: 12878086144).
+DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/last.ckpt

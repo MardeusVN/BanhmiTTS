@@ -1,0 +1,39 @@
+{
+ "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt": {
+  "sha256_now": "921b0f6d7bfc82e40a056bcf095ae11efeec576c3f21280eb9cd15712b0ad7b2",
+  "bytes": 867027556,
+  "mtime_utc": "2026-09-02T20:46:28.071569+00:00",
+  "ctime_utc": "2026-09-02T20:46:28.071569+00:00"
+ },
+ "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt": {
+  "sha256_now": "7ab302dcd80af326b567423751847855c958d1ab9d2a269ba3f7ca46e8fad466",
+  "bytes": 864465901,
+  "mtime_utc": "2026-09-17T13:20:38.423094+00:00",
+  "ctime_utc": "2026-09-17T13:20:38.423094+00:00"
+ },
+ "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt": {
+  "sha256_now": "c4670261a9c775da54691ccccd6d6f20e10aed4aec99638eaa3125877917f385",
+  "bytes": 863851145,
+  "mtime_utc": "2026-09-29T23:19:08.022518+00:00",
+  "ctime_utc": "2026-09-29T23:19:08.022518+00:00"
+ },
+ "/home/capstone/piper_original/lj-med_1000.ckpt": {
+  "sha256_now": "dcf2449bdbdaad09256a08dfac211c59f6b36ce8d3f244fd844a9eb1d7384c7c",
+  "bytes": 845889993,
+  "mtime_utc": "2026-09-30T19:38:56.339255+00:00",
+  "ctime_utc": "2026-09-30T19:38:56.339255+00:00"
+ },
+ "/home/dev/.cache/whisper/small.pt": {
+  "sha256_now": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+  "bytes": 483617219,
+  "mtime_utc": "2026-08-20T04:32:44.555330+00:00",
+  "ctime_utc": "2026-08-20T04:32:44.555330+00:00"
+ },
+ "/home/dev/.cache/utmosv2/models/fusion_stage3/fold0_s42_best_model.pth": {
+  "sha256_now": "c8149d988e4bbf3f347e6966b5d769de347a5f8c59ffca1dc4bd4bf5b8585e57",
+  "bytes": 818531314,
+  "mtime_utc": "2026-06-21T20:22:24.422153+00:00",
+  "ctime_utc": "2026-06-21T20:22:24.422153+00:00"
+ },
+ "note": "Byte hashes computed now; files were not unpickled. These confirm present bytes only."
+}

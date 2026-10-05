@@ -1,0 +1,822 @@
+{
+  "observed_utc": "2026-10-03T23:51:01.942913+00:00",
+  "method": "Read-only recheck confined to BanhmiTTS and explicitly related WSL artifacts.\n\nNo outside conversation history, no checkpoint deserialization/model execution.\nWrites this report only in BanhmiTTS/docs/evidence.\n",
+  "roots": [
+    "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS",
+    "/home/capstone/BanhmiTTS",
+    "/home/capstone/scripts",
+    "/home/capstone/quantized_models",
+    "/home/capstone/baseline_v2_noclip",
+    "/home/capstone/baseline_default_run",
+    "/home/capstone/baseline_default_debug_anomaly",
+    "/home/capstone/baseline_run_full",
+    "/home/capstone/baseline_qat_flow_enc_p_dp",
+    "/home/capstone/mrf_111_run_500ep",
+    "/home/capstone/mrf_111_qat_flow_enc_p_dp",
+    "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp",
+    "/home/capstone/seq111_final",
+    "/home/capstone/seq111_anomaly_debug",
+    "/home/capstone/seq111_NaN_ep470_ARCHIVED",
+    "/home/capstone/mb_sequential_111_run_1500ep",
+    "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN",
+    "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47",
+    "/home/capstone/piper_original",
+    "/tmp/seq_final_onnx",
+    "/tmp/banhmi-guarded-replay-147798",
+    "/tmp/banhmi-guarded-replay-147798-2",
+    "/tmp/piper_infer_test",
+    "/tmp/banhmi_old",
+    "/tmp/banhmi-duration-validation-smoke",
+    "/tmp/banhmi_new",
+    "/tmp/banhmi-guarded-reports"
+  ],
+  "tmp_name_prefix_filter": [
+    "banhmi",
+    "baseline",
+    "mrf",
+    "seq111",
+    "seq_final",
+    "q03",
+    "harvard",
+    "piper",
+    "eval_baseline",
+    "eval_mrf",
+    "eval_seq",
+    "eval_piper",
+    "eval_true_testset",
+    "check_split",
+    "compare_mrf_split",
+    "extract_canonical_split",
+    "build_mrf_testset"
+  ],
+  "excluded_directory_names": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "audio",
+    "cache",
+    "env",
+    "node_modules",
+    "site-packages",
+    "third_party",
+    "venv",
+    "wavs"
+  ],
+  "errors": [],
+  "file_names_examined": 23951,
+  "inventory": [
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q01_2026-10-04/FILE_MANIFEST.json",
+      "bytes": 4673132,
+      "mtime_utc": "2026-10-03T22:08:16+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q01_2026-10-04/SHA256SUMS",
+      "bytes": 1297749,
+      "mtime_utc": "2026-10-03T22:08:33+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q03_bosung_2026-10-04/MRF_SPLIT_RECONSTRUCTED_VALIDATED.json",
+      "bytes": 1547236,
+      "mtime_utc": "2026-10-03T22:58:26.204310+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q03_bosung_2026-10-04/reconstruct_mrf_split.py",
+      "bytes": 3581,
+      "mtime_utc": "2026-10-03T22:58:26.077341+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q03_bosung_2026-10-04/SHA256SUMS",
+      "bytes": 652,
+      "mtime_utc": "2026-10-03T22:58:35.990527+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q03_q04_completion_2026-10-04/SHA256SUMS",
+      "bytes": 44204,
+      "mtime_utc": "2026-10-03T23:44:27.107303+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q04_2026-10-04/current_scorer_source/utmosv2/utils/_pure/split.py",
+      "bytes": 3773,
+      "mtime_utc": "2026-10-03T22:45:45.686133+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/evidence/q04_2026-10-04/manifests/canonical_split.current.json",
+      "bytes": 1558950,
+      "mtime_utc": "2026-10-03T22:45:43.602566+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/docs/figures/report_manifest_comparison_2026-10-04.json",
+      "bytes": 2286,
+      "mtime_utc": "2026-10-03T19:09:41.184424+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl",
+      "bytes": 23603726,
+      "mtime_utc": "2026-07-22T12:09:46.590295+00:00"
+    },
+    {
+      "path": "/mnt/c/Users/duyng/OneDrive/Documents/Repository/FPT-Graduation-Project/BanhmiTTS/training_output/ljspeech/medium/lightning_logs/version_2/checkpoints/epoch=64-step=50830.ckpt",
+      "bytes": 870557981,
+      "mtime_utc": "2026-07-23T04:20:43.591890+00:00"
+    },
+    {
+      "path": "/home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl.bak",
+      "bytes": 23603726,
+      "mtime_utc": "2026-07-28T13:42:46.275541+00:00"
+    },
+    {
+      "path": "/home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl",
+      "bytes": 23433426,
+      "mtime_utc": "2026-07-28T13:42:46.490423+00:00"
+    },
+    {
+      "path": "/home/capstone/BanhmiTTS/training_output/ljspeech/medium/canonical_split.json",
+      "bytes": 1558950,
+      "mtime_utc": "2026-09-19T21:55:06.431472+00:00"
+    },
+    {
+      "path": "/home/capstone/scripts/check_split_baseline.py",
+      "bytes": 1668,
+      "mtime_utc": "2026-08-28T19:52:59.053807+00:00"
+    },
+    {
+      "path": "/home/capstone/scripts/check_split_overlap.py",
+      "bytes": 2539,
+      "mtime_utc": "2026-08-24T15:12:07.459337+00:00"
+    },
+    {
+      "path": "/home/capstone/scripts/check_split_overnight.py",
+      "bytes": 2097,
+      "mtime_utc": "2026-08-25T15:23:04.752880+00:00"
+    },
+    {
+      "path": "/home/capstone/scripts/check_split_vocos_f0.py",
+      "bytes": 2107,
+      "mtime_utc": "2026-09-05T13:28:47.654385+00:00"
+    },
+    {
+      "path": "/home/capstone/scripts/q03/reconstruct_mrf_split.py",
+      "bytes": 3581,
+      "mtime_utc": "2026-10-03T22:57:30.394097+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1191-val_loss_mel=19.7893.ckpt",
+      "bytes": 867027556,
+      "mtime_utc": "2026-09-01T21:56:17.474226+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1274-val_loss_mel=19.8152.ckpt",
+      "bytes": 867027556,
+      "mtime_utc": "2026-09-02T04:22:42.019516+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/last.ckpt",
+      "bytes": 867027556,
+      "mtime_utc": "2026-09-02T21:31:42.749182+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=99-val_loss_mel=22.3122.ckpt",
+      "bytes": 867027364,
+      "mtime_utc": "2026-08-27T01:35:28.492511+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+      "bytes": 867027556,
+      "mtime_utc": "2026-09-02T20:46:28.071569+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_default_run/checkpoints/best-epoch=60-val_loss_mel=22.7673.ckpt",
+      "bytes": 867027492,
+      "mtime_utc": "2026-08-26T08:49:42.838269+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_default_run/checkpoints/best-epoch=61-val_loss_mel=22.4300.ckpt",
+      "bytes": 867027492,
+      "mtime_utc": "2026-08-26T08:54:21.197439+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_default_run/checkpoints/last.ckpt",
+      "bytes": 867027428,
+      "mtime_utc": "2026-08-26T17:07:16.884546+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_default_run/checkpoints/best-epoch=63-val_loss_mel=22.7988.ckpt",
+      "bytes": 867027492,
+      "mtime_utc": "2026-08-26T09:03:41.670677+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_run_full/lightning_logs/version_1/checkpoints/best-epoch=150-val_loss_mel=20.9814.ckpt",
+      "bytes": 870570075,
+      "mtime_utc": "2026-08-19T04:30:00.529809+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_run_full/lightning_logs/version_1/checkpoints/last.ckpt",
+      "bytes": 870570075,
+      "mtime_utc": "2026-08-19T05:41:04.536524+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=149.ckpt",
+      "bytes": 868467409,
+      "mtime_utc": "2026-09-07T14:50:33.876481+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=144-val_loss_mel=19.2735.ckpt",
+      "bytes": 868467409,
+      "mtime_utc": "2026-09-07T14:19:44.226030+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=73-val_loss_mel=19.2682.ckpt",
+      "bytes": 868467409,
+      "mtime_utc": "2026-09-07T06:56:12.683556+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=93-val_loss_mel=19.2383.ckpt",
+      "bytes": 868467409,
+      "mtime_utc": "2026-09-07T08:59:41.381651+00:00"
+    },
+    {
+      "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+      "bytes": 868467409,
+      "mtime_utc": "2026-09-07T14:50:35.536580+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1473-val_loss_mel=18.8570.ckpt",
+      "bytes": 864465901,
+      "mtime_utc": "2026-09-17T20:51:45.399987+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1474-val_loss_mel=18.8665.ckpt",
+      "bytes": 864465901,
+      "mtime_utc": "2026-09-17T20:56:56.149264+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt",
+      "bytes": 864465901,
+      "mtime_utc": "2026-09-17T23:06:22.343527+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+      "bytes": 864465901,
+      "mtime_utc": "2026-09-17T13:20:38.423094+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=46-val_loss_mel=19.3070.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-15T07:16:49.550603+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=149.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-15T19:13:38.987701+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-15T19:13:40.796681+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=47-val_loss_mel=19.3185.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-15T07:25:34.735499+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=97-val_loss_mel=19.2989.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-15T13:24:00.352551+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=149.ckpt",
+      "bytes": 865886910,
+      "mtime_utc": "2026-09-19T07:18:34.895207+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=149-val_loss_mel=18.8201.ckpt",
+      "bytes": 865886910,
+      "mtime_utc": "2026-09-19T07:18:33.854898+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=97-val_loss_mel=18.7768.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-19T01:27:50.699374+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+      "bytes": 865886910,
+      "mtime_utc": "2026-09-19T07:18:36.399793+00:00"
+    },
+    {
+      "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=47-val_loss_mel=18.8270.ckpt",
+      "bytes": 865886846,
+      "mtime_utc": "2026-09-18T19:29:29.276692+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_final/checkpoints/last.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-30T04:54:06.203461+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-29T23:19:08.022518+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1449-val_loss_mel=19.0172.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-30T00:00:42.593387+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1450-val_loss_mel=19.0257.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-30T00:06:33.290404+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/best-epoch=660-val_loss_mel=19.5662.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-23T16:21:11.986249+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/best-epoch=588-val_loss_mel=19.5091.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-23T11:08:31.113469+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/last.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-23T16:47:19.456232+00:00"
+    },
+    {
+      "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/best-epoch=662-val_loss_mel=19.5483.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-23T16:29:55.323674+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/best-epoch=42-val_loss_mel=23.9251.ckpt",
+      "bytes": 863851081,
+      "mtime_utc": "2026-09-20T22:32:30.562359+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/best-epoch=37-val_loss_mel=23.9454.ckpt",
+      "bytes": 863851081,
+      "mtime_utc": "2026-09-20T22:06:10.769417+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/last.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-21T08:04:29.397022+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/best-epoch=44-val_loss_mel=23.4986.ckpt",
+      "bytes": 863851081,
+      "mtime_utc": "2026-09-20T22:42:50.001513+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/best-epoch=135-val_loss_mel=21.6198.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T09:20:45.257213+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/last.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T09:40:15.300225+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/best-epoch=137-val_loss_mel=21.6275.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T09:30:27.574987+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/best-epoch=126-val_loss_mel=21.5039.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T08:36:46.585034+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/best-epoch=97-val_loss_mel=22.5437.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T18:07:40.224139+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/best-epoch=101-val_loss_mel=22.4081.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T18:26:52.185046+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/last.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-20T18:31:46.799704+00:00"
+    },
+    {
+      "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/best-epoch=72-val_loss_mel=22.6077.ckpt",
+      "bytes": 863851081,
+      "mtime_utc": "2026-09-20T16:07:15.400963+00:00"
+    },
+    {
+      "path": "/home/capstone/piper_original/lj-med_1000.ckpt",
+      "bytes": 845889993,
+      "mtime_utc": "2026-09-30T19:38:56.339255+00:00"
+    },
+    {
+      "path": "/tmp/check_split_overnight.log",
+      "bytes": 764,
+      "mtime_utc": "2026-08-25T15:23:08.757183+00:00"
+    },
+    {
+      "path": "/tmp/check_split_vocos_f0.log",
+      "bytes": 771,
+      "mtime_utc": "2026-09-05T13:28:51.862818+00:00"
+    },
+    {
+      "path": "/tmp/compare_mrf_split_v2.py",
+      "bytes": 2019,
+      "mtime_utc": "2026-09-20T18:38:55.946187+00:00"
+    },
+    {
+      "path": "/tmp/check_split.log",
+      "bytes": 774,
+      "mtime_utc": "2026-08-24T15:09:48.395775+00:00"
+    },
+    {
+      "path": "/tmp/check_split_leakage2.py",
+      "bytes": 3046,
+      "mtime_utc": "2026-09-15T22:33:15.155957+00:00"
+    },
+    {
+      "path": "/tmp/check_split2.log",
+      "bytes": 841,
+      "mtime_utc": "2026-08-24T15:12:12.191731+00:00"
+    },
+    {
+      "path": "/tmp/q03_mrf_split_reconstructed.json",
+      "bytes": 1547236,
+      "mtime_utc": "2026-10-03T22:57:35.508714+00:00"
+    },
+    {
+      "path": "/tmp/compare_mrf_split.py",
+      "bytes": 1249,
+      "mtime_utc": "2026-09-20T18:37:41.531601+00:00"
+    },
+    {
+      "path": "/tmp/extract_canonical_split.py",
+      "bytes": 2024,
+      "mtime_utc": "2026-09-19T21:55:01.251870+00:00"
+    }
+  ],
+  "current_identities": [
+    {
+      "path": "/home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl",
+      "bytes": 23433426,
+      "mtime_utc": "2026-07-28T13:42:46.490423+00:00",
+      "sha256": "f4a72ae0ed238dfdb3ca995b6678dfe33fe3b59297331d6551a4d6960102295b",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl"
+    },
+    {
+      "path": "/home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl.bak",
+      "bytes": 23603726,
+      "mtime_utc": "2026-07-28T13:42:46.275541+00:00",
+      "sha256": "6f2aaad84549dd1a118a42e100d1f735ce4995665e7aaa3cda22f9ec72e20d0f"
+    },
+    {
+      "path": "/home/capstone/BanhmiTTS/training_output/ljspeech/medium/canonical_split.json",
+      "bytes": 1558950,
+      "mtime_utc": "2026-09-19T21:55:06.431472+00:00",
+      "sha256": "e678cf436075a10bb68c9a1b435f33c4a40ff1f095b7b78ac12f546c5f12ae9d",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/BanhmiTTS/training_output/ljspeech/medium/canonical_split.json",
+      "partition_counts": {
+        "train": 12500,
+        "val": 100,
+        "test": 500
+      }
+    },
+    {
+      "path": "/tmp/q03_mrf_split_reconstructed.json",
+      "bytes": 1547236,
+      "mtime_utc": "2026-10-03T22:57:35.508714+00:00",
+      "sha256": "aea18304bb060613dadfaf7154ec4ecc57037fda148798ea07f3290757c8d277",
+      "partition_counts": {
+        "train": 12500,
+        "val": 100,
+        "test": 500
+      }
+    },
+    {
+      "path": "/tmp/eval_true_testset_500_baseline.json",
+      "bytes": 1001906,
+      "mtime_utc": "2026-08-28T19:53:04.070356+00:00",
+      "sha256": "72916b93d84a9ea7acc020da5af966a1fb6233b2af3594a95e62feff8838756e",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/tmp/eval_true_testset_500_baseline.json",
+      "rows": 500
+    },
+    {
+      "path": "/tmp/eval_true_testset_500_mrf.json",
+      "bytes": 1952075,
+      "mtime_utc": "2026-09-15T22:34:47.193650+00:00",
+      "sha256": "01986a8e8b85aa2bcb7ff89f9cc9db33f0cafc13a7496c568ccad1c9da20b3c3",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/tmp/eval_true_testset_500_mrf.json",
+      "rows": 500
+    },
+    {
+      "path": "/tmp/harvard_testset_720.json",
+      "bytes": 802421,
+      "mtime_utc": "2026-10-03T18:53:48.526414+00:00",
+      "sha256": "bdaf43e33d3a435eebb95d36d350d24d4406fc65affa16ee69c58b623402e272",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/tmp/harvard_testset_720.json",
+      "rows": 720
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/last.ckpt",
+      "bytes": 867027556,
+      "mtime_utc": "2026-09-02T21:31:42.749182+00:00",
+      "sha256": "e862730d7e7f39539e77133aee0f557cc42ab861a173aef9daac653d07aaa5b3"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=99-val_loss_mel=22.3122.ckpt",
+      "bytes": 867027364,
+      "mtime_utc": "2026-08-27T01:35:28.492511+00:00",
+      "sha256": "e740afc28941a8f49446fcbc1d082b06bdebcab45f2aaea4018c051a000a24e1"
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+      "bytes": 867027556,
+      "mtime_utc": "2026-09-02T20:46:28.071569+00:00",
+      "sha256": "921b0f6d7bfc82e40a056bcf095ae11efeec576c3f21280eb9cd15712b0ad7b2",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt"
+    },
+    {
+      "path": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt",
+      "bytes": 864465901,
+      "mtime_utc": "2026-09-17T23:06:22.343527+00:00",
+      "sha256": "4613f316c14b0bc97ec63d180fdbcf3a02336f8fe6b18ab08e21fb80679d31b8"
+    },
+    {
+      "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+      "bytes": 864465901,
+      "mtime_utc": "2026-09-17T13:20:38.423094+00:00",
+      "sha256": "7ab302dcd80af326b567423751847855c958d1ab9d2a269ba3f7ca46e8fad466",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt"
+    },
+    {
+      "path": "/home/capstone/seq111_final/checkpoints/last.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-30T04:54:06.203461+00:00",
+      "sha256": "69362e6a415543363657cc0d7af0632c342110f3fc1af294d148daa9286320e1"
+    },
+    {
+      "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+      "bytes": 863851145,
+      "mtime_utc": "2026-09-29T23:19:08.022518+00:00",
+      "sha256": "c4670261a9c775da54691ccccd6d6f20e10aed4aec99638eaa3125877917f385",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt"
+    },
+    {
+      "path": "/home/capstone/piper_original/lj-med_1000.ckpt",
+      "bytes": 845889993,
+      "mtime_utc": "2026-09-30T19:38:56.339255+00:00",
+      "sha256": "dcf2449bdbdaad09256a08dfac211c59f6b36ce8d3f244fd844a9eb1d7384c7c",
+      "matches_q01_hash": true,
+      "q01_archive_path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/piper_original/lj-med_1000.ckpt"
+    }
+  ],
+  "runtime_log_matches": [
+    {
+      "path": "/home/capstone/scripts/tensorboard_v5_fixed.log",
+      "bytes": 996,
+      "mtime_utc": "2026-08-22T02:27:05.257988+00:00",
+      "sha256": "7e0dceec8bfb3f5342f399823626870653d1d5d5c34521b62da5bebc7963a374",
+      "hash_or_resume_matches": [
+        {
+          "line": 10,
+          "text": "[2026-08-22T02:27:05Z WARN  rustboard_core::run] Read error in /home/capstone/vocos_small_run_v5_fixed/lightning_logs/version_0/events.out.tfevents.1787156625.DESKTOP-7CAEJ30.427192.0: ReadRecordError(BadLengthCrc(ChecksumError { got: MaskedCrc(0x07980329), want: MaskedCrc(0x00000000) }))"
+        }
+      ],
+      "canonical_load_matches": []
+    },
+    {
+      "path": "/home/capstone/baseline_v2_noclip/train.log",
+      "bytes": 365436,
+      "mtime_utc": "2026-09-02T21:31:54.292449+00:00",
+      "sha256": "b4d27df464b78e5eb4076d6b2dc5b84258a6590c75b6616b8fed936a5312e505",
+      "hash_or_resume_matches": [
+        {
+          "line": 368,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt"
+        },
+        {
+          "line": 525,
+          "text": "DEBUG:banhmi_train.train:Namespace(dataset_dir='training_output/ljspeech/medium', checkpoint_epochs=1, quality='medium', config=PosixPath('configs/default.yaml'), use_bigvgan=None, logger=True, enable_checkpointing=True, default_root_dir='/home/capstone/baseline_v2_noclip', gradient_clip_val=1.0, gradient_clip_algorithm=None, num_nodes=1, num_processes=None, devices='2', gpus=None, auto_select_gpus=False, tpu_cores=None, ipus=None, enable_progress_bar=True, overfit_batches=0.0, track_grad_norm=-1, check_val_every_n_epoch=1, fast_dev_run=False, accumulate_grad_batches=None, max_epochs=1500, min_epochs=None, max_steps=-1, min_steps=None, max_time=None, limit_train_batches=None, limit_val_batches=None, limit_test_batches=None, limit_predict_batches=None, val_check_interval=None, log_every_n_steps=50, accelerator='gpu', strategy='ddp', sync_batchnorm=False, precision='bf16', enable_model_summary=True, weights_save_path=None, num_sanity_val_steps=2, resume_from_checkpoint='/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt', profiler=None, benchmark=None, deterministic=None, reload_dataloaders_every_n_epochs=0, auto_lr_find=False, replace_sampler_ddp=True, detect_anomaly=False, auto_scale_batch_size=False, plugins=None, amp_backend='native', amp_level=None, move_metrics_to_cpu=False, multiple_trainloader_mode='max_size_cycle', batch_size=16, num_workers=8, num_val_examples=100, num_test_examples=500, num_audio_samples=5, max_phoneme_ids=None, hidden_channels=192, inter_channels=192, filter_channels=768, n_layers=6, n_heads=2, c_mel=45, c_kl=1.0, posterior_encoder_layers=16, posterior_encoder_kernel_size=5, posterior_encoder_dilation_rate=1, flow_n_flows=4, flow_kernel_size=5, flow_dilation_rate=1, mas_noise_scale_initial=0.01, mas_noise_scale_decay=2e-06, use_snake=False, use_mrd=False, use_vocos=False, vocos_dim=512, vocos_intermediate_dim=1536, vocos_num_layers=8, vocos_mrd_loss_coeff=0.1, seed=1234)"
+        },
+        {
+          "line": 539,
+          "text": "DEBUG:banhmi_train.train:Namespace(dataset_dir='training_output/ljspeech/medium', checkpoint_epochs=1, quality='medium', config=PosixPath('configs/default.yaml'), use_bigvgan=None, logger=True, enable_checkpointing=True, default_root_dir='/home/capstone/baseline_v2_noclip', gradient_clip_val=1.0, gradient_clip_algorithm=None, num_nodes=1, num_processes=None, devices='2', gpus=None, auto_select_gpus=False, tpu_cores=None, ipus=None, enable_progress_bar=True, overfit_batches=0.0, track_grad_norm=-1, check_val_every_n_epoch=1, fast_dev_run=False, accumulate_grad_batches=None, max_epochs=1500, min_epochs=None, max_steps=-1, min_steps=None, max_time=None, limit_train_batches=None, limit_val_batches=None, limit_test_batches=None, limit_predict_batches=None, val_check_interval=None, log_every_n_steps=50, accelerator='gpu', strategy='ddp', sync_batchnorm=False, precision='bf16', enable_model_summary=True, weights_save_path=None, num_sanity_val_steps=2, resume_from_checkpoint='/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt', profiler=None, benchmark=None, deterministic=None, reload_dataloaders_every_n_epochs=0, auto_lr_find=False, replace_sampler_ddp=True, detect_anomaly=False, auto_scale_batch_size=False, plugins=None, amp_backend='native', amp_level=None, move_metrics_to_cpu=False, multiple_trainloader_mode='max_size_cycle', batch_size=16, num_workers=8, num_val_examples=100, num_test_examples=500, num_audio_samples=5, max_phoneme_ids=None, hidden_channels=192, inter_channels=192, filter_channels=768, n_layers=6, n_heads=2, c_mel=45, c_kl=1.0, posterior_encoder_layers=16, posterior_encoder_kernel_size=5, posterior_encoder_dilation_rate=1, flow_n_flows=4, flow_kernel_size=5, flow_dilation_rate=1, mas_noise_scale_initial=0.01, mas_noise_scale_decay=2e-06, use_snake=False, use_mrd=False, use_vocos=False, vocos_dim=512, vocos_intermediate_dim=1536, vocos_num_layers=8, vocos_mrd_loss_coeff=0.1, seed=1234)"
+        },
+        {
+          "line": 553,
+          "text": "Restoring states from the checkpoint path at /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt"
+        },
+        {
+          "line": 554,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt"
+        },
+        {
+          "line": 555,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt"
+        },
+        {
+          "line": 559,
+          "text": "Restored all states from the checkpoint file at /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=89-val_loss_mel=22.4389.ckpt"
+        },
+        {
+          "line": 2213,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt"
+        },
+        {
+          "line": 2362,
+          "text": "DEBUG:banhmi_train.train:Namespace(dataset_dir='training_output/ljspeech/medium', checkpoint_epochs=1, quality='medium', config=PosixPath('configs/default.yaml'), use_bigvgan=None, logger=True, enable_checkpointing=True, default_root_dir='/home/capstone/baseline_v2_noclip', gradient_clip_val=1.0, gradient_clip_algorithm=None, num_nodes=1, num_processes=None, devices='2', gpus=None, auto_select_gpus=False, tpu_cores=None, ipus=None, enable_progress_bar=True, overfit_batches=0.0, track_grad_norm=-1, check_val_every_n_epoch=1, fast_dev_run=False, accumulate_grad_batches=None, max_epochs=1500, min_epochs=None, max_steps=-1, min_steps=None, max_time=None, limit_train_batches=None, limit_val_batches=None, limit_test_batches=None, limit_predict_batches=None, val_check_interval=None, log_every_n_steps=50, accelerator='gpu', strategy='ddp', sync_batchnorm=False, precision='bf16', enable_model_summary=True, weights_save_path=None, num_sanity_val_steps=2, resume_from_checkpoint='/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt', profiler=None, benchmark=None, deterministic=None, reload_dataloaders_every_n_epochs=0, auto_lr_find=False, replace_sampler_ddp=True, detect_anomaly=False, auto_scale_batch_size=False, plugins=None, amp_backend='native', amp_level=None, move_metrics_to_cpu=False, multiple_trainloader_mode='max_size_cycle', batch_size=16, num_workers=8, num_val_examples=100, num_test_examples=500, num_audio_samples=5, max_phoneme_ids=None, hidden_channels=192, inter_channels=192, filter_channels=768, n_layers=6, n_heads=2, c_mel=45, c_kl=1.0, posterior_encoder_layers=16, posterior_encoder_kernel_size=5, posterior_encoder_dilation_rate=1, flow_n_flows=4, flow_kernel_size=5, flow_dilation_rate=1, mas_noise_scale_initial=0.01, mas_noise_scale_decay=2e-06, use_snake=False, use_mrd=False, use_vocos=False, vocos_dim=512, vocos_intermediate_dim=1536, vocos_num_layers=8, vocos_mrd_loss_coeff=0.1, seed=1234)"
+        },
+        {
+          "line": 2376,
+          "text": "DEBUG:banhmi_train.train:Namespace(dataset_dir='training_output/ljspeech/medium', checkpoint_epochs=1, quality='medium', config=PosixPath('configs/default.yaml'), use_bigvgan=None, logger=True, enable_checkpointing=True, default_root_dir='/home/capstone/baseline_v2_noclip', gradient_clip_val=1.0, gradient_clip_algorithm=None, num_nodes=1, num_processes=None, devices='2', gpus=None, auto_select_gpus=False, tpu_cores=None, ipus=None, enable_progress_bar=True, overfit_batches=0.0, track_grad_norm=-1, check_val_every_n_epoch=1, fast_dev_run=False, accumulate_grad_batches=None, max_epochs=1500, min_epochs=None, max_steps=-1, min_steps=None, max_time=None, limit_train_batches=None, limit_val_batches=None, limit_test_batches=None, limit_predict_batches=None, val_check_interval=None, log_every_n_steps=50, accelerator='gpu', strategy='ddp', sync_batchnorm=False, precision='bf16', enable_model_summary=True, weights_save_path=None, num_sanity_val_steps=2, resume_from_checkpoint='/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt', profiler=None, benchmark=None, deterministic=None, reload_dataloaders_every_n_epochs=0, auto_lr_find=False, replace_sampler_ddp=True, detect_anomaly=False, auto_scale_batch_size=False, plugins=None, amp_backend='native', amp_level=None, move_metrics_to_cpu=False, multiple_trainloader_mode='max_size_cycle', batch_size=16, num_workers=8, num_val_examples=100, num_test_examples=500, num_audio_samples=5, max_phoneme_ids=None, hidden_channels=192, inter_channels=192, filter_channels=768, n_layers=6, n_heads=2, c_mel=45, c_kl=1.0, posterior_encoder_layers=16, posterior_encoder_kernel_size=5, posterior_encoder_dilation_rate=1, flow_n_flows=4, flow_kernel_size=5, flow_dilation_rate=1, mas_noise_scale_initial=0.01, mas_noise_scale_decay=2e-06, use_snake=False, use_mrd=False, use_vocos=False, vocos_dim=512, vocos_intermediate_dim=1536, vocos_num_layers=8, vocos_mrd_loss_coeff=0.1, seed=1234)"
+        },
+        {
+          "line": 2390,
+          "text": "Restoring states from the checkpoint path at /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt"
+        },
+        {
+          "line": 2391,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt"
+        },
+        {
+          "line": 2392,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt"
+        },
+        {
+          "line": 2396,
+          "text": "Restored all states from the checkpoint file at /home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt"
+        }
+      ],
+      "canonical_load_matches": []
+    },
+    {
+      "path": "/tmp/seq111_finder_v3_resume.log",
+      "bytes": 8264771,
+      "mtime_utc": "2026-09-23T16:47:19.435321+00:00",
+      "sha256": "56aaf79acee0823b7bc93fb99eddfb3cc1d152680e7b333aa1e4f1a95e8ce7cb",
+      "hash_or_resume_matches": [],
+      "canonical_load_matches": [
+        {
+          "line": 15,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        },
+        {
+          "line": 24,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/seq111_final_resume3.log",
+      "bytes": 48935,
+      "mtime_utc": "2026-09-30T04:54:18.084214+00:00",
+      "sha256": "e26726558473a33e5d8e25886c1b8d0725cc3995e86c6d2ed7a1775b9a4da25e",
+      "hash_or_resume_matches": [],
+      "canonical_load_matches": [
+        {
+          "line": 15,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        },
+        {
+          "line": 23,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/seq111_final_resume2.log",
+      "bytes": 64849,
+      "mtime_utc": "2026-09-29T07:53:18.468843+00:00",
+      "sha256": "d77b72b23e8d8cd2538ed12ee2ae2f144e4f6284894a85a78083ba910ad25044",
+      "hash_or_resume_matches": [],
+      "canonical_load_matches": [
+        {
+          "line": 15,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        },
+        {
+          "line": 23,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/seq111_finder.log",
+      "bytes": 16885,
+      "mtime_utc": "2026-09-21T08:26:27.960625+00:00",
+      "sha256": "99ae7d5d5b2d4a7feb5c1eeada481e7658e096d2de69d6cb303ae8d1a4567a93",
+      "hash_or_resume_matches": [],
+      "canonical_load_matches": [
+        {
+          "line": 15,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        },
+        {
+          "line": 24,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/seq111_finder_v2.log",
+      "bytes": 24443,
+      "mtime_utc": "2026-09-21T12:50:35.499853+00:00",
+      "sha256": "65aef286716a2afec5f00c44ce038439724eea7f6f04910f1b9aea5cf6c075ae",
+      "hash_or_resume_matches": [],
+      "canonical_load_matches": [
+        {
+          "line": 15,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        },
+        {
+          "line": 24,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/seq111_anomaly_debug.log",
+      "bytes": 6228,
+      "mtime_utc": "2026-09-21T08:06:02.456994+00:00",
+      "sha256": "3646ac2f7030f29d0abfc57dae0b459e15b89cb17ad7af521a97178b89354d7c",
+      "hash_or_resume_matches": [],
+      "canonical_load_matches": [
+        {
+          "line": 15,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/mrf_111_train.log",
+      "bytes": 264874,
+      "mtime_utc": "2026-09-12T14:55:38.912563+00:00",
+      "sha256": "9a71b88d7893ce7d3e88679118525b6f2dd1a49278805d49d99fa34f65a1b061",
+      "hash_or_resume_matches": [
+        {
+          "line": 422,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=89-val_loss_mel=22.3085.ckpt"
+        }
+      ],
+      "canonical_load_matches": []
+    },
+    {
+      "path": "/tmp/seq111_final.log",
+      "bytes": 399843,
+      "mtime_utc": "2026-09-28T12:37:45.233422+00:00",
+      "sha256": "c833187802b81478f130d231436cfd1a781a65890371e7e8fab669795705e1db",
+      "hash_or_resume_matches": [
+        {
+          "line": 583,
+          "text": "DEBUG:fsspec.local:open file: /home/capstone/seq111_final/checkpoints/best-epoch=89-val_loss_mel=22.2611.ckpt"
+        }
+      ],
+      "canonical_load_matches": [
+        {
+          "line": 13,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        },
+        {
+          "line": 22,
+          "text": "INFO:banhmi_train.vits.training:Loaded canonical train/val/test split from training_output/ljspeech/medium/canonical_split.json"
+        }
+      ]
+    }
+  ],
+  "dataset_backup_comparison": {
+    "current_count": 13100,
+    "backup_count": 13100,
+    "same_row_count": true,
+    "same_ordered_audio_paths": false,
+    "changed_field_counts": {
+      "audio_norm_path": 13100,
+      "audio_path": 13100,
+      "audio_spec_path": 13100,
+      "phoneme_ids": 0,
+      "phonemes": 0,
+      "text": 0
+    },
+    "contains_explicit_split_fields": []
+  },
+  "checkpoint_epoch_89_870_matches": [],
+  "q01_archive_scope": "Existing project evidence index consulted, no reread of outside conversation histories.",
+  "limits": [
+    "Current hashes do not establish historical runtime identities.",
+    "A preprocessing dataset manifest does not identify training partitions unless it records them.",
+    "No claim of exhaustive search outside the named project-related roots."
+  ]
+}

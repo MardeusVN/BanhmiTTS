@@ -1,0 +1,58 @@
+{
+ "harvard_log": "/tmp/harvard_run_all.log",
+ "harvard_log_sha256": "76a3e4101d21b3feb2c186153a9b0c03de5b3be40ef77b43e79834f159aac729",
+ "utmos_checkpoint_lines": [
+  "/home/dev/.cache/utmosv2/models/fusion_stage3/fold0_s42_best_model.pth"
+ ],
+ "utmos_checkpoint_line_count": 4,
+ "whisper_cpu_warning_count": 5760,
+ "numpy_deprecation_mentions": [
+  "Deprecated NumPy 1.25."
+ ],
+ "warning_site_fingerprints": [
+  {
+   "file": "/home/capstone/env/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py",
+   "line_in_runtime_warning": 144,
+   "current_line_text": "WeightNorm.apply(module, name, dim)",
+   "current_file_sha256": "3d9ed36dd676ce8efa4a6bd8db302fcd4b09f03b7c6225d57e0b4c0c1c847601",
+   "current_file_lines": 165
+  },
+  {
+   "file": "/home/capstone/piper_env/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py",
+   "line_in_runtime_warning": 145,
+   "current_line_text": "WeightNorm.apply(module, name, dim)",
+   "current_file_sha256": "0ed27a146dfc63d79a749b20e438d5a862696c73061d645549ce76aa34aa26ba",
+   "current_file_lines": 169
+  },
+  {
+   "file": "/home/capstone/env/lib/python3.10/site-packages/whisper/transcribe.py",
+   "line_in_runtime_warning": 130,
+   "current_line_text": "warnings.warn(\"Performing inference on CPU when CUDA is available\")",
+   "current_file_sha256": "848b82877500d6fb8f0b91bee7a08ac67ef670a113591d11b494848d263ad0f6",
+   "current_file_lines": 623
+  },
+  {
+   "file": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_core/model/_common.py",
+   "line_in_runtime_warning": 290,
+   "current_line_text": "with autocast():",
+   "current_file_sha256": "dbc2030385ec724653bad25d89759fd9b25063b24bac3a5b7eccd653118568c4",
+   "current_file_lines": 295
+  },
+  {
+   "file": "/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py",
+   "line_in_runtime_warning": 22,
+   "current_line_text": "import pkg_resources",
+   "current_file_sha256": "03782d0bf2c8b5235cd47326a8a78f3c26bac612b7d98b47b4586dc1396ddd93",
+   "current_file_lines": 181
+  }
+ ],
+ "not_in_log": [
+  "CPU model",
+  "OS",
+  "thread count",
+  "package versions",
+  "Whisper weights path/hash",
+  "UTMOSv2 weights hash",
+  "git commit"
+ ]
+}

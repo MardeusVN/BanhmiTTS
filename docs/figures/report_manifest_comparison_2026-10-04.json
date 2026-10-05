@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-04",
+  "evidence_scope": "Archived raw manifests/results saved on 2026-10-01; no inference rerun.",
+  "files": {
+    "eval_true_testset_500_baseline.json": {
+      "sha256": "72916b93d84a9ea7acc020da5af966a1fb6233b2af3594a95e62feff8838756e",
+      "count": 500,
+      "metric_means": {}
+    },
+    "eval_true_testset_500_mrf.json": {
+      "sha256": "01986a8e8b85aa2bcb7ff89f9cc9db33f0cafc13a7496c568ccad1c9da20b3c3",
+      "count": 500,
+      "metric_means": {}
+    },
+    "eval_baseline_fp32_onnx_500_results.json": {
+      "sha256": "8e108d075145783dfe4e3bfe2a40d0612c3116124f1da456847b49c098817105",
+      "count": 500,
+      "metric_means": {
+        "rtf": 0.03877565598301487,
+        "utmosv2": 3.132483786582947,
+        "wer": 0.12300292237477181
+      }
+    },
+    "eval_mrf_fp32_onnx_500_results.json": {
+      "sha256": "ce262b192ff276cd001a6e725cc74a27e2f82ce3b4cbbaec431476dba382d292",
+      "count": 500,
+      "metric_means": {
+        "rtf": 0.04160499579865139,
+        "utmosv2": 3.536522099018097,
+        "wer": 0.10427436892858724
+      }
+    },
+    "eval_seq111_fp32_seeded_500_results.json": {
+      "sha256": "c2115a4c9d13e1e09434c6c649234d96c718321c1452918903859ec1423e51ac",
+      "count": 500,
+      "metric_means": {
+        "rtf": 0.03241904801772211,
+        "utmosv2": 3.5805555272102354,
+        "wer": 0.10328943043713935
+      }
+    },
+    "eval_seq_final_fp32_onnx_results.json": {
+      "sha256": "17325035848f65c407bc4865a8f18d1ef71fe59796d0a52c0db1dbc3c7fe1860",
+      "count": 500,
+      "metric_means": {
+        "rtf": 0.03455200325623326,
+        "utmosv2": 3.5709953799247742,
+        "wer": 0.10636930517120328
+      }
+    }
+  },
+  "manifest_id_intersection": 21,
+  "text_order_checks": {
+    "eval_baseline_fp32_onnx_500_results.json": {
+      "matches_baseline": true,
+      "matches_mrf": false
+    },
+    "eval_mrf_fp32_onnx_500_results.json": {
+      "matches_baseline": false,
+      "matches_mrf": true
+    },
+    "eval_seq111_fp32_seeded_500_results.json": {
+      "matches_baseline": true,
+      "matches_mrf": false
+    },
+    "eval_seq_final_fp32_onnx_results.json": {
+      "matches_baseline": true,
+      "matches_mrf": false
+    }
+  }
+}

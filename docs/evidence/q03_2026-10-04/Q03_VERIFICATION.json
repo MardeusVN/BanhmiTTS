@@ -1,0 +1,36 @@
+{
+  "verified_utc": "2026-10-03T22:39:32.609016+00:00",
+  "scope": "Consistency checks on saved Q03 evidence and dossier links; no experiments or new historical provenance established.",
+  "checks": {
+    "four_selected_checkpoints": true,
+    "selected_epochs": true,
+    "nine_training_phases": true,
+    "four_shared_backbone_schemas": true,
+    "three_final_checkpoints": true,
+    "baseline_final_selection": true,
+    "mrf_final_selection": true,
+    "seq_final_selection": true,
+    "baseline_clip_one": true,
+    "mrf_seq_clip_null": true,
+    "activation_mrd_difference": true,
+    "mrf_depthwise_kernels": true,
+    "seq_depthwise_kernels": true,
+    "expansion_ratios_one": true,
+    "piper_unmonitored_selection": true,
+    "current_canonical_counts": true,
+    "current_canonical_partition": true,
+    "different_historical_test_manifests": true,
+    "baseline_canonical_test_membership_order": true,
+    "seq_discarded_step_log_counts": true,
+    "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md_no_replacement_chars": true,
+    "CHECKLIST_UU_TIEN_PAPER_Q2.md_no_replacement_chars": true,
+    "local_links_exist": true
+  },
+  "local_links_checked": 19,
+  "files": {
+    "BanhmiTTS\\docs\\evidence\\q03_2026-10-04\\Q03_EVIDENCE.json": "208a16a60181b701aff0adebd4287e4e5fdf934d7325c9591456f046428b9501",
+    "BanhmiTTS\\docs\\evidence\\q03_2026-10-04\\FINAL_RUN_CALLBACKS.json": "25d573a2688b15de247e4b9f568167f021e174316b0135923fe8c5b78b43b876",
+    "BanhmiTTS\\docs\\Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md": "442a36c8370d433db397b81276e6efdf54f3aedddff9f768c1549a55cd909518",
+    "BanhmiTTS\\docs\\CHECKLIST_UU_TIEN_PAPER_Q2.md": "914b3fcdf86fc4417ad7460aca9c0a6c0ddbfaedfb9599dc15e55c8cb14c945f"
+  }
+}

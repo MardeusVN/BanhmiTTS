@@ -1,0 +1,243 @@
+{
+  "date": "2026-10-04",
+  "description": "Current source architecture, checked against baseline checkpoint metadata and current state keys.",
+  "source_commit": "0a9bec22e314023e7c3a01f52fc8844f9e323e2c",
+  "training_commit": "Not established by this architecture inspection.",
+  "checkpoint": {
+    "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+    "epoch": 1489,
+    "counts": {
+      "model_g.enc_p.": 6341760,
+      "model_g.enc_q.": 7238016,
+      "model_g.flow.": 8297088,
+      "model_g.dp.": 1317168,
+      "model_g.dec.": 1664768,
+      "model_d.": 46747132,
+      "model_d_dur.": 555841,
+      "model_d_mrd.": 0,
+      "model_g.f0_predictor.": 0,
+      "model_g.emb_g.": 0
+    },
+    "flow_transformer_keys": [
+      "model_g.flow.flows.0.attn.attn_layers.0.emb_rel_k",
+      "model_g.flow.flows.0.attn.attn_layers.0.emb_rel_v",
+      "model_g.flow.flows.0.attn.attn_layers.0.conv_q.weight",
+      "model_g.flow.flows.0.attn.attn_layers.0.conv_q.bias",
+      "model_g.flow.flows.0.attn.attn_layers.0.conv_k.weight",
+      "model_g.flow.flows.0.attn.attn_layers.0.conv_k.bias",
+      "model_g.flow.flows.0.attn.attn_layers.0.conv_v.weight",
+      "model_g.flow.flows.0.attn.attn_layers.0.conv_v.bias"
+    ],
+    "duration_keys": [
+      "model_d_dur.conv_1.weight",
+      "model_d_dur.conv_1.bias",
+      "model_d_dur.norm_1.gamma",
+      "model_d_dur.norm_1.beta",
+      "model_d_dur.conv_2.weight",
+      "model_d_dur.conv_2.bias",
+      "model_d_dur.norm_2.gamma",
+      "model_d_dur.norm_2.beta"
+    ],
+    "decoder_snake_keys": [],
+    "example_shapes": {
+      "model_g.enc_p.emb.weight": [
+        256,
+        192
+      ],
+      "model_g.dec.conv_pre.weight": [
+        256,
+        192,
+        7
+      ],
+      "model_g.dec.conv_post.weight": [
+        1,
+        32,
+        7
+      ],
+      "model_g.enc_q.pre.weight": [
+        192,
+        513,
+        1
+      ],
+      "model_g.flow.flows.0.pre.weight": [
+        192,
+        96,
+        1
+      ],
+      "model_g.flow.flows.0.post.weight": [
+        96,
+        192,
+        1
+      ],
+      "model_d_dur.conv_1.weight": [
+        192,
+        192,
+        3
+      ]
+    },
+    "sha256": "921b0f6d7bfc82e40a056bcf095ae11efeec576c3f21280eb9cd15712b0ad7b2",
+    "inspection_date": "2026-10-04",
+    "method": "Read-only torch.load(weights_only=True, mmap=True), tensor shapes/state key inspection, and SHA-256. No model construction, training, inference, export, or evaluation.",
+    "counts_note": "State-dict element counts grouped by prefix, not a count of inference graph parameters."
+  },
+  "checkpoint_hyper_parameters": {
+    "num_symbols": 256,
+    "resblock": "2",
+    "resblock_kernel_sizes": [
+      3,
+      5,
+      7
+    ],
+    "resblock_dilation_sizes": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        12
+      ]
+    ],
+    "upsample_rates": [
+      8,
+      8,
+      4
+    ],
+    "upsample_initial_channel": 256,
+    "upsample_kernel_sizes": [
+      16,
+      16,
+      8
+    ],
+    "filter_length": 1024,
+    "hop_length": 256,
+    "win_length": 1024,
+    "mel_channels": 80,
+    "sample_rate": 22050,
+    "mel_fmin": 0.0,
+    "mel_fmax": null,
+    "inter_channels": 192,
+    "hidden_channels": 192,
+    "filter_channels": 768,
+    "n_heads": 2,
+    "n_layers": 6,
+    "kernel_size": 3,
+    "p_dropout": 0.1,
+    "use_spectral_norm": false,
+    "segment_size": 8192,
+    "posterior_encoder_kernel_size": 5,
+    "posterior_encoder_dilation_rate": 1,
+    "posterior_encoder_layers": 16,
+    "flow_kernel_size": 5,
+    "flow_dilation_rate": 1,
+    "flow_n_flows": 4,
+    "mas_noise_scale_initial": 0.01,
+    "mas_noise_scale_decay": 2e-06,
+    "use_snake": false,
+    "use_mrd": false,
+    "use_vocos": false,
+    "vocos_dim": 512,
+    "vocos_intermediate_dim": 1536,
+    "vocos_num_layers": 8,
+    "vocos_mrd_loss_coeff": 0.1,
+    "dataset": [
+      "training_output/ljspeech/medium/dataset.jsonl"
+    ],
+    "learning_rate": 0.0002,
+    "betas": [
+      0.8,
+      0.99
+    ],
+    "eps": 1e-09,
+    "batch_size": 16,
+    "lr_decay": 0.999875,
+    "c_mel": 45,
+    "c_kl": 1.0,
+    "num_workers": 8,
+    "seed": 1234,
+    "num_val_examples": 100,
+    "num_test_examples": 500,
+    "num_audio_samples": 5,
+    "max_phoneme_ids": null,
+    "dataset_dir": "training_output/ljspeech/medium",
+    "checkpoint_epochs": 1,
+    "quality": "medium",
+    "config": "configs/default.yaml",
+    "use_bigvgan": null,
+    "logger": true,
+    "enable_checkpointing": true,
+    "default_root_dir": "/home/capstone/baseline_v2_noclip",
+    "gradient_clip_val": 1.0,
+    "gradient_clip_algorithm": null,
+    "num_nodes": 1,
+    "num_processes": null,
+    "devices": "2",
+    "gpus": null,
+    "auto_select_gpus": false,
+    "tpu_cores": null,
+    "ipus": null,
+    "enable_progress_bar": true,
+    "overfit_batches": 0.0,
+    "track_grad_norm": -1,
+    "check_val_every_n_epoch": 1,
+    "fast_dev_run": false,
+    "accumulate_grad_batches": null,
+    "max_epochs": 1500,
+    "min_epochs": null,
+    "max_steps": -1,
+    "min_steps": null,
+    "max_time": null,
+    "limit_train_batches": null,
+    "limit_val_batches": null,
+    "limit_test_batches": null,
+    "limit_predict_batches": null,
+    "val_check_interval": null,
+    "log_every_n_steps": 50,
+    "accelerator": "gpu",
+    "strategy": "ddp",
+    "sync_batchnorm": false,
+    "precision": "bf16",
+    "enable_model_summary": true,
+    "weights_save_path": null,
+    "num_sanity_val_steps": 2,
+    "resume_from_checkpoint": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt",
+    "profiler": null,
+    "benchmark": null,
+    "deterministic": null,
+    "reload_dataloaders_every_n_epochs": 0,
+    "auto_lr_find": false,
+    "replace_sampler_ddp": false,
+    "detect_anomaly": false,
+    "auto_scale_batch_size": false,
+    "plugins": null,
+    "amp_backend": "native",
+    "amp_level": null,
+    "move_metrics_to_cpu": false,
+    "multiple_trainloader_mode": "max_size_cycle"
+  },
+  "sources": {
+    "BanhmiTTS/configs/default.yaml": "7e724b00aefb9db68ef7a7cd56eb98f034553b022a5958b3e78cc529798dc596",
+    "BanhmiTTS/banhmi_train/vits/modules/discriminators.py": "1345013d6d27f8ecdbed62eb3a6f2acdec00e83784976752c73e062abb49e5d9",
+    "BanhmiTTS/banhmi_train/vits/modules/duration_discriminator.py": "9dd037790c8c9a0d9040a9b5c22903f80d6dfdd391b28a4fbf25c2d252ee8f54",
+    "BanhmiTTS/banhmi_train/vits/modules/duration_predictor.py": "0858ce94c5a89a983f817cb27ded98fad817a12e4ce67963d4e9e2710340a0b7",
+    "BanhmiTTS/banhmi_train/vits/modules/f0_predictor.py": "9e0765d4dba349c73a59a15b6214f810bbb1516ed7370dc8360df41b70e22174",
+    "BanhmiTTS/banhmi_train/vits/modules/flow_block.py": "e25469c5747d7c106da112c505a752e52468280ef1e940e2336d04aec30e7fd9",
+    "BanhmiTTS/banhmi_train/vits/modules/generator.py": "d92fb3703b21827d0a320f70e30b23af594003fe7092acca5f1315cb7b4ac475",
+    "BanhmiTTS/banhmi_train/vits/modules/posterior_encoder.py": "44c55c22a82331c6a23d7f9de9e3e73cc94b690c7d8fec7a20c05d3dfa0f724b",
+    "BanhmiTTS/banhmi_train/vits/modules/synthesizer.py": "c3bc1d98df00d9e895f10a0091d4c6cb75bd9db6e8141cc62b734313f983a404",
+    "BanhmiTTS/banhmi_train/vits/modules/text_encoder.py": "80e47395cf1f14a71cfb4d1bf39e45decbacae00dd7151e22cb387fe2ea8cb92",
+    "BanhmiTTS/banhmi_train/vits/modules/__init__.py": "dd6b85e428aa94ee43e0260238aa91e6ab4c8036be8ee12bb839ff840af99f10",
+    "BanhmiTTS/banhmi_train/vits/training.py": "c61baedeb0f39748d5beee50d2a0df558189c044a69bc233a9c512589962c13c",
+    "BanhmiTTS/banhmi_train/vits/losses.py": "80f470ae903ff2defbb06212ea6738f3c99427f1921aff6dcbec13e1ca836627",
+    "BanhmiTTS/banhmi_train/vits/utils/attention.py": "334739158efc809c7491b52b4eb860ba4ca65a4840d13b28009c072af374db93",
+    "BanhmiTTS/banhmi_train/vits/utils/dds_conv.py": "fa52cfa39d2c9c353b284e1c545ac0553d2abce544a836da9b2bda7713133d11",
+    "BanhmiTTS/banhmi_train/vits/utils/flows.py": "b1a9288187dc1401e3178781f6b67721d61719330890d873a0b29c401aadfa05",
+    "BanhmiTTS/banhmi_train/vits/utils/normalization.py": "bfd7a6452714229f0d8d1d4469cd9856f62aa2f6f5f535fc3446fadd3f303420",
+    "BanhmiTTS/banhmi_train/vits/utils/resblocks.py": "6c5c9422529a056a733a84d47739076ecb70dbbee3e84a6f6a9ee3a93444efe5",
+    "BanhmiTTS/banhmi_train/vits/utils/wavenet.py": "b0d0a7dd2ba22d9ba2661224bf1410d417e4fb003d538250a64ba71dad10bb41"
+  }
+}

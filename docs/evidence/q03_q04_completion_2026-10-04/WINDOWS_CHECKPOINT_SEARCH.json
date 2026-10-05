@@ -1,0 +1,38 @@
+{
+  "roots": [
+    "C:\\Users\\duyng\\OneDrive",
+    "C:\\Users\\duyng\\Documents",
+    "C:\\Users\\duyng\\Downloads",
+    "D:\\Documents",
+    "C:\\Users\\duyng\\AppData\\Local\\Temp\\claude"
+  ],
+  "checkpoint_candidates": [],
+  "archive_candidates": [
+    {
+      "path": "C:\\Users\\duyng\\AppData\\Local\\Temp\\claude\\c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project\\e735f766-5eed-4505-86cd-77ec3a53ef24\\scratchpad\\banhmi_head.tar",
+      "bytes": 348160
+    }
+  ],
+  "errors": [
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\.review_pdf_check\\\\deps\\\\pypdf'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\.review_pdf_check\\\\deps\\\\pypdf-6.19.0.dist-info'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\FPT-TTS-Scratch\\\\.pytest_cache'",
+    "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\piper\\\\src\\\\python\\\\piper_train\\\\vits\\\\monotonic_align\\\\build\\\\temp.linux-x86_64-cpython-310\\\\mnt\\\\c\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\piper\\\\src\\\\python\\\\piper_train\\\\vits'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\bin'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\lxml'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\lxml-6.1.3.dist-info'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\PIL'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\pillow-12.3.0.dist-info'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\pptx'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\python_pptx-1.0.2.dist-info'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\typing_extensions-4.16.0.dist-info'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\xlsxwriter'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\OneDrive\\\\Documents\\\\Repository\\\\FPT-Graduation-Project\\\\Review1\\\\.deps\\\\xlsxwriter-3.2.9.dist-info'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\Documents\\\\My Music'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\Documents\\\\My Pictures'",
+    "[WinError 5] Access is denied: 'C:\\\\Users\\\\duyng\\\\Documents\\\\My Videos'"
+  ],
+  "files_seen": 119249,
+  "started_unix": 1791070411.611192,
+  "finished_unix": 1791070418.5247278
+}

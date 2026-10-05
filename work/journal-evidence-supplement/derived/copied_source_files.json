@@ -1,0 +1,170 @@
+[
+ {
+  "source": "/home/capstone/baseline_v2_noclip/train.log",
+  "copy": "source-files/training_logs/home__capstone__baseline_v2_noclip__train.log",
+  "sha256": "b4d27df464b78e5eb4076d6b2dc5b84258a6590c75b6616b8fed936a5312e505",
+  "bytes": 365436,
+  "source_mtime_utc": "2026-09-02T21:31:54.292449+00:00",
+  "source_ctime_utc": "2026-09-02T21:31:54.292449+00:00"
+ },
+ {
+  "source": "/tmp/mrf_111_train.log",
+  "copy": "source-files/training_logs/tmp__mrf_111_train.log",
+  "sha256": "9a71b88d7893ce7d3e88679118525b6f2dd1a49278805d49d99fa34f65a1b061",
+  "bytes": 264874,
+  "source_mtime_utc": "2026-09-12T14:55:38.912563+00:00",
+  "source_ctime_utc": "2026-09-12T14:55:38.912563+00:00"
+ },
+ {
+  "source": "/tmp/mrf_111_resume_1000.log",
+  "copy": "source-files/training_logs/tmp__mrf_111_resume_1000.log",
+  "sha256": "231f8248dab8ac998f836afb0f798cbabc1a82fd8ce308c35e51b11a8511160e",
+  "bytes": 264021,
+  "source_mtime_utc": "2026-09-14T16:42:19.550210+00:00",
+  "source_ctime_utc": "2026-09-14T16:42:19.550210+00:00"
+ },
+ {
+  "source": "/tmp/mrf_111_resume_1500.log",
+  "copy": "source-files/training_logs/tmp__mrf_111_resume_1500.log",
+  "sha256": "0878acc634a7b40cf533222eacec3a1042ce96358580f13dfca700a69db9c64c",
+  "bytes": 227798,
+  "source_mtime_utc": "2026-09-17T23:06:34.965264+00:00",
+  "source_ctime_utc": "2026-09-17T23:06:34.965264+00:00"
+ },
+ {
+  "source": "/tmp/seq111_final.log",
+  "copy": "source-files/training_logs/tmp__seq111_final.log",
+  "sha256": "c833187802b81478f130d231436cfd1a781a65890371e7e8fab669795705e1db",
+  "bytes": 399843,
+  "source_mtime_utc": "2026-09-28T12:37:45.233422+00:00",
+  "source_ctime_utc": "2026-09-28T12:37:45.233422+00:00"
+ },
+ {
+  "source": "/tmp/seq111_final_resume2.log",
+  "copy": "source-files/training_logs/tmp__seq111_final_resume2.log",
+  "sha256": "d77b72b23e8d8cd2538ed12ee2ae2f144e4f6284894a85a78083ba910ad25044",
+  "bytes": 64849,
+  "source_mtime_utc": "2026-09-29T07:53:18.468843+00:00",
+  "source_ctime_utc": "2026-09-29T07:53:18.468843+00:00"
+ },
+ {
+  "source": "/tmp/seq111_final_resume3.log",
+  "copy": "source-files/training_logs/tmp__seq111_final_resume3.log",
+  "sha256": "e26726558473a33e5d8e25886c1b8d0725cc3995e86c6d2ed7a1775b9a4da25e",
+  "bytes": 48935,
+  "source_mtime_utc": "2026-09-30T04:54:18.084214+00:00",
+  "source_ctime_utc": "2026-09-30T04:54:18.084214+00:00"
+ },
+ {
+  "source": "/home/capstone/baseline_v2_noclip/lightning_logs/version_0/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__baseline_v2_noclip__lightning_logs__version_0__hparams.yaml",
+  "sha256": "2be9f7a691e21e0a8b7d3812d4022e6652dda21de162daba2804a1dc7df773eb",
+  "bytes": 2530,
+  "source_mtime_utc": "2026-08-26T17:44:44.696579+00:00",
+  "source_ctime_utc": "2026-08-26T17:44:44.696579+00:00"
+ },
+ {
+  "source": "/home/capstone/baseline_v2_noclip/lightning_logs/version_1/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__baseline_v2_noclip__lightning_logs__version_1__hparams.yaml",
+  "sha256": "cbbe229293aa30e974b99fea9d4403bebef582b8214896d9b86f0d0f78c92f2c",
+  "bytes": 2610,
+  "source_mtime_utc": "2026-08-27T03:59:54.061899+00:00",
+  "source_ctime_utc": "2026-08-27T03:59:54.061899+00:00"
+ },
+ {
+  "source": "/home/capstone/baseline_v2_noclip/lightning_logs/version_2/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__baseline_v2_noclip__lightning_logs__version_2__hparams.yaml",
+  "sha256": "98d7c437c5fb5228d9907277ff71784ebbf82aac74a1af9559cb2f89e5646e09",
+  "bytes": 2611,
+  "source_mtime_utc": "2026-08-31T21:08:39.798170+00:00",
+  "source_ctime_utc": "2026-08-31T21:08:39.798170+00:00"
+ },
+ {
+  "source": "/home/capstone/mrf_111_run_500ep/lightning_logs/version_0/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__mrf_111_run_500ep__lightning_logs__version_0__hparams.yaml",
+  "sha256": "5577fe34e2389a2a24e8e8688ebc86107f4dd08b002f3ed2bc35022b28f08b37",
+  "bytes": 2569,
+  "source_mtime_utc": "2026-09-10T18:42:14.745107+00:00",
+  "source_ctime_utc": "2026-09-10T18:42:14.745107+00:00"
+ },
+ {
+  "source": "/home/capstone/mrf_111_run_500ep/lightning_logs/version_1/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__mrf_111_run_500ep__lightning_logs__version_1__hparams.yaml",
+  "sha256": "c04a46cdf77ed3a2495a920f03f39ab312c953cf44756bf55ac2b2a8dc9d772d",
+  "bytes": 2620,
+  "source_mtime_utc": "2026-09-12T21:03:29.713916+00:00",
+  "source_ctime_utc": "2026-09-12T21:03:29.713916+00:00"
+ },
+ {
+  "source": "/home/capstone/mrf_111_run_500ep/lightning_logs/version_2/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__mrf_111_run_500ep__lightning_logs__version_2__hparams.yaml",
+  "sha256": "1cff2daadc19705d72ed87b7dfe99dccb3e06d9847064acb9bf5fd57fc67420b",
+  "bytes": 2620,
+  "source_mtime_utc": "2026-09-16T03:22:29.644459+00:00",
+  "source_ctime_utc": "2026-09-16T03:22:29.644459+00:00"
+ },
+ {
+  "source": "/home/capstone/seq111_final/lightning_logs/version_0/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__seq111_final__lightning_logs__version_0__hparams.yaml",
+  "sha256": "17143ce6077301bfe5edabc8fc79f0453ae9f38831cb184de05bdda34158a53c",
+  "bytes": 2578,
+  "source_mtime_utc": "2026-09-23T16:56:10.598467+00:00",
+  "source_ctime_utc": "2026-09-23T16:56:10.598467+00:00"
+ },
+ {
+  "source": "/home/capstone/seq111_final/lightning_logs/version_1/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__seq111_final__lightning_logs__version_1__hparams.yaml",
+  "sha256": "fc1a8e56b696943a83b70a16ac929985492cc9602a955e379183e09b825fa4ef",
+  "bytes": 2623,
+  "source_mtime_utc": "2026-09-28T12:44:21.858691+00:00",
+  "source_ctime_utc": "2026-09-28T12:44:21.858691+00:00"
+ },
+ {
+  "source": "/home/capstone/seq111_final/lightning_logs/version_2/hparams.yaml",
+  "copy": "source-files/hparams/home__capstone__seq111_final__lightning_logs__version_2__hparams.yaml",
+  "sha256": "fc1a8e56b696943a83b70a16ac929985492cc9602a955e379183e09b825fa4ef",
+  "bytes": 2623,
+  "source_mtime_utc": "2026-09-29T15:34:01.707035+00:00",
+  "source_ctime_utc": "2026-09-29T15:34:01.707035+00:00"
+ },
+ {
+  "source": "/home/capstone/scripts/launch_baseline_v2_noclip.sh",
+  "copy": "source-files/launch_scripts/home__capstone__scripts__launch_baseline_v2_noclip.sh",
+  "sha256": "0abcb58f859d094fca10fa4047b63e6f5e7ccc51af14e5eb5f89e65ec0708a6b",
+  "bytes": 1162,
+  "source_mtime_utc": "2026-08-26T17:44:33.897448+00:00",
+  "source_ctime_utc": "2026-08-26T17:44:33.897448+00:00"
+ },
+ {
+  "source": "/home/capstone/scripts/resume_baseline_v2_withclip.sh",
+  "copy": "source-files/launch_scripts/home__capstone__scripts__resume_baseline_v2_withclip.sh",
+  "sha256": "7e271fb64d90aff2c26d944aa9cb23a44a8a3fa9b0fa8e322188e14e4efab224",
+  "bytes": 1327,
+  "source_mtime_utc": "2026-08-27T03:59:44.749915+00:00",
+  "source_ctime_utc": "2026-08-27T03:59:44.749915+00:00"
+ },
+ {
+  "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2-1.3.1.dev0.dist-info/direct_url.json",
+  "copy": "source-files/scorer_install_metadata_current/home__capstone__env__lib__python3.10__site-packages__utmosv2-1.3.1.dev0.dist-info__direct_url.json",
+  "sha256": "520ef75a8a5893ec4ff891fc27a647f122a432520c80521b122064175ac95039",
+  "bytes": 141,
+  "source_mtime_utc": "2026-08-24T14:19:59.139611+00:00",
+  "source_ctime_utc": "2026-08-24T14:19:59.139611+00:00"
+ },
+ {
+  "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2-1.3.1.dev0.dist-info/METADATA",
+  "copy": "source-files/scorer_install_metadata_current/home__capstone__env__lib__python3.10__site-packages__utmosv2-1.3.1.dev0.dist-info__METADATA",
+  "sha256": "3f6cdccde66c335a1f8985114cc9e08b1c94e55feba0be80cbb0cd318a851745",
+  "bytes": 11403,
+  "source_mtime_utc": "2026-08-24T14:19:59.107533+00:00",
+  "source_ctime_utc": "2026-08-24T14:19:59.107533+00:00"
+ },
+ {
+  "source": "/home/capstone/env/lib/python3.10/site-packages/openai_whisper-20250625.dist-info/METADATA",
+  "copy": "source-files/scorer_install_metadata_current/home__capstone__env__lib__python3.10__site-packages__openai_whisper-20250625.dist-info__METADATA",
+  "sha256": "0fe3c19a1d04c1bee90a86098ff295f44ba71d6e7c932104ab31a863454509ed",
+  "bytes": 9385,
+  "source_mtime_utc": "2026-08-20T04:29:49.661585+00:00",
+  "source_ctime_utc": "2026-08-20T04:29:49.661585+00:00"
+ }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Checkpoint"
+  short_description: "Save and resume research with source hashes"
+  default_prompt: "Use $research-compact for this research-writing project."

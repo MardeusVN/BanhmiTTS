@@ -1,0 +1,19 @@
+{
+  "scope_report_sha256": "8e0746a1740198ad9f2952f689c8a0ece61b2eb940d9ad107d9c115aea2c68b8",
+  "current_last_checkpoints": [
+    {
+      "source": "/home/capstone/baseline_v2_noclip/checkpoints/last.ckpt",
+      "current_hash_matches_Q03": true
+    },
+    {
+      "source": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt",
+      "current_hash_matches_Q03": true
+    },
+    {
+      "source": "/home/capstone/seq111_final/checkpoints/last.ckpt",
+      "current_hash_matches_Q03": true
+    }
+  ],
+  "q01_matches": 9,
+  "not_model_execution": true
+}

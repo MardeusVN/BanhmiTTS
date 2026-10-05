@@ -1,0 +1,290 @@
+{
+  "verified_utc": "2026-10-03T22:10:11.224982+00:00",
+  "archive_root_wsl": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z",
+  "sha256sums_sha256": "81eea429f09a980b7476d3169032b83de26892c4aaf528fa85221ffec0d4711a",
+  "anchor_matches_location": true,
+  "checksum_entries": 9371,
+  "sha256sum_exit_code": 0,
+  "sha256sum_stdout": "",
+  "sha256sum_stderr": "",
+  "raw_files": 9360,
+  "copy_failures": [],
+  "primary_evaluation_sets": 16,
+  "primary_evaluation_rows": 8880,
+  "primary_waveform_checks": 8880,
+  "primary_coverage": [
+    {
+      "result": "eval_baseline_fp32_onnx_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented."
+      ]
+    },
+    {
+      "result": "eval_baseline_fp32_seeded_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint read from current archived evaluation script; this is not a historical source hash."
+      ]
+    },
+    {
+      "result": "eval_baseline_ptq_onnx_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented."
+      ]
+    },
+    {
+      "result": "eval_mrf_final1500_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_mrf.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint read from current archived evaluation script; this is not a historical source hash."
+      ]
+    },
+    {
+      "result": "eval_mrf_fp32_onnx_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_mrf.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented.",
+        "Do not assign this historical MRF ONNX to checkpoint 1386; provenance remains unresolved (Q05)."
+      ]
+    },
+    {
+      "result": "eval_mrf_fp32_seeded_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_mrf.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint read from current archived evaluation script; this is not a historical source hash.",
+        "Archived script names checkpoint 836, not 1386. The separately archived final1500 run names 1386."
+      ]
+    },
+    {
+      "result": "eval_mrf_ptq_onnx_500_rerun_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_mrf.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented.",
+        "Do not assign this historical MRF ONNX to checkpoint 1386; provenance remains unresolved (Q05)."
+      ]
+    },
+    {
+      "result": "eval_mrf_ptq_onnx_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_mrf.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented.",
+        "Do not assign this historical MRF ONNX to checkpoint 1386; provenance remains unresolved (Q05)."
+      ]
+    },
+    {
+      "result": "eval_piper_original_500_full_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": []
+    },
+    {
+      "result": "eval_seq111_fp32_seeded_500_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint read from current archived evaluation script; this is not a historical source hash."
+      ]
+    },
+    {
+      "result": "eval_seq_final_fp32_onnx_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented.",
+        "Log label epoch=1442 does not prove the ONNX was exported from that checkpoint. Export/quantization command and calibration provenance remain unresolved (Q05/Q06)."
+      ]
+    },
+    {
+      "result": "eval_seq_final_int8_onnx_results.json",
+      "n": 500,
+      "wav_checked": 500,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/eval_true_testset_500_baseline.json"
+      ],
+      "checkpoint_archived": false,
+      "onnx_artifacts_archived": true,
+      "source_limitations": [
+        "Original argv not recorded in an execution manifest; model path recovered from log when available. No command is invented.",
+        "Log label epoch=1442 does not prove the ONNX was exported from that checkpoint. Export/quantization command and calibration provenance remain unresolved (Q05/Q06)."
+      ]
+    },
+    {
+      "result": "harvard_baseline_results.json",
+      "n": 720,
+      "wav_checked": 720,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/harvard_testset_720.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint association is recorded in the archived runner and synthesis log/script; original run-time hashes were not recorded."
+      ]
+    },
+    {
+      "result": "harvard_mrf_results.json",
+      "n": 720,
+      "wav_checked": 720,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/harvard_testset_720.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint association is recorded in the archived runner and synthesis log/script; original run-time hashes were not recorded."
+      ]
+    },
+    {
+      "result": "harvard_piper_results.json",
+      "n": 720,
+      "wav_checked": 720,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/harvard_testset_720.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint association is recorded in the archived runner and synthesis log/script; original run-time hashes were not recorded."
+      ]
+    },
+    {
+      "result": "harvard_seq_results.json",
+      "n": 720,
+      "wav_checked": 720,
+      "wav_errors": [],
+      "scripts_present": true,
+      "logs_present": true,
+      "manifest_text_order_matches": [
+        "/tmp/harvard_testset_720.json"
+      ],
+      "checkpoint_archived": true,
+      "onnx_artifacts_archived": null,
+      "source_limitations": [
+        "Checkpoint association is recorded in the archived runner and synthesis log/script; original run-time hashes were not recorded."
+      ]
+    }
+  ],
+  "checkpoint_metadata_inspections_ok": true,
+  "metadata_mirror_hash_matches": {
+    "ARCHIVE_SUMMARY.json": true,
+    "FILE_MANIFEST.json": true,
+    "RESULT_CATALOG.json": true,
+    "RESULT_SUMMARY.csv": true,
+    "PROVENANCE_GAPS.json": true,
+    "ENVIRONMENT_AT_ARCHIVE.json": true,
+    "CHECKPOINT_METADATA.json": true,
+    "SHA256SUMS": true
+  },
+  "remaining_provenance_note": "Byte preservation is verified. Historical run/export/calibration provenance remains limited as catalogued; checkpoint 836 is no longer present at the referenced path.",
+  "pass": true
+}

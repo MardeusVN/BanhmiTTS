@@ -1,0 +1,30 @@
+/home/capstone/piper_env/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading original Piper checkpoint via piper_train's own VitsModel ...
+/home/capstone/piper_env/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Removing weight norm...
+Loaded OK.
+Loaded 500 test samples
+[piper_original 25/500] rtf=0.034 elapsed=0.1min ETA=1.6min
+[piper_original 50/500] rtf=0.033 elapsed=0.2min ETA=1.6min
+[piper_original 75/500] rtf=0.040 elapsed=0.3min ETA=1.7min
+[piper_original 100/500] rtf=0.042 elapsed=0.4min ETA=1.6min
+[piper_original 125/500] rtf=0.037 elapsed=0.5min ETA=1.5min
+[piper_original 150/500] rtf=0.058 elapsed=0.6min ETA=1.4min
+[piper_original 175/500] rtf=0.040 elapsed=0.7min ETA=1.3min
+[piper_original 200/500] rtf=0.041 elapsed=0.8min ETA=1.2min
+[piper_original 225/500] rtf=0.049 elapsed=0.9min ETA=1.1min
+[piper_original 250/500] rtf=0.037 elapsed=1.0min ETA=1.0min
+[piper_original 275/500] rtf=0.034 elapsed=1.1min ETA=0.9min
+[piper_original 300/500] rtf=0.040 elapsed=1.2min ETA=0.8min
+[piper_original 325/500] rtf=0.041 elapsed=1.3min ETA=0.7min
+[piper_original 350/500] rtf=0.038 elapsed=1.4min ETA=0.6min
+[piper_original 375/500] rtf=0.031 elapsed=1.5min ETA=0.5min
+[piper_original 400/500] rtf=0.036 elapsed=1.6min ETA=0.4min
+[piper_original 425/500] rtf=0.032 elapsed=1.7min ETA=0.3min
+[piper_original 450/500] rtf=0.043 elapsed=1.8min ETA=0.2min
+[piper_original 475/500] rtf=0.043 elapsed=1.9min ETA=0.1min
+[piper_original 500/500] rtf=0.030 elapsed=2.0min ETA=0.0min
+
+Done. wrote /tmp/eval_piper_original_500_synth.json

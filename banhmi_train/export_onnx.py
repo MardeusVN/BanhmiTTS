@@ -51,7 +51,7 @@ def main() -> None:
             # route through its real-valued matmul-IDFT path to be traceable
             # -- a no-op kwarg for every other Generator family.
             onnx_export=True,
-        )[0].unsqueeze(1)
+        )[0]  # infer already returns [batch, 1, samples]
         return audio
 
     model_g.forward = infer_forward
@@ -72,14 +72,9 @@ def main() -> None:
         dynamic_axes={
             "input": {0: "batch_size", 1: "phonemes"},
             "input_lengths": {0: "batch_size"},
-            "output": {0: "batch_size", 1: "time"},
+            "output": {0: "batch_size", 2: "samples"},
         },
-        # torch >=2.5 defaults torch.onnx.export to the dynamo-based exporter,
-        # which doesn't accept `dynamic_axes` (uses `dynamic_shapes` instead)
-        # and requires the optional `onnxscript` package. This script was
-        # written for and tested against the legacy TorchScript-based
-        # exporter (hence `dynamic_axes` above) -- pin it explicitly rather
-        # than switching APIs.
+        # Keep the legacy exporter used by this dynamic_axes contract.
         dynamo=False,
     )
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Audit"
+  short_description: "Compare research claims with original evidence"
+  default_prompt: "Use $evidence-audit for this research-writing project."

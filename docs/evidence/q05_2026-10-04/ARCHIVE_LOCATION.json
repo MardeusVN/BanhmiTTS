@@ -1,0 +1,10 @@
+{
+  "root_wsl": "/home/capstone/paper_evidence/q05_2026-10-04T000830Z",
+  "created_utc": "2026-10-04T00:08:30.547897+00:00",
+  "status": "complete",
+  "source_manifest_sha256": "5d3f3869dcfcb95673743a8c96c1ee4971ff59bdf2711660441eecd917503389",
+  "file_count": 188,
+  "bytes": 587776207,
+  "file_manifest_sha256": "53dc94f484f00c924400957531e8be852ff5774da8d65ef7ef73c1a893c46ffe",
+  "sha256sums_sha256": "46a32ab25e1bc373f1707f5c805babd682f2fb73b22f6e550201fd362713d8df"
+}

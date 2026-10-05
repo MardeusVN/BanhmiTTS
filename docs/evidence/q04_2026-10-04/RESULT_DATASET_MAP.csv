@@ -1,0 +1,28 @@
+result_source,n,ordered_manifest,runtime,checkpoint_reference,result_sha256,wer_recalculation_mismatches
+/tmp/eval_baseline_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=493-val_loss_mel=20.3598.ckpt,dd507a22da428590c9287b7f57a3dec49bdc0534b151306bbd06217840388fc3,0
+/tmp/eval_baseline_best_500_CLEAN_results.json,500,lj500_baseline,unknown,,e1cece38fb665dff5aad3c28c38eb42163544ad4040807dde8dc451c3c6b07b3,0
+/tmp/eval_baseline_best_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt,833d9f8120fd7112c14d95ce4141807b6955d58726bc187fedaeefe63de26dc4,0
+/tmp/eval_baseline_fp32_onnx_500_results.json,500,lj500_baseline,ONNX Runtime CPU,,8e108d075145783dfe4e3bfe2a40d0612c3116124f1da456847b49c098817105,0
+/tmp/eval_baseline_fp32_seeded_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt,82324daf74ddf5bfc4f280df13e3e17a43f453a97737c221a1d2cc67da0a2ac1,0
+/tmp/eval_baseline_ptq_onnx_500_results.json,500,lj500_baseline,ONNX Runtime CPU,,f8344dd03215b1b5d90e5c7aa79cd358f2668e26b5602217599ee9f20505dc0f,0
+/tmp/eval_mrf_111_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=74-val_loss_mel=22.5779.ckpt,21d311b044b0d3638f654943629d0b5406dd859ccb70067eabe0fbab98823fc2,0
+/tmp/eval_mrf_111_ep216_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=216-val_loss_mel=21.0430.ckpt,c0598f6175504fc618429b4035380d7ae0a5b24e5f4993d7e71d81a6cf2ab058,0
+/tmp/eval_mrf_111_ep353_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=353-val_loss_mel=20.6633.ckpt,af1230c637714ac13266de236d291793edfda23c8cc2cbb1c73731e91228efcf,0
+/tmp/eval_mrf_111_ep836_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=836-val_loss_mel=19.5387.ckpt,ef12772ea6bfaf017bfe0ad1931a0aa72dabde547e7ff0d8b3d44749f2e2f889,0
+/tmp/eval_mrf_111_final1000_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=836-val_loss_mel=19.5387.ckpt,c2da820e7bf6660b270e93b68791c7e8ad7e19853c34d85838fcb4a45ceaeddd,0
+/tmp/eval_mrf_111_final_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=480-val_loss_mel=20.2203.ckpt,3633744d41decce08d3076f0de2a4485d14a1cbe9041e8127a63ee83d1b7ee70,0
+/tmp/eval_mrf_ep1170_seeded_500_results.json,500,lj500_mrf,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1170-val_loss_mel=19.0312.ckpt,59c85f4aabb26ddc8fcb5a2319f2b9ff6b670e2b0c14ce2f5cbd586e0dbfd0f0,0
+/tmp/eval_mrf_final1500_500_results.json,500,lj500_mrf,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt,fa40e92fc8ec40581ca7a5ca113b0eeacdddcf3a756efdd5a386a0e682ae6359,0
+/tmp/eval_mrf_fp32_onnx_500_results.json,500,lj500_mrf,ONNX Runtime CPU,,ce262b192ff276cd001a6e725cc74a27e2f82ce3b4cbbaec431476dba382d292,0
+/tmp/eval_mrf_fp32_seeded_500_results.json,500,lj500_mrf,PyTorch CPU,/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=836-val_loss_mel=19.5387.ckpt,45731335d0ef2518100e90e3887cb03aeebce50c2152d60060a77f3d75e3dc1a,0
+/tmp/eval_mrf_ptq_onnx_500_rerun_results.json,500,lj500_mrf,ONNX Runtime CPU,,5e3b8f0291598086b265d331f9daed228253f929324df4ee5a714b9e1f7c915f,0
+/tmp/eval_mrf_ptq_onnx_500_results.json,500,lj500_mrf,ONNX Runtime CPU,,eb871965d516c063d216f32c0c5f3019a0e068e3a88e4211cef6a214a2a24021,0
+/tmp/eval_piper_original_500_full_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/piper_original/lj-med_1000.ckpt,54d4b3b058af3bef292ab0d320b782edc5b0e8e4500cc596c4db980ceb52fbfb,0
+/tmp/eval_seq111_fp32_seeded_500_results.json,500,lj500_baseline,PyTorch CPU,/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt,c2115a4c9d13e1e09434c6c649234d96c718321c1452918903859ec1423e51ac,0
+/tmp/eval_seq_final_fp32_onnx_results.json,500,lj500_baseline,ONNX Runtime CPU,,17325035848f65c407bc4865a8f18d1ef71fe59796d0a52c0db1dbc3c7fe1860,0
+/tmp/eval_seq_final_int8_onnx_results.json,500,lj500_baseline,ONNX Runtime CPU,,e9324326aad741ac7f2b3269e0982ef6c000111604694ca896480aa59e0e29f5,0
+/tmp/eval_true_testset_500_results.json,500,,PyTorch CPU,/home/capstone/vocos_small_run_v5_fixed/checkpoints/best-epoch=1203-val_loss_mel=19.4643.ckpt,ab926e803102ad79109b901ea9d7ebdeca27020f7f9d9faa3e4cc46779a0efe5,0
+/tmp/harvard_baseline_results.json,720,harvard720,"PyTorch CPU, FP32 inference requested by script",/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt,84dd78739a2e54d7d137b4986735a0005b7dabe6afbdaae3279e530fd13452c7,0
+/tmp/harvard_mrf_results.json,720,harvard720,"PyTorch CPU, FP32 inference requested by script",/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt,e13f2b0a88352883429c8fc43c5c1679224ba3c24b02c4ff3781df8767493f8c,0
+/tmp/harvard_piper_results.json,720,harvard720,"PyTorch CPU, FP32 inference requested by script",/home/capstone/piper_original/lj-med_1000.ckpt,74a9bbd3b8406d8885dbbc69665d966e194bc340723506383b1e667206ce9938,0
+/tmp/harvard_seq_results.json,720,harvard720,"PyTorch CPU, FP32 inference requested by script",/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt,06d71080a449af44bb0ae2082db7ca445ef8cfea25b47c3171e2db6d08914f20,0

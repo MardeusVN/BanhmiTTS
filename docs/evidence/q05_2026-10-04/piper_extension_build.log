@@ -1,0 +1,16 @@
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+performance hint: core.pyx:5:0: Exception check on 'maximum_path_each' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'maximum_path_each' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'maximum_path_each' to allow an error code to be returned.
+performance hint: core.pyx:36:0: Exception check on 'maximum_path_c' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'maximum_path_c' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'maximum_path_c' to allow an error code to be returned.
+performance hint: core.pyx:42:21: Exception check after calling 'maximum_path_each' will always require the GIL to be acquired.
+Possible solutions:
+	1. Declare 'maximum_path_each' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+	2. Use an 'int' return type on 'maximum_path_each' to allow an error code to be returned.
+Compiling /home/capstone/paper_evidence/q05_2026-10-04T000830Z/build/piper_mas/core.pyx because it changed.
+[1/1] Cythonizing /home/capstone/paper_evidence/q05_2026-10-04T000830Z/build/piper_mas/core.pyx

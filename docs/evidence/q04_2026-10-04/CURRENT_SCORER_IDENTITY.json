@@ -1,0 +1,517 @@
+{
+  "observed_utc": "2026-10-03T22:45:46.832432+00:00",
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "packages": {
+    "jiwer": "4.0.0",
+    "torchaudio": "2.11.0+cu130",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "openai-whisper": "20250625",
+    "onnxruntime": "1.23.2",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.15.1",
+    "utmosv2": "1.3.1.dev0",
+    "soundfile": "0.14.0",
+    "timm": "1.0.28"
+  },
+  "weights": [
+    {
+      "source": "/home/dev/.cache/whisper/small.pt",
+      "bytes": 483617219,
+      "sha256": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+      "mtime_utc": "2026-08-20T04:32:44.555330+00:00",
+      "scope": "Observed current file only; not a historical scoring-time hash. Weights not copied or loaded."
+    },
+    {
+      "source": "/home/dev/.cache/utmosv2/models/fusion_stage3/fold0_s42_best_model.pth",
+      "bytes": 818531314,
+      "sha256": "c8149d988e4bbf3f347e6966b5d769de347a5f8c59ffca1dc4bd4bf5b8585e57",
+      "mtime_utc": "2026-06-21T20:22:24.422153+00:00",
+      "scope": "Observed current file only; not a historical scoring-time hash. Weights not copied or loaded."
+    }
+  ],
+  "source_files": [
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/__init__.py",
+      "sha256": "9b576381cc3cee5261e0af9cc1a8692c44793b20dc850019f7d50785609f7d58"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_core/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/_core/__init__.py",
+      "sha256": "97855bfa183313568c397cf05aea33d12102b3f7ecfa320aba1c3dd6e84fdedf"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_core/create.py",
+      "snapshot": "current_scorer_source/utmosv2/_core/create.py",
+      "sha256": "fc4826f65e31da6eff6aec4bc71bc6f0f599707ec9e434701f7c4352fe433542"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_core/model/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/_core/model/__init__.py",
+      "sha256": "394ee28ff47e226ef8ff05b2a774079e0e692a085500873dabf36a85c61c4c7d"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_core/model/_common.py",
+      "snapshot": "current_scorer_source/utmosv2/_core/model/_common.py",
+      "sha256": "dbc2030385ec724653bad25d89759fd9b25063b24bac3a5b7eccd653118568c4"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_core/model/_models.py",
+      "snapshot": "current_scorer_source/utmosv2/_core/model/_models.py",
+      "sha256": "6f1ada7cb39c5f2da9917c68dc17af363f40ed190d7cc4ec0d8f102382d45496"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_import.py",
+      "snapshot": "current_scorer_source/utmosv2/_import.py",
+      "sha256": "9c4799a0cd837d1ff45fb87083e479243478199352352d3399b5cf12862b2fb0"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_settings/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/_settings/__init__.py",
+      "sha256": "4ec7b658e3fea5fdca5dc54d90ccb12d70d11fd18c3f2a85f452996816c82f8f"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/_settings/_config.py",
+      "snapshot": "current_scorer_source/utmosv2/_settings/_config.py",
+      "sha256": "d865f90543c4c02decc37a52df9403542dd1efeb732707d3ad0b62e97d05771c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/c_fusion_stage2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/c_fusion_stage2.py",
+      "sha256": "1ac42cff20dbc8de4e68570b4a4745d724b218020774508aede82b174ad4d258"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/c_fusion_stage3.py",
+      "snapshot": "current_scorer_source/utmosv2/config/c_fusion_stage3.py",
+      "sha256": "832dfbaecec441b1aedc7a932830bacc4a7b5bec6006f9d043d56569fc799a6c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/c_spec_only_stage1.py",
+      "snapshot": "current_scorer_source/utmosv2/config/c_spec_only_stage1.py",
+      "sha256": "108e4aa3674d814758a7feff0c2a9cbc32261d0353dedb87510aeec72e540ee6"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/c_spec_only_stage2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/c_spec_only_stage2.py",
+      "sha256": "18a4e0da32eed14f9fc9cd5897622792de2dc147f097a34da4cbdcb91ce6784c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/c_ssl_only_stage1.py",
+      "snapshot": "current_scorer_source/utmosv2/config/c_ssl_only_stage1.py",
+      "sha256": "04d672d7d0aa29bdef75d6e41401ae6921338fb908adf281d349ae3fee657cc0"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/c_ssl_only_stage2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/c_ssl_only_stage2.py",
+      "sha256": "86b05cbcd8b464120b26cc3bbed16fb9d378e38fa44e6d9557a516bb240d57d1"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage2.py",
+      "sha256": "cc13ecc5217ffad0036d3bfa8bcd8d52e525470285f4a8bcc90255425b9554dd"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage2_wo_bc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage2_wo_bc.py",
+      "sha256": "63e5694198c064149696e1951b3e19be12b42a6805ebcacf4e6b74940740bd54"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage2_wo_bvcc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage2_wo_bvcc.py",
+      "sha256": "13e4d054f90cd9e2c2ceddccb801678cb23ad74116bbe15036bcc31c87f855b1"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage2_wo_sarulab.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage2_wo_sarulab.py",
+      "sha256": "1a0b0fe01ceb6fb05c387dded96fba3e6a10921754f09577452ed297af4d3e5f"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage2_wo_somos.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage2_wo_somos.py",
+      "sha256": "6ede5659485a074899a14823eb8e7b9fb8acdfd82f2d39d757ac02b1d93c65f9"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage3.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage3.py",
+      "sha256": "9e30618e51ddbcf77cb2d3bbd66e3f194833c06f3141abb626ba385eb38f1c05"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage3_wo_bc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage3_wo_bc.py",
+      "sha256": "c8aa6230baee6169fd5496cd9f1c5ac2482ecbc7b3f67d74e7a98e505fd03356"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage3_wo_bvcc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage3_wo_bvcc.py",
+      "sha256": "3841522053d29172c496f98df49cc17db7512d4e92f95e96845245ab5905aadf"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage3_wo_sarulab.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage3_wo_sarulab.py",
+      "sha256": "753a14b30184e785152e7392f8ff8597feb275e9a7f32fc80a090a1c24130dfa"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_stage3_wo_somos.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_stage3_wo_somos.py",
+      "sha256": "c898bc0f46561ce56f59fda606e1d70f78e353e7de09f8ccc19381611267f364"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_wo_stage1and2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_wo_stage1and2.py",
+      "sha256": "1d20f81673a88110780a17b1e40afec4c2c26f3761806010e0ef21f2824aacd2"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/fusion_wo_stage2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/fusion_wo_stage2.py",
+      "sha256": "ec5527163d6f084faec5f9fcc89add50b6fe5533deea4348421935e0e40b6e4f"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/spec_only.py",
+      "snapshot": "current_scorer_source/utmosv2/config/spec_only.py",
+      "sha256": "42814110a090b590712c65934e2d0e8a8fe364b917c9ddf094a28240a6934c33"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/spec_only_wo_bc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/spec_only_wo_bc.py",
+      "sha256": "15a3d1456ccee40fee8111d14a3c29226c9ed2e90f4c5e3c5fe39c5976490bb1"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/spec_only_wo_bvcc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/spec_only_wo_bvcc.py",
+      "sha256": "762ddced5c96e9d10fd7066ed1296fa54d78780ff0414a00ca7a00d4924bd885"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/spec_only_wo_sarulab.py",
+      "snapshot": "current_scorer_source/utmosv2/config/spec_only_wo_sarulab.py",
+      "sha256": "112d9edfab4d2fe44fe6ab9783786b2d2338c3f8f0ecbefec6d8520baa65370e"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/spec_only_wo_somos.py",
+      "snapshot": "current_scorer_source/utmosv2/config/spec_only_wo_somos.py",
+      "sha256": "25c98b66647bd241c5805e5d4e8b65e5800c29a95769d65e8beadf09b8ffb9e3"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage1.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage1.py",
+      "sha256": "3e98f812732f3f91235559f741c642fab37f4870b3c3a0f2b2494ca05c1f76ab"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage1_wo_bc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage1_wo_bc.py",
+      "sha256": "bd221cdd1b2f4521f27eec6c9a46971f3592f4703923c50ff0b63618c9e88034"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage1_wo_bvcc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage1_wo_bvcc.py",
+      "sha256": "0cc332d2d615863156e5183a4ca10f2f7a798a17a27bfb8a29fbeb2a910ce7d3"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage1_wo_sarulab.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage1_wo_sarulab.py",
+      "sha256": "d7cc8c7dbaf8cb81ec9ed76806fdc22b0ef31562b1e71c3b46d30036ca294f7f"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage1_wo_somos.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage1_wo_somos.py",
+      "sha256": "58a57b430f994853b2143dc5142a659e32c6c3bad9c0d29f035de3a6c0d22092"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage2.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage2.py",
+      "sha256": "f395f05995893754e2009032f03129e5c801d9a364dca444fbeec4bd92a1aa9a"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage2_wo_bc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage2_wo_bc.py",
+      "sha256": "b9f7d2abcad7b649274b1a6705a1676bcbb810d0508a9943c76fb3090c846932"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage2_wo_bvcc.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage2_wo_bvcc.py",
+      "sha256": "0090a123be326e534b240402da2e8ed25c986f284c2c525b0b4b7396d7e97e1e"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage2_wo_sarulab.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage2_wo_sarulab.py",
+      "sha256": "64bc215dc14e3af1701d126c5e1fc1192b7df243541f0680a50febe3e66f172f"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/config/ssl_only_stage2_wo_somos.py",
+      "snapshot": "current_scorer_source/utmosv2/config/ssl_only_stage2_wo_somos.py",
+      "sha256": "0be93b940502bc51bf754ae1a3e4d49c283ce04acaf0b078ef326f678f48c11a"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/__init__.py",
+      "sha256": "4c3c3f5605c91b45b1a013efd91cc49840000722947176e7a29fa86e73e10473"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/_base.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/_base.py",
+      "sha256": "68fcbfcda642855320dbff5c313149bb60d2ff437d0730bc9db48b99093f8ba7"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/_schema.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/_schema.py",
+      "sha256": "c4b42cdcff6fc0fa517fdbfb7104eaec61f952147143b2f74c0193c69ba31a61"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/_utils.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/_utils.py",
+      "sha256": "e3e28c3e0e2eb643846f400a7898afe932bfe4ed5cb705a2343e674abe01380a"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/multi_spec.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/multi_spec.py",
+      "sha256": "5c43fb2cdd746609db59dc597adba12127c844ce332da5840362c9d319193fbc"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/ssl.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/ssl.py",
+      "sha256": "94cf4e9a606253de37f02dd715b309991ac5303a6c1c5cf063726700154e59c8"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/dataset/ssl_multispec.py",
+      "snapshot": "current_scorer_source/utmosv2/dataset/ssl_multispec.py",
+      "sha256": "57ea343bd156e58918297054f36c67985f29ddea3cebc3c4c38c94ccb263f378"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/loss/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/loss/__init__.py",
+      "sha256": "91aba42eb8262753448c804721b94b49474e3791187571e9ac9a5e7e051867a8"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/loss/_losses.py",
+      "snapshot": "current_scorer_source/utmosv2/loss/_losses.py",
+      "sha256": "226ec4d1ce8bfaacb1fb9c768d8ebc4be242ac58a1b1e2880d7beba7a8e9c768"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/model/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/model/__init__.py",
+      "sha256": "b2d15c929596e7038dba58e8e48e9857863db28f0758f4d33503946b8a795919"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/model/multi_spec.py",
+      "snapshot": "current_scorer_source/utmosv2/model/multi_spec.py",
+      "sha256": "9166fc16a8b95c1f40d4808a5b820bbb4a5a71298e02666bab955015bda60dab"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/model/ssl.py",
+      "snapshot": "current_scorer_source/utmosv2/model/ssl.py",
+      "sha256": "e18a8deff418f996cb84b68eeb3e0fa45b9ae1afa53b2964d5d7e6b2688a470c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/model/ssl_multispec.py",
+      "snapshot": "current_scorer_source/utmosv2/model/ssl_multispec.py",
+      "sha256": "11ce2c1c56b81241f40a231a19ee38c8c919b6251f52210f08be5f03ac417ba3"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/preprocess/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/preprocess/__init__.py",
+      "sha256": "6c32a9f8191d0470d3723ff58c2cea1e64f859eccc0b674cbf944aa5d40767e3"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/preprocess/_preprocess.py",
+      "snapshot": "current_scorer_source/utmosv2/preprocess/_preprocess.py",
+      "sha256": "0a86d0d9e0ec7210e1375d33775b38c4752fe088c551389f72207dfbbd3aaeae"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/runner/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/runner/__init__.py",
+      "sha256": "19850919de7394e61f88bce21388d06d87f14721807cac72ba28552c70ba7d06"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/runner/_inference.py",
+      "snapshot": "current_scorer_source/utmosv2/runner/_inference.py",
+      "sha256": "dfcc13e973c056d7d1123a6626250f202a2c43eb81d65e8d0072612e2f40a75c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/runner/_train.py",
+      "snapshot": "current_scorer_source/utmosv2/runner/_train.py",
+      "sha256": "4899445ae22907aaa8108ce575f6e8a228f120fecb508c773e64248bea5ad04c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/transform/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/transform/__init__.py",
+      "sha256": "a77578722bee96fdc2e9f5f82d722befe489e176ec93e8954c0a7c247459410e"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/transform/_xymasking.py",
+      "snapshot": "current_scorer_source/utmosv2/transform/_xymasking.py",
+      "sha256": "c50bc929963aa6b352cce34e1568cf4a7c61bcb6a778c8160368cb68e534cd2c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/__init__.py",
+      "sha256": "5a062c5a4541e8d41692cd369add9476f17bc9cc78b1edebb38456cb0f6ad309"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_constants.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_constants.py",
+      "sha256": "9def1481bc0da33fd884dbf3ef424ccb79c52b4a698fb059cd915ba4990c89b1"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_download.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_download.py",
+      "sha256": "d9fc6efe6e9421dc43ef328b4893df9b64b324b52d65f4ef7181771218e16802"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_pure/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_pure/__init__.py",
+      "sha256": "6ecc5b4b2d703e3c719b3e908b0c50e61f5247b49d9994192bf757616ff3d786"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_pure/initializers.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_pure/initializers.py",
+      "sha256": "60bfabaec9ab14a2a461210f932a2893f7c671579f8b66e9dae4eaa4759c744d"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_pure/metrics.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_pure/metrics.py",
+      "sha256": "9fb39563141893d2e845d5fde79970583ddd3279148f04acc2d6d15842665fbf"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_pure/save.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_pure/save.py",
+      "sha256": "14b78fb01330d6caa96b515b0af5b53eaf754d26747ea3b80d5df7382f6aa80e"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_pure/split.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_pure/split.py",
+      "sha256": "7bec87d6d2a89b8943cd1edda602d91d20d5b43cf4684b075023a41c49048ba4"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_task_dependents/__init__.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_task_dependents/__init__.py",
+      "sha256": "b692f7991c4494d3b7ca28f6936411904c92a98c727b045253e4d3330c34606c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_task_dependents/initializers.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_task_dependents/initializers.py",
+      "sha256": "07573ebdd7be372d39bfe614ba7a638b9c353edd0970b2cac68dc9335f38f984"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_task_dependents/log.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_task_dependents/log.py",
+      "sha256": "8c692abaef70361665236393feb6e88bd85ee76675582d1f7c4de894e8b3d173"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_task_dependents/metrics.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_task_dependents/metrics.py",
+      "sha256": "9e3d8386e8298427e1b93708a742d35f7507c534d640baebb66f6c714fc21c13"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/utmosv2/utils/_task_dependents/save.py",
+      "snapshot": "current_scorer_source/utmosv2/utils/_task_dependents/save.py",
+      "sha256": "340dd944788b602f63871c78a5ef146b843bf93c53b0e156d5958605724ccf24"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/__init__.py",
+      "snapshot": "current_scorer_source/whisper/__init__.py",
+      "sha256": "79ecbed714783b6230931a3dba6d5da6d386e2d44f9fc27256e4fc72751e1f62"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/__main__.py",
+      "snapshot": "current_scorer_source/whisper/__main__.py",
+      "sha256": "c519d586c3a6b639f64e59d2d6fd6b591a67ecd739f9727492911fc4ce4d545a"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/audio.py",
+      "snapshot": "current_scorer_source/whisper/audio.py",
+      "sha256": "36ed287b2de3eaf40207cd2a44a8d45d57ea5c212a39df07401d4fcb4d5a5a1a"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/decoding.py",
+      "snapshot": "current_scorer_source/whisper/decoding.py",
+      "sha256": "94084fedc5af74cabf8e1883a85552700057081f00ea669ad49435ecb29039db"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/model.py",
+      "snapshot": "current_scorer_source/whisper/model.py",
+      "sha256": "473491a97554ad1d0beaaef6fe91d965f12785b466b93ebb61024307b50ad683"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/normalizers/__init__.py",
+      "snapshot": "current_scorer_source/whisper/normalizers/__init__.py",
+      "sha256": "f18fcdce4caee7f2e80e4c01ab0457d3a080a872a29489542c6d23c4b0bba572"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/normalizers/basic.py",
+      "snapshot": "current_scorer_source/whisper/normalizers/basic.py",
+      "sha256": "4742eaa040e0657fa1247a1361e0d856c62317a43326ea59a40c2e9edd8d2c38"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/normalizers/english.py",
+      "snapshot": "current_scorer_source/whisper/normalizers/english.py",
+      "sha256": "2898e4672aeefc9f44cb4de38c115cdf286f5b35ae321433467a7674ce8841d0"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/timing.py",
+      "snapshot": "current_scorer_source/whisper/timing.py",
+      "sha256": "bb091c973c428697012f0f8d1b4f5f3a605cd93c5d1c129957f712a6a878a59c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/tokenizer.py",
+      "snapshot": "current_scorer_source/whisper/tokenizer.py",
+      "sha256": "3b48e361a7e95b4ec0356ca6d72bba635778aa10269153136ee7bc34cae30b85"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/transcribe.py",
+      "snapshot": "current_scorer_source/whisper/transcribe.py",
+      "sha256": "848b82877500d6fb8f0b91bee7a08ac67ef670a113591d11b494848d263ad0f6"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/triton_ops.py",
+      "snapshot": "current_scorer_source/whisper/triton_ops.py",
+      "sha256": "26c5082f029bbd2b7ae77ecf5a3f7f196f220e5850e2c9d0ec42961caf0dde4c"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/utils.py",
+      "snapshot": "current_scorer_source/whisper/utils.py",
+      "sha256": "c25990446ab7dd5ba30bd52bd4f0e6537f11b5e361a015f02c21355d41027b05"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/whisper/version.py",
+      "snapshot": "current_scorer_source/whisper/version.py",
+      "sha256": "c4d27ecccdd52a9cded762f1a82da3152db12cbc0aa6ea781f945446a143cfaf"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/__init__.py",
+      "snapshot": "current_scorer_source/jiwer/__init__.py",
+      "sha256": "4c62b1a7435a73c9d3626ee716543accad5b09536d4c9497b3ac723d76a7782f"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/alignment.py",
+      "snapshot": "current_scorer_source/jiwer/alignment.py",
+      "sha256": "562de5cab08a2137319cb1c3977964e51c2fee53449952f18e662ebe4dd2aedb"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/cli.py",
+      "snapshot": "current_scorer_source/jiwer/cli.py",
+      "sha256": "d1c6d1dc8b2800c3421e4d9a8cd82508a843058bb798c55d231a5b9234f6065e"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/measures.py",
+      "snapshot": "current_scorer_source/jiwer/measures.py",
+      "sha256": "e96f5d4b3ad9a30adbaa39e2f5b40e88d7ade625d22f721386435a20b3adcfc0"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/process.py",
+      "snapshot": "current_scorer_source/jiwer/process.py",
+      "sha256": "47ec0046008d434c78d4c9fba370959b0150029b466a20938f7218c717ee0436"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/transformations.py",
+      "snapshot": "current_scorer_source/jiwer/transformations.py",
+      "sha256": "596f6b06ac37523f3565a83da6496957dc35dfc121fa668b8f012824249033d4"
+    },
+    {
+      "source": "/home/capstone/env/lib/python3.10/site-packages/jiwer/transforms.py",
+      "snapshot": "current_scorer_source/jiwer/transforms.py",
+      "sha256": "1e4d1ab29591a84df4c040c33343110f7dd57d0c97c0f57d3e88ec852ba226bd"
+    }
+  ],
+  "ffmpeg_version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\nbuilt with gcc 13 (Ubuntu 13.2.0-23ubuntu3)\nconfiguration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      58. 29.100 / 58. 29.100\nlibavcodec     60. 31.102 / 60. 31.102\nlibavformat    60. 16.100 / 60. 16.100\nlibavdevice    60.  3.100 / 60.  3.100\nlibavfilter     9. 12.100 /  9. 12.100\nlibswscale      7.  5.100 /  7.  5.100\nlibswresample   4. 12.100 /  4. 12.100\nlibpostproc    57.  3.100 / 57.  3.100\n",
+  "limitation": "No scorer execution/repeatability/ABI smoke test. Historical environments not established."
+}

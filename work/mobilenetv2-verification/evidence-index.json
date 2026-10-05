@@ -1,0 +1,374 @@
+{
+ "created": "2026-10-04",
+ "repository_root": "BanhmiTTS",
+ "repository_head": "0a9bec22e314023e7c3a01f52fc8844f9e323e2c",
+ "working_tree_changes_in_cited_files": "",
+ "piper_head": "73c04d81d5590ecc46e522de3601ce7fb29fc2be",
+ "note": "sha256_bytes = hash of the file bytes on disk now; sha256_lf_text = hash after removing CR, used to compare with recovered editor-history text and the WSL copy.",
+ "sources": [
+  {
+   "path": "banhmi_train/vits/utils/resblocks.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "6c5c9422529a056a733a84d47739076ecb70dbbee3e84a6f6a9ee3a93444efe5",
+   "sha256_lf_text": "cb9875ea1cec5c2028013043b7922b147d724ad70e29b0e3139e331c5211da7f",
+   "locators": [
+    "L1-L17: imports",
+    "L70-L104: ResBlock2 (HiFi-GAN baseline block)",
+    "L107-L172: ResBlockInverted: docstring, __init__, forward"
+   ]
+  },
+  {
+   "path": "banhmi_train/vits/modules/generator.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "d92fb3703b21827d0a320f70e30b23af594003fe7092acca5f1315cb7b4ac475",
+   "sha256_lf_text": "f541d7446403909fa7ed7fcee4f43c307eae28db07a0716da9f43b3e9ba77472",
+   "locators": [
+    "L18-L22: INVERTED_RESBLOCKS",
+    "L26-L56: Generator signature, defaults, activation selection",
+    "L58-L73: upsampling stack",
+    "L74-L141: block construction mb / mrf / HiFi-GAN",
+    "L142-L169: final activation, conv_post, forward"
+   ]
+  },
+  {
+   "path": "banhmi_train/vits/utils/normalization.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "bfd7a6452714229f0d8d1d4469cd9856f62aa2f6f5f535fc3446fadd3f303420",
+   "sha256_lf_text": "18ba79b39a4c12c1c1cdb0b3c44192cb1c97cb3941d4ab0f16638aa6c482c20a",
+   "locators": [
+    "L25-L38: LeakyReLUActivation",
+    "L40-L82: SnakeBeta"
+   ]
+  },
+  {
+   "path": "banhmi_train/vits/utils/commons.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "bda1cc33fa003b3004561ad991a9711505e4011c075adf17e9692d47ed328c98",
+   "sha256_lf_text": "bd69de014071a947fd8aae0abff7a199e996a3514133d5ba1db348cc2cb0e23f",
+   "locators": [
+    "L18-L24: init_weights, get_padding"
+   ]
+  },
+  {
+   "path": "banhmi_train/vits/training.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "c61baedeb0f39748d5beee50d2a0df558189c044a69bc233a9c512589962c13c",
+   "sha256_lf_text": "72130d1cf1d86476084c18a608b1334eab3969caaf3ab67cf9c204c9fd1d7380",
+   "locators": [
+    "L198-L214: discriminator construction incl. MRD"
+   ]
+  },
+  {
+   "path": "banhmi_train/vits/modules/discriminators.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "1345013d6d27f8ecdbed62eb3a6f2acdec00e83784976752c73e062abb49e5d9",
+   "sha256_lf_text": "09842a69a6068b9444195f8e00f3b95505b815f4f9293ff720c3cc3694230f5d",
+   "locators": [
+    "L1-L12: module docstring (UnivNet-style MRD, EdgeTTS addition)",
+    "L97-L108: MPD incl. DiscriminatorS",
+    "L111-L169: DiscriminatorR + MultiResolutionDiscriminator"
+   ]
+  },
+  {
+   "path": "banhmi_train/BigVGan/activations.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "bd3212101bb4b1c01dd64fbf656ec615177a8d3e4469e3ed5b9aa9cfe9b410ce",
+   "sha256_lf_text": "bd3212101bb4b1c01dd64fbf656ec615177a8d3e4469e3ed5b9aa9cfe9b410ce",
+   "locators": [
+    "L1-L15: provenance note (official BigVGAN port; anti-aliasing remark)",
+    "L45-L78: SnakeBeta (port)"
+   ]
+  },
+  {
+   "path": "configs/banhmi_mb_sequential_111.yaml",
+   "kind": "code/config (current)",
+   "sha256_bytes": "6840425fc043bc619a2f92dc37eeafd6f9a23bfbae10a53a8446b749f0fcaa62",
+   "sha256_lf_text": "6840425fc043bc619a2f92dc37eeafd6f9a23bfbae10a53a8446b749f0fcaa62",
+   "locators": [
+    "L1-L65: SEQ config (current file)"
+   ]
+  },
+  {
+   "path": "configs/banhmi_mrf.yaml",
+   "kind": "code/config (current)",
+   "sha256_bytes": "85d468c4e22313d8cab0a9648fb61df70e513a81cc23650c0a8aef2db194c2ed",
+   "sha256_lf_text": "85d468c4e22313d8cab0a9648fb61df70e513a81cc23650c0a8aef2db194c2ed",
+   "locators": [
+    "L1-L69: MRF config (current file)"
+   ]
+  },
+  {
+   "path": "../piper/src/python/piper_train/vits/models.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "55f024fecff9068ec1f9136ac428e29dd56c29f30d01e9d1eb2aaf8e54aeb71f",
+   "sha256_lf_text": "f4fce2a6b46d91d050e80a3015ed6f1b84130a4d36072f8b0d2f56f04b591af1",
+   "locators": [
+    "L299-L376: Piper Generator (reference HiFi-GAN decoder)"
+   ]
+  },
+  {
+   "path": "../piper/src/python/piper_train/vits/modules.py",
+   "kind": "code/config (current)",
+   "sha256_bytes": "c3a32fdf18c62b7048f3947b7d04416f791d1e406088c43f776ae1ea7396fda4",
+   "sha256_lf_text": "0cc35ebf9836de0912ab510fd0647e8c3237d03be8cb7df9938ab8cd828ed58d",
+   "locators": [
+    "L323-L375: Piper ResBlock2"
+   ]
+  },
+  {
+   "path": "docs/evidence/q03_q04_completion_2026-10-04/recovered_source/cb9875ea1cec5c2028013043b7922b147d724ad70e29b0e3139e331c5211da7f.py",
+   "kind": "historical source candidate (recovered editor text, Q03 §11)",
+   "sha256_bytes": "cb9875ea1cec5c2028013043b7922b147d724ad70e29b0e3139e331c5211da7f",
+   "sha256_lf_text": "cb9875ea1cec5c2028013043b7922b147d724ad70e29b0e3139e331c5211da7f",
+   "locators": [
+    "ResBlockInverted class; last editor state before MRF v0..v2 and SEQ v0..v2 launches (edit 2026-09-09T18:49Z)"
+   ],
+   "equals_current_resblocks_lf_text": true
+  },
+  {
+   "path": "docs/evidence/q03_q04_completion_2026-10-04/SOURCE_HISTORY_RECOVERY.json",
+   "kind": "prior-round agent output",
+   "sha256_bytes": "e1481dba3f5d49332bd90915eeab03a5b1b6852b07db847b4a7ca99d11c891a1",
+   "locators": [
+    "phase_source_candidates.{mrf_v0..seq_v2}.last_observed_editor_state"
+   ]
+  },
+  {
+   "path": "docs/mbconv_resblock_report.md",
+   "kind": "author/agent note",
+   "sha256_bytes": "a2bcd4751021aebfd4114907dfcb3e6908c2eda2acca556a9ba75773f210ec11",
+   "locators": [
+    "L1-L24 scope; L66-L85 zero-init fix; L87-L107 expansion sweep incl. 'closer to MobileNetV1'; L109-L123 kernel sweep"
+   ]
+  },
+  {
+   "path": "README.md",
+   "kind": "repository README",
+   "sha256_bytes": "ba71b980a0ad9fe58c1f3caf8f1c90e5a3a38fd56db48a4d53359ea87fb17d67",
+   "locators": [
+    "no MobileNet/inverted-residual mention (grep)"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/checkpoint_decoder_state_dict.json",
+   "kind": "recomputed (state_dict key/shape read)",
+   "sha256_bytes": "c35252c93bb8024d1f2f18520b9bd3eaf12edbb397585525ec84ef51463a6008",
+   "locators": [
+    "per model: hparams_stored, inverted_blocks_derived, ups_shapes"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/transcript_excerpt_2026-09-09.md",
+   "kind": "transcript excerpt (author/assistant account)",
+   "sha256_bytes": "7cd7b8e81fb589aa3c0a92a1e89f8bba7a04d6e1dfb97a9764839f6e94a610b9",
+   "locators": [
+    "session e735f766 lines 22444, 22453, 22456, 22469"
+   ]
+  },
+  {
+   "path": "banhmi_train/vits/modules/discriminators.py",
+   "kind": "code (current)",
+   "sha256_bytes": "1345013d6d27f8ecdbed62eb3a6f2acdec00e83784976752c73e062abb49e5d9",
+   "locators": [
+    "L1-L12 docstring 'UnivNet-style, EdgeTTS addition'; L27 DiscriminatorS; L97-L108 MPD incl. DiscriminatorS; L111-L153 DiscriminatorR; L156-L169 MRD, resolutions L157"
+   ]
+  },
+  {
+   "path": "banhmi_train/BigVGan/activations.py",
+   "kind": "code (current, port of official BigVGAN)",
+   "sha256_bytes": "bd3212101bb4b1c01dd64fbf656ec615177a8d3e4469e3ed5b9aa9cfe9b410ce",
+   "locators": [
+    "L1-L9 provenance + 'omits BigVGAN's anti-aliasing' note; L45-L78 SnakeBeta"
+   ]
+  },
+  {
+   "path": "../EdgeTTS/src/python/piper_train/vits/models.py",
+   "kind": "code (EdgeTTS, sibling repo)",
+   "sha256_bytes": "be916c275b3ee64b2de707995b55704f38f186d028eb36d9107f132a4053c9c4",
+   "locators": [
+    "L763 DiscriminatorR; L825-L844 MultiResolutionDiscriminator with same 3 resolutions"
+   ]
+  },
+  {
+   "path": "test_function/compare_generators.py",
+   "kind": "code (current sweep script)",
+   "sha256_bytes": "dd23039d535638fae29effbc9b8106dd87334d01709f6b7a0c74c2ff1c198086",
+   "locators": [
+    "L1-L28 method docstring; L54 imports production ResBlockInverted; L66-L80 LR/config; L554-L568 noexpand ablation; L765-L781 AdamW loop; L814-L826 CLI"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/expansion_sweep_transcript_extract.md",
+   "kind": "transcript-recorded tool output (H)",
+   "sha256_bytes": "91c7cd79720a29e15a0f8442d399257bfaf6cada51ad71fddf15fe971a30c090",
+   "locators": [
+    "50 sweep/benchmark commands 2026-09-09T18:00Z..09-23 with results; tables at transcript lines 22536..24768"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/expansion_runs_state_dict.json",
+   "kind": "recomputed (state_dict shapes)",
+   "sha256_bytes": "7e7f5ebcc16f84e57ac22699d214bd526b84497e33cacb34ffc8779e854dd1c9",
+   "locators": [
+    "t per stage for mbconv_run_100ep, mbconv_mrd_run_100ep, mbconv_441_run_100ep, seq/mrf runs"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/raw_t_gt1/SHA256SUMS",
+   "kind": "byte copies of surviving t>1 logs/results/hparams",
+   "sha256_bytes": "c51c911e082df10db36791b05f3499ed80932defd230ed99f6b27eb8ad25e375",
+   "locators": [
+    "mrf_sweep.log, mrf_noexpand.log, eval_mbconv_* (py/log/json), baseline clean eval log, hparams.yaml x3"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/literature/verified_literature.json",
+   "kind": "literature verification record",
+   "sha256_bytes": "08864250ae9948c8a40d06b6b70d1ebea061a07db4214de41bd4f497be30aeb1",
+   "locators": [
+    "arXiv metadata + short ar5iv passages for 10 papers; DeepGAN/Tang/MISRNet/WaveNeXt records with verification level"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/references.bib",
+   "kind": "bibliography (verified fields only)",
+   "sha256_bytes": "e7f917abfd860b4902f97384e00f22aebe9f187a4992e965fb4281f132f1f44d",
+   "locators": [
+    "20 entries; notes mark unopened venue versions"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/author_docs/MRF_1_1_1_vs_HiFiGAN_baseline (2).docx",
+   "kind": "author document (level D)",
+   "sha256_bytes": "99bb95ae68be0ce2ce5f5cda16b7278e3ff6e26d056558ec79c55809575fa568",
+   "locators": [
+    "§3 weight_norm rationale; §4.1-4.3 expansion schedule rationale; §5 params; §7 eval (leakage caveat)"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/author_docs/MRF_1_1_1_vs_HiFiGAN_baseline_(2).extracted.txt",
+   "kind": "plain-text extraction of the author docx",
+   "sha256_bytes": "8da0837c098879aa1f9572e1a74112f89043ff649830609f08513674a4f1b0ae",
+   "locators": [
+    "paragraph lines 1-193"
+   ]
+  },
+  {
+   "path": "work/mobilenetv2-verification/evidence/mrf_schedule_benchmark_2026-09-10.md",
+   "kind": "transcript-recorded tool output (H)",
+   "sha256_bytes": "e04c5e867b3070d4038485c00972a22246d7a55e4dc81e490d76df31ea27351e",
+   "locators": [
+    "MRF (X,X,1) micro-benchmark, transcript line 24550, 2026-09-10T18:04Z"
+   ]
+  }
+ ],
+ "checkpoints_not_included": [
+  {
+   "model": "HiFi-GAN ResBlock2",
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+   "sha256": "921b0f6d7bfc82e4"
+  },
+  {
+   "model": "Parallel-IR",
+   "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+   "sha256": "7ab302dcd80af326"
+  },
+  {
+   "model": "Sequential-IR",
+   "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+   "sha256": "c4670261a9c775da"
+  },
+  {
+   "model": "Piper",
+   "path": "/home/capstone/piper_original/lj-med_1000.ckpt",
+   "sha256": "dcf2449bdbdaad09"
+  }
+ ],
+ "checkpoints_not_included_note": "sha256 prefixes; full hashes in evidence/checkpoint_decoder_state_dict.json",
+ "paper": {
+  "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+  "authors": "Sandler, Howard, Zhu, Zhmoginov, Chen",
+  "url": "https://arxiv.org/abs/1801.04381",
+  "pdf_url": "https://arxiv.org/pdf/1801.04381",
+  "version_read": "arXiv v4 (PDF stamp '21 Mar 2019')",
+  "accessed": "2026-10-04T14:39Z",
+  "pdf_sha256_as_downloaded": "1f4c30fa6b938c0b7a4d82bc274077dbece70e7cd553a69f591eba7482b51736",
+  "pdf_included": false,
+  "locators_used": [
+   "Abstract & §1 p.1",
+   "§3.1 p.2",
+   "§3.2 p.2-3",
+   "§3.3 p.3-4 + Fig.3",
+   "§3.4 p.4",
+   "Table 1 p.4",
+   "§4 p.4",
+   "Table 2 p.5",
+   "Fig.4(d) p.5",
+   "§5.1 'Bottleneck Residual Block' p.6",
+   "§6.1 p.6",
+   "§6.4 + Fig.6 p.8"
+  ]
+ },
+ "external_sources": [
+  {
+   "title": "BigVGAN: A Universal Neural Vocoder with Large-Scale Training (ICLR 2023)",
+   "authors": "Lee, Ping, Ginsburg, Catanzaro, Yoon",
+   "url": "https://arxiv.org/abs/2206.04658",
+   "version_read": "arXiv v2 (PDF stamp '16 Feb 2023')",
+   "accessed": "2026-10-04T17:42Z",
+   "pdf_sha256_as_downloaded": "50a3afa71bf30467a13994c9a306086b4e5759528900a1d80c7f50ee3f1898d7",
+   "pdf_included": false,
+   "locators_used": [
+    "§1 contribution 1 p.2",
+    "§2 p.2 (UnivNet MRD)",
+    "§3.1 Discriminator + Training objectives p.3",
+    "§3.2 p.4 (Snake)",
+    "§3.3 p.4 (anti-aliasing)",
+    "Fig.1 p.3"
+   ]
+  },
+  {
+   "title": "UnivNet: A Neural Vocoder with Multi-Resolution Spectrogram Discriminators for High-Fidelity Waveform Generation",
+   "authors": "Jang, Lim, Yoon, Kim, Kim",
+   "url": "https://arxiv.org/abs/2106.07889",
+   "version_read": "arXiv v1 (PDF stamp '15 Jun 2021')",
+   "accessed": "2026-10-04T17:42Z",
+   "pdf_sha256_as_downloaded": "97f0cd57e1299b4ed10032d636227a02de7e5532285d9383a6384994edf1a49e",
+   "pdf_included": false,
+   "locators_used": [
+    "§3.2 p.2 (MRSD)",
+    "Fig.1b p.2",
+    "Fig.2b p.3",
+    "§3.3 Eq.3-4 p.2-3",
+    "§4.3 p.3 (STFT parameter sets)"
+   ]
+  },
+  {
+   "title": "NVIDIA/BigVGAN activations.py (official code)",
+   "url": "https://raw.githubusercontent.com/NVIDIA/BigVGAN/main/activations.py",
+   "commit_last_touching_file": "4dbc17bc01a59f2c2bca2c19d44c48f6d7eaec64 (2024-07-17T23:45:35Z, GitHub API)",
+   "license": "MIT (GitHub API)",
+   "accessed": "2026-10-04T17:42Z",
+   "sha256_as_downloaded": "ff2562e116399bca730929aeb07e029a61321660a4f07c3db0b8f9853c70470f",
+   "included": false,
+   "locators_used": [
+    "class Snake (docstring ref arXiv:2006.08195)",
+    "class SnakeBeta: 'SnakeBeta := x + 1/b * sin^2 (xa)', alpha_logscale option"
+   ]
+  },
+  {
+   "title": "Neural Networks Fail to Learn Periodic Functions and How to Fix It (Snake activation)",
+   "authors": "Ziyin, Liu; Hartwig, Tilman; Ueda, Masahito",
+   "url": "https://arxiv.org/abs/2006.08195",
+   "citation_date": "2020-06-15",
+   "accessed": "2026-10-04T17:50Z",
+   "read": "arXiv abstract-page citation metadata only (not the PDF)"
+  }
+ ],
+ "literature_review": {
+  "searched": "2026-10-04T17:55Z-18:15Z",
+  "record": "evidence/literature/verified_literature.json",
+  "bib": "references.bib",
+  "scope_note": "non-systematic web search; each cited claim verified at source (FT/AB/MD levels in literature-review.md)"
+ }
+}

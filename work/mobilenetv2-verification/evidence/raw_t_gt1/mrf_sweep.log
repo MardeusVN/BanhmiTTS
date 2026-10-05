@@ -1,0 +1,66 @@
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/home/capstone/env/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loaded LJ018-0126.wav: 44032 samples (2.00s @ 22050Hz)
+STFT input shape: (1, 513, 172) (freq_bins=513, frames=172)
+
+=== hifigan (2,240,000 params) -- overfitting 800 steps ===
+  step   100/800  loss_mel=19.6467
+  step   200/800  loss_mel=16.0821
+  step   300/800  loss_mel=13.9530
+  step   400/800  loss_mel=13.0222
+  step   500/800  loss_mel=12.2215
+  step   600/800  loss_mel=11.8630
+  step   700/800  loss_mel=11.0404
+  step   800/800  loss_mel=10.6748
+
+=== hifigan_inverted_mrf_111 (1,732,256 params) -- overfitting 800 steps ===
+  step   100/800  loss_mel=17.0491
+  step   200/800  loss_mel=13.2458
+  step   300/800  loss_mel=11.9106
+  step   400/800  loss_mel=10.9783
+  step   500/800  loss_mel=10.6285
+  step   600/800  loss_mel=9.7762
+  step   700/800  loss_mel=9.4595
+  step   800/800  loss_mel=8.9521
+
+=== hifigan_inverted_mrf_221 (1,862,624 params) -- overfitting 800 steps ===
+  step   100/800  loss_mel=17.4228
+  step   200/800  loss_mel=13.4607
+  step   300/800  loss_mel=12.1547
+  step   400/800  loss_mel=10.8573
+  step   500/800  loss_mel=10.4800
+  step   600/800  loss_mel=9.9939
+  step   700/800  loss_mel=9.4332
+  step   800/800  loss_mel=9.5422
+
+=== hifigan_inverted_mrf_441 (2,123,360 params) -- overfitting 800 steps ===
+  step   100/800  loss_mel=17.7779
+  step   200/800  loss_mel=13.6981
+  step   300/800  loss_mel=11.9065
+  step   400/800  loss_mel=11.3806
+  step   500/800  loss_mel=10.3840
+  step   600/800  loss_mel=9.9280
+  step   700/800  loss_mel=9.5973
+  step   800/800  loss_mel=9.3321
+
+=== hifigan_inverted_mrf_661 (2,384,096 params) -- overfitting 800 steps ===
+  step   100/800  loss_mel=17.2406
+  step   200/800  loss_mel=13.2488
+  step   300/800  loss_mel=11.6567
+  step   400/800  loss_mel=11.1405
+  step   500/800  loss_mel=10.2714
+  step   600/800  loss_mel=9.8458
+  step   700/800  loss_mel=9.5062
+  step   800/800  loss_mel=8.8518
+
+=== Summary (lower loss_mel = better reconstruction) ===
+Generator             Params    Final loss_mel    Magnitude L1
+hifigan_inverted_mrf_441   2,123,360            8.9734             n/a
+hifigan_inverted_mrf_111   1,732,256            9.0788             n/a
+hifigan_inverted_mrf_661   2,384,096            9.3273             n/a
+hifigan_inverted_mrf_221   1,862,624            9.4520             n/a
+hifigan            2,240,000           10.5092             n/a
+
+original.wav + per-kind .wav saved to /home/capstone/BanhmiTTS/test_function/output

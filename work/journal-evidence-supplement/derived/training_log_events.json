@@ -1,0 +1,161 @@
+{
+ "/tmp/seq111_final.log": {
+  "log_lines": 34,
+  "unique_(optimizer_idx,epoch,batch_idx)": 17,
+  "max_per_rank_skipped_counter": 17,
+  "events": [
+   [
+    0,
+    453,
+    283
+   ],
+   [
+    0,
+    526,
+    330
+   ],
+   [
+    0,
+    547,
+    303
+   ],
+   [
+    0,
+    591,
+    75
+   ],
+   [
+    0,
+    601,
+    162
+   ],
+   [
+    0,
+    638,
+    231
+   ],
+   [
+    0,
+    648,
+    39
+   ],
+   [
+    0,
+    704,
+    274
+   ],
+   [
+    0,
+    713,
+    331
+   ],
+   [
+    0,
+    722,
+    244
+   ],
+   [
+    0,
+    731,
+    213
+   ],
+   [
+    0,
+    734,
+    29
+   ],
+   [
+    0,
+    805,
+    128
+   ],
+   [
+    0,
+    1013,
+    43
+   ],
+   [
+    0,
+    1033,
+    140
+   ],
+   [
+    0,
+    1039,
+    77
+   ],
+   [
+    0,
+    1115,
+    86
+   ]
+  ],
+  "first_line_example": "WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 1 of 177860 steps so far (0.0006%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(453, 283, [267, 315, 257, 263, 263, 265, 241, 167, 271, 215, 259, 237, 231, 229, 235, 235])"
+ },
+ "/tmp/seq111_final_resume2.log": {
+  "log_lines": 10,
+  "unique_(optimizer_idx,epoch,batch_idx)": 5,
+  "max_per_rank_skipped_counter": 5,
+  "events": [
+   [
+    0,
+    1224,
+    383
+   ],
+   [
+    0,
+    1282,
+    383
+   ],
+   [
+    0,
+    1314,
+    341
+   ],
+   [
+    0,
+    1330,
+    355
+   ],
+   [
+    0,
+    1350,
+    202
+   ]
+  ],
+  "first_line_example": "WARNING:banhmi_train.vits.training:Discarded optimizer step (optimizer_idx=0): non-finite gradients. Parameters left untouched, batch dropped. Skipped 1 of 21160 steps so far (0.0047%). Batch fingerprint (epoch, batch_idx, phoneme_lengths)=(1224, 383, [223, 261, 209, 245, 271, 225, 211, 165, 223, 181, 171, 211, 181, 201, 185, 181])"
+ },
+ "/tmp/seq111_final_resume3.log": {
+  "log_lines": 0,
+  "unique_(optimizer_idx,epoch,batch_idx)": 0,
+  "max_per_rank_skipped_counter": 0,
+  "events": [],
+  "first_line_example": null
+ },
+ "baseline_degenerate_duration_warnings": {
+  "count": 140,
+  "first_line_no": 379,
+  "last_line_no": 2355,
+  "restore_line_nos": [
+   553,
+   2390
+  ],
+  "before_first_restore": 70,
+  "between_restores": 70,
+  "after_second_restore": 0,
+  "example": "WARNING:banhmi_train.vits.modules.synthesizer:StochasticDurationPredictor produced degenerate duration(s) in infer(): raw summed w_ceil=[nan] (finite min=n/a over the non-degenerate rest) -- falling back to a 1-frame minimum for the affected batch item(s). This indicates dp's reverse-sampling has co"
+ },
+ "/tmp/mrf_111_train.log": {
+  "discarded_step_lines": 0,
+  "degenerate_duration_lines": 0
+ },
+ "/tmp/mrf_111_resume_1000.log": {
+  "discarded_step_lines": 0,
+  "degenerate_duration_lines": 0
+ },
+ "/tmp/mrf_111_resume_1500.log": {
+  "discarded_step_lines": 0,
+  "degenerate_duration_lines": 0
+ },
+ "note": "Each SEQ event appears once per DDP rank (2 ranks). 'Discarded optimizer step' logic exists only in the SEQ-era code; absence in baseline/MRF logs reflects code absence, not absence of non-finite gradients. No ModelCheckpoint 'reached ... saving model' lines exist in any log (non-verbose callback): selection history survives only as callback state in checkpoints."
+}

@@ -1,0 +1,21 @@
+{
+  "utterance_id": "LJ037-0003",
+  "waveform_samples": 25501,
+  "spectrogram_shape": [
+    513,
+    99
+  ],
+  "sample_rate": 22050,
+  "n_fft": 1024,
+  "win_length": 1024,
+  "hop_length": 256,
+  "reflect_padding_per_side": 384,
+  "frame_index_zero_based": 6,
+  "frame_start_seconds": 0.052244897959183675,
+  "frame_end_seconds": 0.09868480725623582,
+  "peak_bin_in_example_frame": 48,
+  "peak_frequency_hz": 1033.59375,
+  "peak_magnitude": 58.59349060058594,
+  "numpy_cache_max_abs_difference": 3.814697265625e-06,
+  "display_scale": "linear magnitude; no log/dB conversion"
+}

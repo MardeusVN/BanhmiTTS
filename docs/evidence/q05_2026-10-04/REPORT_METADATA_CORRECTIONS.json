@@ -1,0 +1,26 @@
+[
+  {
+    "model": "baseline",
+    "raw_report_sha256": "a7acf4bded6cf11737b987fde45be194d7f4f5765833fe8efc88202c971f53b9",
+    "corrected_report_sha256": "40cfb71388cd0a02e7842f3837c202cc70b69eeb75dcbf8f15a9dba85773774e",
+    "change": "Rename inference_parameters to generator_parameters_excluding_posterior; no numerical result changed."
+  },
+  {
+    "model": "mrf",
+    "raw_report_sha256": "77d74a38dc2254a3de37808b383e93872c54301fcf7b79d854e0c759438267a2",
+    "corrected_report_sha256": "91a1ab5c83d8c07ddb7ede3fd01afdd3183f5f55f1d92e6023eacefee2bb5ae6",
+    "change": "Rename inference_parameters to generator_parameters_excluding_posterior; no numerical result changed."
+  },
+  {
+    "model": "seq",
+    "raw_report_sha256": "ec669b221d817c963477f4f4c392212b28780fe31f374721dc24109646c12dc8",
+    "corrected_report_sha256": "5f8da9eb23533e85b356a9c2d549f44e073171d70ca8ca305d3835a80b6a5bea",
+    "change": "Rename inference_parameters to generator_parameters_excluding_posterior; no numerical result changed."
+  },
+  {
+    "model": "piper",
+    "raw_report_sha256": "6c72124b39a331a936322013b954974b9f3839f0540e75259bc3b6b8ca466ec2",
+    "corrected_report_sha256": "473020432016726c4e90fc495a89a22cddcdbff2c71d8acc25e382a553fa373b",
+    "change": "Rename inference_parameters to generator_parameters_excluding_posterior; no numerical result changed."
+  }
+]

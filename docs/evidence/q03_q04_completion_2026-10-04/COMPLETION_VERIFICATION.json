@@ -1,0 +1,1076 @@
+{
+  "verified_utc": "2026-10-03T23:44:27.109713+00:00",
+  "method": "Independent offline membership/content/hash checks; no model execution.",
+  "passed": true,
+  "checks": [
+    {
+      "check": "13100 unique index IDs",
+      "passed": true
+    },
+    {
+      "check": "canonical complete disjoint 12500/100/500",
+      "passed": true
+    },
+    {
+      "check": "canonical index agrees with original split",
+      "passed": true
+    },
+    {
+      "check": "mrf_reconstructed complete disjoint 12500/100/500",
+      "passed": true
+    },
+    {
+      "check": "mrf_reconstructed index agrees with original split",
+      "passed": true
+    },
+    {
+      "check": "calibration count/order/unique IDs",
+      "passed": true
+    },
+    {
+      "check": "calibration hashes consistent",
+      "passed": true
+    },
+    {
+      "check": "calibration content/path match dataset index",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes all reported evaluation by id",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes all reported evaluation by normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes all reported evaluation by phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection count/order/unique IDs",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection hashes consistent",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection content/path match dataset index",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes all reported evaluation by id",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes all reported evaluation by normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes all reported evaluation by phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection count/order/unique IDs",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection hashes consistent",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection content/path match dataset index",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes all reported evaluation by id",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes all reported evaluation by normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes all reported evaluation by phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "calibration train-only canonical",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes canonical val/test id",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes canonical val/test normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes canonical val/test phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "calibration train-only mrf_reconstructed",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes mrf_reconstructed val/test id",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes mrf_reconstructed val/test normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "calibration excludes mrf_reconstructed val/test phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection belongs to own validation",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes own train id",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes calibration id",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes own train normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes calibration normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes own train phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "canonical_selection excludes calibration phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection belongs to own validation",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes own train id",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes calibration id",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes own train normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes calibration normalized_text_sha256",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes own train phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "mrf_selection excludes calibration phoneme_ids_sha256",
+      "passed": true
+    },
+    {
+      "check": "only 2 common validation IDs",
+      "passed": true
+    },
+    {
+      "check": "canonical selection retains v01 IDs/order",
+      "passed": true
+    },
+    {
+      "check": "audit selection membership canonical/canonical",
+      "passed": true
+    },
+    {
+      "check": "audit selection membership canonical/mrf_reconstructed",
+      "passed": true
+    },
+    {
+      "check": "audit selection membership mrf_reconstructed/canonical",
+      "passed": true
+    },
+    {
+      "check": "audit selection membership mrf_reconstructed/mrf_reconstructed",
+      "passed": true
+    },
+    {
+      "check": "protocol/evidence/0 reference ../q04_2026-10-04/Q04_DATA_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "protocol/evidence/1 reference ../q04_2026-10-04/CURRENT_SCORER_IDENTITY.json",
+      "passed": true
+    },
+    {
+      "check": "protocol/evidence/2 reference ../q04_2026-10-04/RESULT_DATASET_MAP.csv",
+      "passed": true
+    },
+    {
+      "check": "protocol/evidence/3 reference CANDIDATE_AUDIT_v0.2.json",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/lj500_baseline reference ../q04_2026-10-04/manifests/lj500_baseline.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/lj500_mrf reference ../q04_2026-10-04/manifests/lj500_mrf.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/harvard720 reference ../q04_2026-10-04/manifests/harvard720.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/calibration reference manifests/calibration60.common_train.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/ptq_selection_by_model/baseline reference manifests/ptq_selection.canonical.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/ptq_selection_by_model/seq reference manifests/ptq_selection.canonical.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/inputs/ptq_selection_by_model/mrf reference manifests/ptq_selection.mrf_reconstructed.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "protocol/scorer_identity_observed_now reference ../q04_2026-10-04/CURRENT_SCORER_IDENTITY.json",
+      "passed": true
+    },
+    {
+      "check": "audit/membership_index reference DATASET_MEMBERSHIP_INDEX.jsonl",
+      "passed": true
+    },
+    {
+      "check": "audit/calibration reference manifests/calibration60.common_train.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "audit/selection/canonical reference manifests/ptq_selection.canonical.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "audit/selection/mrf_reconstructed reference manifests/ptq_selection.mrf_reconstructed.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "run template/protocol reference PROTOCOL_Q04_v0.2.json",
+      "passed": true
+    },
+    {
+      "check": "not marked ready or executed",
+      "passed": true
+    },
+    {
+      "check": "all five historical/method gates remain disclosed",
+      "passed": true
+    },
+    {
+      "check": "v02 RNG namespace",
+      "passed": true
+    },
+    {
+      "check": "own validation manifests wired per model",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/canonical_split.current.json",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/canonical_validation100.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/canonical_test500.current.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/harvard720.original.json",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/harvard720.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/lj500_baseline.original.json",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/lj500_baseline.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/lj500_mrf.original.json",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/lj500_mrf.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/ptq_selection.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved manifests/calibration60.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/harvard/build_harvard_testset.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/harvard/score.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/harvard/synth_banhmi.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/harvard/synth_piper.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/harvard/run_all.sh",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/eval_onnx_ptq_500.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/eval_wer_cheap.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/ptq_quantize.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/scripts/run_ptq_sweep.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/BanhmiTTS/banhmi_train/audio_utils.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved archived_source/home/capstone/BanhmiTTS/training_output/ljspeech/medium/config.json",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_core/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_core/create.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_core/model/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_core/model/_common.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_core/model/_models.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_import.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_settings/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/_settings/_config.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/c_fusion_stage2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/c_fusion_stage3.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/c_spec_only_stage1.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/c_spec_only_stage2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/c_ssl_only_stage1.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/c_ssl_only_stage2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage2_wo_bc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage2_wo_bvcc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage2_wo_sarulab.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage2_wo_somos.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage3.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage3_wo_bc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage3_wo_bvcc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage3_wo_sarulab.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_stage3_wo_somos.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_wo_stage1and2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/fusion_wo_stage2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/spec_only.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/spec_only_wo_bc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/spec_only_wo_bvcc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/spec_only_wo_sarulab.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/spec_only_wo_somos.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage1.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage1_wo_bc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage1_wo_bvcc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage1_wo_sarulab.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage1_wo_somos.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage2.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage2_wo_bc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage2_wo_bvcc.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage2_wo_sarulab.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/config/ssl_only_stage2_wo_somos.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/_base.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/_schema.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/_utils.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/multi_spec.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/ssl.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/dataset/ssl_multispec.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/loss/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/loss/_losses.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/model/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/model/multi_spec.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/model/ssl.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/model/ssl_multispec.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/preprocess/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/preprocess/_preprocess.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/runner/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/runner/_inference.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/runner/_train.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/transform/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/transform/_xymasking.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_constants.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_download.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_pure/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_pure/initializers.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_pure/metrics.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_pure/save.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_pure/split.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_task_dependents/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_task_dependents/initializers.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_task_dependents/log.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_task_dependents/metrics.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/utmosv2/utils/_task_dependents/save.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/__main__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/audio.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/decoding.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/model.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/normalizers/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/normalizers/basic.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/normalizers/english.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/timing.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/tokenizer.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/transcribe.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/triton_ops.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/utils.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/whisper/version.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/alignment.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/cli.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/measures.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/process.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/transformations.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/jiwer/transforms.py",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/jiwer-4.0.0.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/torchaudio-2.11.0+cu130.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/librosa-0.11.0.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/numpy-1.26.4.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/openai_whisper-20250625.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/onnxruntime-1.23.2.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/torch-2.13.0+cu130.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/transformers-5.15.1.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/utmosv2-1.3.1.dev0.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/soundfile-0.14.0.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved current_scorer_source/metadata/timm-1.0.28.dist-info/METADATA",
+      "passed": true
+    },
+    {
+      "check": "v01 preserved CURRENT_SCORER_IDENTITY.json",
+      "passed": true
+    },
+    {
+      "check": "source index hash matches summary",
+      "passed": true
+    },
+    {
+      "check": "successful source edits recovered",
+      "passed": true
+    },
+    {
+      "check": "source syntax and replay checks passed",
+      "passed": true
+    },
+    {
+      "check": "phase candidates not relabeled runtime identity",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q01_2026-10-04/BAO_CAO_Q01.md",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_2026-10-04/Q03_EVIDENCE.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_2026-10-04/FINAL_RUN_CALLBACKS.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_bosung_2026-10-04/MRF_SPLIT_RECONSTRUCTED_VALIDATED.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_2026-10-04/Q03_EVIDENCE.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_2026-10-04/FINAL_RUN_CALLBACKS.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_2026-10-04/audit_q03.py",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_2026-10-04/inspect_last_checkpoints.py",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q01_2026-10-04/BAO_CAO_Q01.md",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_bosung_2026-10-04/SHA256SUMS",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_review_2026-10-04/REVIEW_CHECKS.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_bosung_2026-10-04/TRANSCRIPT_TIMELINE_TRAINING_WINDOWS.txt",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_q04_completion_2026-10-04/SOURCE_RECOVERY_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_q04_completion_2026-10-04/SOURCE_HISTORY_RECOVERY.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_q04_completion_2026-10-04/recover_source_history.py",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_q04_completion_2026-10-04/COMPLETION_VERIFICATION.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_q04_completion_2026-10-04/WINDOWS_CHECKPOINT_SEARCH.json",
+      "passed": true
+    },
+    {
+      "check": "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md link evidence/q03_q04_completion_2026-10-04/WSL_CHECKPOINT_SEARCH.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/Q04_DATA_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/RESULT_DATASET_MAP.csv",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/CURRENT_SCORER_IDENTITY.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/harvard720.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/lj500_baseline.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/lj500_mrf.frozen.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/canonical_split.current.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/canonical_validation100.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/ptq_selection.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/manifests/calibration60.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/manifests/calibration60.common_train.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/manifests/ptq_selection.canonical.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/manifests/ptq_selection.mrf_reconstructed.candidate.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/CANDIDATE_AUDIT_v0.2.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/build_candidates_v02.py",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/COMPLETION_VERIFICATION.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/PROTOCOL_Q04_v0.2.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q03_q04_completion_2026-10-04/RUN_RECORD_TEMPLATE_v0.2.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/PROTOCOL_Q04_v0.1.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/audit_q04.py",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/Q04_DATA_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link evidence/q04_2026-10-04/CURRENT_SCORER_IDENTITY.json",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link ../../paper_revisions/thesis_ptq/round7_calibration_code.md",
+      "passed": true
+    },
+    {
+      "check": "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md link ../../paper_revisions/thesis_ptq/round7_evaluation_code.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link evidence/q01_2026-10-04/BAO_CAO_Q01.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link evidence/q01_2026-10-04/BAO_CAO_Q01.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link evidence/q01_2026-10-04/FINAL_VERIFICATION.json",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link evidence/q01_2026-10-04/RESULT_CATALOG.json",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link ../../paper_revisions/thesis_ptq/CHECKLIST_SUA_LUAN_VAN.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link Piper_VITS2_BanhmiTTS_differences.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link figures/Piper_VITS2_BanhmiTTS_review_2026-10-04.txt",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link MRF_vs_SEQ_comparison_Q2.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link figures/baseline_architecture_complete.pdf",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md",
+      "passed": true
+    },
+    {
+      "check": "CHECKLIST_UU_TIEN_PAPER_Q2.md link evidence/q04_2026-10-04/RESULT_DATASET_MAP.csv",
+      "passed": true
+    }
+  ],
+  "check_count": 265,
+  "local_links_checked": 59,
+  "evidence_files_hashed": 298,
+  "document_hashes": {
+    "Q03_CAU_HINH_VA_LICH_SU_HUAN_LUYEN.md": "976823dbbbca307d3391cd330ec49e9c794cc411fafbe407dc92ec2488307c5d",
+    "Q04_PROTOCOL_DU_LIEU_VA_DANH_GIA.md": "3a5059540374ad55a62fe52b83b65e9014ed20ca586e8a95819f0911adf1a664",
+    "CHECKLIST_UU_TIEN_PAPER_Q2.md": "fdb2b8701976d3392ce5adc8b4962d4e1c70e0c7dbd7a6a7594915a225aa11d4"
+  },
+  "limits": "Passing verifies stored candidates against observed/corroborated partitions, not all historical train-time provenance, runtime correctness, or final evaluation readiness."
+}

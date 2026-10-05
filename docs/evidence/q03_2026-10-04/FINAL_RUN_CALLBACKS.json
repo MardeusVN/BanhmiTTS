@@ -1,0 +1,1118 @@
+[
+  {
+    "model": "baseline",
+    "source": "/home/capstone/baseline_v2_noclip/checkpoints/last.ckpt",
+    "observed_utc": "2026-10-03T22:33:15.734931+00:00",
+    "exists": true,
+    "sha256": "e862730d7e7f39539e77133aee0f557cc42ab861a173aef9daac653d07aaa5b3",
+    "bytes": 867027556,
+    "mtime_utc": "2026-09-02T21:31:42.749182+00:00",
+    "epoch": 1499,
+    "global_step": 1176000,
+    "callbacks": {
+      "ModelCheckpoint{'monitor': 'val_loss_mel', 'mode': 'min', 'every_n_train_steps': 0, 'every_n_epochs': 1, 'train_time_interval': None, 'save_on_train_epoch_end': True}": {
+        "monitor": "val_loss_mel",
+        "best_model_score": 19.788169860839844,
+        "best_model_path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+        "current_score": 19.788169860839844,
+        "dirpath": "/home/capstone/baseline_v2_noclip/checkpoints",
+        "best_k_models": {
+          "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1191-val_loss_mel=19.7893.ckpt": 19.789281845092773,
+          "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1274-val_loss_mel=19.8152.ckpt": 19.815237045288086,
+          "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt": 19.788169860839844
+        },
+        "kth_best_model_path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1274-val_loss_mel=19.8152.ckpt",
+        "kth_value": 19.815237045288086,
+        "last_model_path": "/home/capstone/baseline_v2_noclip/checkpoints/last.ckpt"
+      }
+    },
+    "loops": {
+      "fit_loop": {
+        "state_dict": {},
+        "epoch_loop.state_dict": {
+          "_batches_that_stepped": 588000
+        },
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 588000,
+            "completed": 588000,
+            "started": 588000,
+            "processed": 588000
+          },
+          "current": {
+            "ready": 392,
+            "completed": 392,
+            "started": 392,
+            "processed": 392
+          },
+          "is_last_batch": true
+        },
+        "epoch_loop.scheduler_progress": {
+          "total": {
+            "ready": 3000,
+            "completed": 3000
+          },
+          "current": {
+            "ready": 2,
+            "completed": 2
+          }
+        },
+        "epoch_loop.batch_loop.state_dict": {},
+        "epoch_loop.batch_loop.optimizer_loop.state_dict": {},
+        "epoch_loop.batch_loop.optimizer_loop.optim_progress": {
+          "optimizer": {
+            "step": {
+              "total": {
+                "ready": 1176000,
+                "completed": 1176000
+              },
+              "current": {
+                "ready": 784,
+                "completed": 784
+              }
+            },
+            "zero_grad": {
+              "total": {
+                "ready": 1176000,
+                "completed": 1176000,
+                "started": 1176000
+              },
+              "current": {
+                "ready": 784,
+                "completed": 784,
+                "started": 784
+              }
+            }
+          },
+          "optimizer_position": 2
+        },
+        "epoch_loop.batch_loop.manual_loop.state_dict": {},
+        "epoch_loop.batch_loop.manual_loop.optim_step_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.val_loop.state_dict": {},
+        "epoch_loop.val_loop.dataloader_progress": {
+          "total": {
+            "ready": 629,
+            "completed": 629
+          },
+          "current": {
+            "ready": 1,
+            "completed": 1
+          }
+        },
+        "epoch_loop.val_loop.epoch_loop.state_dict": {},
+        "epoch_loop.val_loop.epoch_loop.batch_progress": {
+          "total": {
+            "ready": 7,
+            "completed": 7,
+            "started": 7,
+            "processed": 7
+          },
+          "current": {
+            "ready": 7,
+            "completed": 7,
+            "started": 7,
+            "processed": 7
+          },
+          "is_last_batch": true
+        },
+        "epoch_progress": {
+          "total": {
+            "ready": 1500,
+            "completed": 1497,
+            "started": 1500,
+            "processed": 1500
+          },
+          "current": {
+            "ready": 1500,
+            "completed": 1499,
+            "started": 1500,
+            "processed": 1500
+          }
+        }
+      },
+      "validate_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "is_last_batch": false
+        }
+      },
+      "test_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "is_last_batch": false
+        }
+      },
+      "predict_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          }
+        }
+      }
+    },
+    "hparams": {
+      "num_symbols": 256,
+      "resblock": "2",
+      "resblock_kernel_sizes": [
+        3,
+        5,
+        7
+      ],
+      "resblock_dilation_sizes": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "upsample_rates": [
+        8,
+        8,
+        4
+      ],
+      "upsample_initial_channel": 256,
+      "upsample_kernel_sizes": [
+        16,
+        16,
+        8
+      ],
+      "filter_length": 1024,
+      "hop_length": 256,
+      "win_length": 1024,
+      "mel_channels": 80,
+      "sample_rate": 22050,
+      "mel_fmin": 0.0,
+      "mel_fmax": null,
+      "inter_channels": 192,
+      "hidden_channels": 192,
+      "filter_channels": 768,
+      "n_heads": 2,
+      "n_layers": 6,
+      "kernel_size": 3,
+      "p_dropout": 0.1,
+      "use_spectral_norm": false,
+      "segment_size": 8192,
+      "posterior_encoder_kernel_size": 5,
+      "posterior_encoder_dilation_rate": 1,
+      "posterior_encoder_layers": 16,
+      "flow_kernel_size": 5,
+      "flow_dilation_rate": 1,
+      "flow_n_flows": 4,
+      "mas_noise_scale_initial": 0.01,
+      "mas_noise_scale_decay": 2e-06,
+      "use_snake": false,
+      "use_mrd": false,
+      "use_vocos": false,
+      "vocos_dim": 512,
+      "vocos_intermediate_dim": 1536,
+      "vocos_num_layers": 8,
+      "vocos_mrd_loss_coeff": 0.1,
+      "dataset": [
+        "training_output/ljspeech/medium/dataset.jsonl"
+      ],
+      "learning_rate": 0.0002,
+      "betas": [
+        0.8,
+        0.99
+      ],
+      "eps": 1e-09,
+      "batch_size": 16,
+      "lr_decay": 0.999875,
+      "c_mel": 45,
+      "c_kl": 1.0,
+      "num_workers": 8,
+      "seed": 1234,
+      "num_val_examples": 100,
+      "num_test_examples": 500,
+      "num_audio_samples": 5,
+      "max_phoneme_ids": null,
+      "dataset_dir": "training_output/ljspeech/medium",
+      "checkpoint_epochs": 1,
+      "quality": "medium",
+      "config": "configs/default.yaml",
+      "use_bigvgan": null,
+      "logger": true,
+      "enable_checkpointing": true,
+      "default_root_dir": "/home/capstone/baseline_v2_noclip",
+      "gradient_clip_val": 1.0,
+      "gradient_clip_algorithm": null,
+      "num_nodes": 1,
+      "num_processes": null,
+      "devices": "2",
+      "gpus": null,
+      "auto_select_gpus": false,
+      "tpu_cores": null,
+      "ipus": null,
+      "enable_progress_bar": true,
+      "overfit_batches": 0.0,
+      "track_grad_norm": -1,
+      "check_val_every_n_epoch": 1,
+      "fast_dev_run": false,
+      "accumulate_grad_batches": null,
+      "max_epochs": 1500,
+      "min_epochs": null,
+      "max_steps": -1,
+      "min_steps": null,
+      "max_time": null,
+      "limit_train_batches": null,
+      "limit_val_batches": null,
+      "limit_test_batches": null,
+      "limit_predict_batches": null,
+      "val_check_interval": null,
+      "log_every_n_steps": 50,
+      "accelerator": "gpu",
+      "strategy": "ddp",
+      "sync_batchnorm": false,
+      "precision": "bf16",
+      "enable_model_summary": true,
+      "weights_save_path": null,
+      "num_sanity_val_steps": 2,
+      "resume_from_checkpoint": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=870-val_loss_mel=20.1505.ckpt",
+      "profiler": null,
+      "benchmark": null,
+      "deterministic": null,
+      "reload_dataloaders_every_n_epochs": 0,
+      "auto_lr_find": false,
+      "replace_sampler_ddp": false,
+      "detect_anomaly": false,
+      "auto_scale_batch_size": false,
+      "plugins": null,
+      "amp_backend": "native",
+      "amp_level": null,
+      "move_metrics_to_cpu": false,
+      "multiple_trainloader_mode": "max_size_cycle"
+    },
+    "note": "Current rolling last.ckpt, inspected only. This does not identify the bytes of last.ckpt used in earlier resumes."
+  },
+  {
+    "model": "mrf",
+    "source": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt",
+    "observed_utc": "2026-10-03T22:33:16.531632+00:00",
+    "exists": true,
+    "sha256": "4613f316c14b0bc97ec63d180fdbcf3a02336f8fe6b18ab08e21fb80679d31b8",
+    "bytes": 864465901,
+    "mtime_utc": "2026-09-17T23:06:22.343527+00:00",
+    "epoch": 1499,
+    "global_step": 1176000,
+    "callbacks": {
+      "ModelCheckpoint{'monitor': 'val_loss_mel', 'mode': 'min', 'every_n_train_steps': 0, 'every_n_epochs': 1, 'train_time_interval': None, 'save_on_train_epoch_end': True}": {
+        "monitor": "val_loss_mel",
+        "best_model_score": 18.76809310913086,
+        "best_model_path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+        "current_score": 18.866456985473633,
+        "dirpath": "/home/capstone/mrf_111_run_500ep/checkpoints",
+        "best_k_models": {
+          "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt": 18.76809310913086,
+          "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1473-val_loss_mel=18.8570.ckpt": 18.856969833374023,
+          "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1474-val_loss_mel=18.8665.ckpt": 18.866456985473633
+        },
+        "kth_best_model_path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1474-val_loss_mel=18.8665.ckpt",
+        "kth_value": 18.866456985473633,
+        "last_model_path": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt"
+      }
+    },
+    "loops": {
+      "fit_loop": {
+        "state_dict": {},
+        "epoch_loop.state_dict": {
+          "_batches_that_stepped": 588000
+        },
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 588000,
+            "completed": 588000,
+            "started": 588000,
+            "processed": 588000
+          },
+          "current": {
+            "ready": 392,
+            "completed": 392,
+            "started": 392,
+            "processed": 392
+          },
+          "is_last_batch": true
+        },
+        "epoch_loop.scheduler_progress": {
+          "total": {
+            "ready": 3000,
+            "completed": 3000
+          },
+          "current": {
+            "ready": 2,
+            "completed": 2
+          }
+        },
+        "epoch_loop.batch_loop.state_dict": {},
+        "epoch_loop.batch_loop.optimizer_loop.state_dict": {},
+        "epoch_loop.batch_loop.optimizer_loop.optim_progress": {
+          "optimizer": {
+            "step": {
+              "total": {
+                "ready": 1176000,
+                "completed": 1176000
+              },
+              "current": {
+                "ready": 784,
+                "completed": 784
+              }
+            },
+            "zero_grad": {
+              "total": {
+                "ready": 1176000,
+                "completed": 1176000,
+                "started": 1176000
+              },
+              "current": {
+                "ready": 784,
+                "completed": 784,
+                "started": 784
+              }
+            }
+          },
+          "optimizer_position": 2
+        },
+        "epoch_loop.batch_loop.manual_loop.state_dict": {},
+        "epoch_loop.batch_loop.manual_loop.optim_step_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.val_loop.state_dict": {},
+        "epoch_loop.val_loop.dataloader_progress": {
+          "total": {
+            "ready": 500,
+            "completed": 500
+          },
+          "current": {
+            "ready": 1,
+            "completed": 1
+          }
+        },
+        "epoch_loop.val_loop.epoch_loop.state_dict": {},
+        "epoch_loop.val_loop.epoch_loop.batch_progress": {
+          "total": {
+            "ready": 7,
+            "completed": 7,
+            "started": 7,
+            "processed": 7
+          },
+          "current": {
+            "ready": 7,
+            "completed": 7,
+            "started": 7,
+            "processed": 7
+          },
+          "is_last_batch": true
+        },
+        "epoch_progress": {
+          "total": {
+            "ready": 1500,
+            "completed": 1497,
+            "started": 1500,
+            "processed": 1500
+          },
+          "current": {
+            "ready": 1500,
+            "completed": 1499,
+            "started": 1500,
+            "processed": 1500
+          }
+        }
+      },
+      "validate_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "is_last_batch": false
+        }
+      },
+      "test_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "is_last_batch": false
+        }
+      },
+      "predict_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          }
+        }
+      }
+    },
+    "hparams": {
+      "num_symbols": 256,
+      "resblock": "mrf",
+      "resblock_kernel_sizes": [
+        3,
+        5,
+        7
+      ],
+      "resblock_dilation_sizes": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "upsample_rates": [
+        8,
+        8,
+        4
+      ],
+      "upsample_initial_channel": 256,
+      "upsample_kernel_sizes": [
+        16,
+        16,
+        8
+      ],
+      "mb_expansion": [
+        1,
+        1,
+        1
+      ],
+      "filter_length": 1024,
+      "hop_length": 256,
+      "win_length": 1024,
+      "mel_channels": 80,
+      "sample_rate": 22050,
+      "mel_fmin": 0.0,
+      "mel_fmax": null,
+      "inter_channels": 192,
+      "hidden_channels": 192,
+      "filter_channels": 768,
+      "n_heads": 2,
+      "n_layers": 6,
+      "kernel_size": 3,
+      "p_dropout": 0.1,
+      "use_spectral_norm": false,
+      "segment_size": 8192,
+      "posterior_encoder_kernel_size": 5,
+      "posterior_encoder_dilation_rate": 1,
+      "posterior_encoder_layers": 16,
+      "flow_kernel_size": 5,
+      "flow_dilation_rate": 1,
+      "flow_n_flows": 4,
+      "mas_noise_scale_initial": 0.01,
+      "mas_noise_scale_decay": 2e-06,
+      "use_snake": true,
+      "use_mrd": true,
+      "use_vocos": false,
+      "vocos_dim": 512,
+      "vocos_intermediate_dim": 1536,
+      "vocos_num_layers": 8,
+      "vocos_mrd_loss_coeff": 0.1,
+      "dataset": [
+        "training_output/ljspeech/medium/dataset.jsonl"
+      ],
+      "learning_rate": 0.0002,
+      "betas": [
+        0.8,
+        0.99
+      ],
+      "eps": 1e-09,
+      "batch_size": 16,
+      "lr_decay": 0.999875,
+      "c_mel": 45,
+      "c_kl": 1.0,
+      "num_workers": 1,
+      "seed": 1234,
+      "num_val_examples": 100,
+      "num_test_examples": 500,
+      "num_audio_samples": 5,
+      "max_phoneme_ids": null,
+      "dataset_dir": "training_output/ljspeech/medium",
+      "checkpoint_epochs": 1,
+      "quality": "medium",
+      "config": "configs/banhmi_mrf.yaml",
+      "use_bigvgan": null,
+      "logger": true,
+      "enable_checkpointing": true,
+      "default_root_dir": "/home/capstone/mrf_111_run_500ep",
+      "gradient_clip_val": null,
+      "gradient_clip_algorithm": null,
+      "num_nodes": 1,
+      "num_processes": null,
+      "devices": "2",
+      "gpus": null,
+      "auto_select_gpus": false,
+      "tpu_cores": null,
+      "ipus": null,
+      "enable_progress_bar": true,
+      "overfit_batches": 0.0,
+      "track_grad_norm": -1,
+      "check_val_every_n_epoch": 1,
+      "fast_dev_run": false,
+      "accumulate_grad_batches": null,
+      "max_epochs": 1500,
+      "min_epochs": null,
+      "max_steps": -1,
+      "min_steps": null,
+      "max_time": null,
+      "limit_train_batches": null,
+      "limit_val_batches": null,
+      "limit_test_batches": null,
+      "limit_predict_batches": null,
+      "val_check_interval": null,
+      "log_every_n_steps": 50,
+      "accelerator": "gpu",
+      "strategy": "ddp",
+      "sync_batchnorm": false,
+      "precision": "bf16",
+      "enable_model_summary": true,
+      "weights_save_path": null,
+      "num_sanity_val_steps": 2,
+      "resume_from_checkpoint": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt",
+      "profiler": null,
+      "benchmark": null,
+      "deterministic": null,
+      "reload_dataloaders_every_n_epochs": 0,
+      "auto_lr_find": false,
+      "replace_sampler_ddp": false,
+      "detect_anomaly": false,
+      "auto_scale_batch_size": false,
+      "plugins": null,
+      "amp_backend": "native",
+      "amp_level": null,
+      "move_metrics_to_cpu": false,
+      "multiple_trainloader_mode": "max_size_cycle",
+      "use_f0": false
+    },
+    "note": "Current rolling last.ckpt, inspected only. This does not identify the bytes of last.ckpt used in earlier resumes."
+  },
+  {
+    "model": "seq",
+    "source": "/home/capstone/seq111_final/checkpoints/last.ckpt",
+    "observed_utc": "2026-10-03T22:33:17.315570+00:00",
+    "exists": true,
+    "sha256": "69362e6a415543363657cc0d7af0632c342110f3fc1af294d148daa9286320e1",
+    "bytes": 863851145,
+    "mtime_utc": "2026-09-30T04:54:06.203461+00:00",
+    "epoch": 1499,
+    "global_step": 1176000,
+    "callbacks": {
+      "ModelCheckpoint{'monitor': 'val_loss_mel', 'mode': 'min', 'every_n_train_steps': 0, 'every_n_epochs': 1, 'train_time_interval': None, 'save_on_train_epoch_end': True}": {
+        "monitor": "val_loss_mel",
+        "best_model_score": 19.01360321044922,
+        "best_model_path": "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+        "current_score": 19.02569007873535,
+        "dirpath": "/home/capstone/seq111_final/checkpoints",
+        "best_k_models": {
+          "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt": 19.01360321044922,
+          "/home/capstone/seq111_final/checkpoints/best-epoch=1449-val_loss_mel=19.0172.ckpt": 19.017160415649414,
+          "/home/capstone/seq111_final/checkpoints/best-epoch=1450-val_loss_mel=19.0257.ckpt": 19.02569007873535
+        },
+        "kth_best_model_path": "/home/capstone/seq111_final/checkpoints/best-epoch=1450-val_loss_mel=19.0257.ckpt",
+        "kth_value": 19.02569007873535,
+        "last_model_path": "/home/capstone/seq111_final/checkpoints/last.ckpt"
+      }
+    },
+    "loops": {
+      "fit_loop": {
+        "state_dict": {},
+        "epoch_loop.state_dict": {
+          "_batches_that_stepped": 588000
+        },
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 588000,
+            "completed": 588000,
+            "started": 588000,
+            "processed": 588000
+          },
+          "current": {
+            "ready": 392,
+            "completed": 392,
+            "started": 392,
+            "processed": 392
+          },
+          "is_last_batch": true
+        },
+        "epoch_loop.scheduler_progress": {
+          "total": {
+            "ready": 3000,
+            "completed": 3000
+          },
+          "current": {
+            "ready": 2,
+            "completed": 2
+          }
+        },
+        "epoch_loop.batch_loop.state_dict": {},
+        "epoch_loop.batch_loop.optimizer_loop.state_dict": {},
+        "epoch_loop.batch_loop.optimizer_loop.optim_progress": {
+          "optimizer": {
+            "step": {
+              "total": {
+                "ready": 1176000,
+                "completed": 1176000
+              },
+              "current": {
+                "ready": 784,
+                "completed": 784
+              }
+            },
+            "zero_grad": {
+              "total": {
+                "ready": 1176000,
+                "completed": 1176000,
+                "started": 1176000
+              },
+              "current": {
+                "ready": 784,
+                "completed": 784,
+                "started": 784
+              }
+            }
+          },
+          "optimizer_position": 2
+        },
+        "epoch_loop.batch_loop.manual_loop.state_dict": {},
+        "epoch_loop.batch_loop.manual_loop.optim_step_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.val_loop.state_dict": {},
+        "epoch_loop.val_loop.dataloader_progress": {
+          "total": {
+            "ready": 134,
+            "completed": 134
+          },
+          "current": {
+            "ready": 1,
+            "completed": 1
+          }
+        },
+        "epoch_loop.val_loop.epoch_loop.state_dict": {},
+        "epoch_loop.val_loop.epoch_loop.batch_progress": {
+          "total": {
+            "ready": 7,
+            "completed": 7,
+            "started": 7,
+            "processed": 7
+          },
+          "current": {
+            "ready": 7,
+            "completed": 7,
+            "started": 7,
+            "processed": 7
+          },
+          "is_last_batch": true
+        },
+        "epoch_progress": {
+          "total": {
+            "ready": 1500,
+            "completed": 1497,
+            "started": 1500,
+            "processed": 1500
+          },
+          "current": {
+            "ready": 1500,
+            "completed": 1499,
+            "started": 1500,
+            "processed": 1500
+          }
+        }
+      },
+      "validate_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "is_last_batch": false
+        }
+      },
+      "test_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "is_last_batch": false
+        }
+      },
+      "predict_loop": {
+        "state_dict": {},
+        "dataloader_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0
+          }
+        },
+        "epoch_loop.state_dict": {},
+        "epoch_loop.batch_progress": {
+          "total": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          },
+          "current": {
+            "ready": 0,
+            "completed": 0,
+            "started": 0,
+            "processed": 0
+          }
+        }
+      }
+    },
+    "hparams": {
+      "num_symbols": 256,
+      "resblock": "mb",
+      "resblock_kernel_sizes": [
+        3,
+        5,
+        7
+      ],
+      "resblock_dilation_sizes": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "upsample_rates": [
+        8,
+        8,
+        4
+      ],
+      "upsample_initial_channel": 256,
+      "upsample_kernel_sizes": [
+        16,
+        16,
+        8
+      ],
+      "mb_expansion": [
+        1,
+        1,
+        1
+      ],
+      "filter_length": 1024,
+      "hop_length": 256,
+      "win_length": 1024,
+      "mel_channels": 80,
+      "sample_rate": 22050,
+      "mel_fmin": 0.0,
+      "mel_fmax": null,
+      "inter_channels": 192,
+      "hidden_channels": 192,
+      "filter_channels": 768,
+      "n_heads": 2,
+      "n_layers": 6,
+      "kernel_size": 3,
+      "p_dropout": 0.1,
+      "use_spectral_norm": false,
+      "segment_size": 8192,
+      "posterior_encoder_kernel_size": 5,
+      "posterior_encoder_dilation_rate": 1,
+      "posterior_encoder_layers": 16,
+      "flow_kernel_size": 5,
+      "flow_dilation_rate": 1,
+      "flow_n_flows": 4,
+      "mas_noise_scale_initial": 0.01,
+      "mas_noise_scale_decay": 2e-06,
+      "use_snake": true,
+      "use_mrd": true,
+      "use_vocos": false,
+      "vocos_dim": 512,
+      "vocos_intermediate_dim": 1536,
+      "vocos_num_layers": 8,
+      "vocos_mrd_loss_coeff": 0.1,
+      "dataset": [
+        "training_output/ljspeech/medium/dataset.jsonl"
+      ],
+      "learning_rate": 0.0002,
+      "betas": [
+        0.8,
+        0.99
+      ],
+      "eps": 1e-09,
+      "batch_size": 16,
+      "lr_decay": 0.999875,
+      "c_mel": 45,
+      "c_kl": 1.0,
+      "num_workers": 1,
+      "seed": 1234,
+      "num_val_examples": 100,
+      "num_test_examples": 500,
+      "num_audio_samples": 5,
+      "max_phoneme_ids": null,
+      "dataset_dir": "training_output/ljspeech/medium",
+      "checkpoint_epochs": 1,
+      "quality": "medium",
+      "config": "configs/banhmi_mb_sequential_111.yaml",
+      "use_bigvgan": null,
+      "logger": true,
+      "enable_checkpointing": true,
+      "default_root_dir": "/home/capstone/seq111_final",
+      "gradient_clip_val": null,
+      "gradient_clip_algorithm": null,
+      "num_nodes": 1,
+      "num_processes": null,
+      "devices": "2",
+      "gpus": null,
+      "auto_select_gpus": false,
+      "tpu_cores": null,
+      "ipus": null,
+      "enable_progress_bar": true,
+      "overfit_batches": 0.0,
+      "track_grad_norm": -1,
+      "check_val_every_n_epoch": 1,
+      "fast_dev_run": false,
+      "accumulate_grad_batches": null,
+      "max_epochs": 1500,
+      "min_epochs": null,
+      "max_steps": -1,
+      "min_steps": null,
+      "max_time": null,
+      "limit_train_batches": null,
+      "limit_val_batches": null,
+      "limit_test_batches": null,
+      "limit_predict_batches": null,
+      "val_check_interval": null,
+      "log_every_n_steps": 50,
+      "accelerator": "gpu",
+      "strategy": "ddp",
+      "sync_batchnorm": false,
+      "precision": "bf16",
+      "enable_model_summary": true,
+      "weights_save_path": null,
+      "num_sanity_val_steps": 2,
+      "resume_from_checkpoint": "/home/capstone/seq111_final/checkpoints/last.ckpt",
+      "profiler": null,
+      "benchmark": null,
+      "deterministic": null,
+      "reload_dataloaders_every_n_epochs": 0,
+      "auto_lr_find": false,
+      "replace_sampler_ddp": false,
+      "detect_anomaly": false,
+      "auto_scale_batch_size": false,
+      "plugins": null,
+      "amp_backend": "native",
+      "amp_level": null,
+      "move_metrics_to_cpu": false,
+      "multiple_trainloader_mode": "max_size_cycle",
+      "use_f0": false
+    },
+    "note": "Current rolling last.ckpt, inspected only. This does not identify the bytes of last.ckpt used in earlier resumes."
+  }
+]

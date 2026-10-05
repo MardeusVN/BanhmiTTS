@@ -1,0 +1,1609 @@
+{
+ "mbconv_run_100ep": {
+  "best-epoch=5-val_loss_mel=32.2869.ckpt": {
+   "epoch": 5,
+   "global_step": 4716,
+   "best_model_score_in_callback": "tensor(32.2869)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": "<absent>",
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": false,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": false,
+   "decoder_params_folded": 1558208,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-09T20:53:32.270503Z"
+  },
+  "best-epoch=6-val_loss_mel=30.8327.ckpt": {
+   "epoch": 6,
+   "global_step": 5502,
+   "best_model_score_in_callback": "tensor(30.8327)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": "<absent>",
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": false,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": false,
+   "decoder_params_folded": 1558208,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-09T20:58:31.998575Z"
+  },
+  "best-epoch=7-val_loss_mel=31.1773.ckpt": {
+   "epoch": 7,
+   "global_step": 6288,
+   "best_model_score_in_callback": "tensor(30.8327)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": "<absent>",
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": false,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": false,
+   "decoder_params_folded": 1558208,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-09T21:03:23.463072Z"
+  }
+ },
+ "mbconv_mrd_run_100ep": {
+  "best-epoch=74-val_loss_mel=22.0246.ckpt": {
+   "epoch": 74,
+   "global_step": 58800,
+   "best_model_score_in_callback": "tensor(22.0246)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": "<absent>",
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 8
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1558208,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-10T06:47:05.274287Z"
+  },
+  "best-epoch=82-val_loss_mel=22.0358.ckpt": {
+   "epoch": 82,
+   "global_step": 65072,
+   "best_model_score_in_callback": "tensor(22.0246)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": "<absent>",
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 8
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1558208,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-10T07:52:02.591106Z"
+  },
+  "best-epoch=90-val_loss_mel=21.8761.ckpt": {
+   "epoch": 90,
+   "global_step": 71344,
+   "best_model_score_in_callback": "tensor(21.8761)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": "<absent>",
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 8
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1558208,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 768,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 384,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 192,
+      "t": 6,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-10T09:13:34.432086Z"
+  }
+ },
+ "mbconv_441_run_100ep": {
+  "best-epoch=58-val_loss_mel=22.3013.ckpt": {
+   "epoch": 58,
+   "global_step": 46256,
+   "best_model_score_in_callback": "tensor(22.3013)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     4,
+     4,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 8
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1364096,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 512,
+      "t": 4,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 512,
+      "t": 4,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 256,
+      "t": 4,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 256,
+      "t": 4,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-10T17:08:22.211664Z"
+  },
+  "best-epoch=61-val_loss_mel=22.4552.ckpt": {
+   "epoch": 61,
+   "global_step": 48608,
+   "best_model_score_in_callback": "tensor(22.3013)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     4,
+     4,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 8
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1364096,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 512,
+      "t": 4,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 512,
+      "t": 4,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 256,
+      "t": 4,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 256,
+      "t": 4,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-10T17:40:37.789274Z"
+  },
+  "best-epoch=63-val_loss_mel=22.3400.ckpt": {
+   "epoch": 63,
+   "global_step": 50176,
+   "best_model_score_in_callback": "tensor(22.3013)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     4,
+     4,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 100,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 8
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1364096,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 512,
+      "t": 4,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 512,
+      "t": 4,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 256,
+      "t": 4,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 256,
+      "t": 4,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-10T17:55:24.541452Z"
+  }
+ },
+ "mb_sequential_111_run_1500ep": {
+  "best-epoch=37-val_loss_mel=23.9454.ckpt": {
+   "epoch": 37,
+   "global_step": 29792,
+   "best_model_score_in_callback": "tensor(23.9454)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": 1.0,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-20T22:06:10.769417Z"
+  },
+  "best-epoch=42-val_loss_mel=23.9251.ckpt": {
+   "epoch": 42,
+   "global_step": 33712,
+   "best_model_score_in_callback": "tensor(23.9251)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": 1.0,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-20T22:32:30.562359Z"
+  },
+  "best-epoch=44-val_loss_mel=23.4986.ckpt": {
+   "epoch": 44,
+   "global_step": 35280,
+   "best_model_score_in_callback": "tensor(23.4986)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": 1.0,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-20T22:42:50.001513Z"
+  }
+ },
+ "seq111_NaN_ep470_ARCHIVED": {
+  "best-epoch=588-val_loss_mel=19.5091.ckpt": {
+   "epoch": 588,
+   "global_step": 461776,
+   "best_model_score_in_callback": "tensor(19.5091)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-23T11:08:31.113469Z"
+  },
+  "best-epoch=660-val_loss_mel=19.5662.ckpt": {
+   "epoch": 660,
+   "global_step": 518224,
+   "best_model_score_in_callback": "tensor(19.5091)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-23T16:21:11.986249Z"
+  },
+  "best-epoch=662-val_loss_mel=19.5483.ckpt": {
+   "epoch": 662,
+   "global_step": 519792,
+   "best_model_score_in_callback": "tensor(19.5091)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-23T16:29:55.323674Z"
+  }
+ },
+ "seq111_final": {
+  "best-epoch=1442-val_loss_mel=19.0136.ckpt": {
+   "epoch": 1442,
+   "global_step": 1131312,
+   "best_model_score_in_callback": "tensor(19.0136)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-29T23:19:08.022518Z"
+  },
+  "best-epoch=1449-val_loss_mel=19.0172.ckpt": {
+   "epoch": 1449,
+   "global_step": 1136800,
+   "best_model_score_in_callback": "tensor(19.0136)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-30T00:00:42.593387Z"
+  },
+  "best-epoch=1450-val_loss_mel=19.0257.ckpt": {
+   "epoch": 1450,
+   "global_step": 1137584,
+   "best_model_score_in_callback": "tensor(19.0136)",
+   "hparams": {
+    "resblock": "mb",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1107968,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-30T00:06:33.290404Z"
+  }
+ },
+ "mrf_111_run_500ep": {
+  "best-epoch=1386-val_loss_mel=18.7681.ckpt": {
+   "epoch": 1386,
+   "global_step": 1087408,
+   "best_model_score_in_callback": "tensor(18.7681)",
+   "hparams": {
+    "resblock": "mrf",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1154560,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-17T13:20:38.423094Z"
+  },
+  "best-epoch=1473-val_loss_mel=18.8570.ckpt": {
+   "epoch": 1473,
+   "global_step": 1155616,
+   "best_model_score_in_callback": "tensor(18.7681)",
+   "hparams": {
+    "resblock": "mrf",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1154560,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-17T20:51:45.399987Z"
+  },
+  "best-epoch=1474-val_loss_mel=18.8665.ckpt": {
+   "epoch": 1474,
+   "global_step": 1156400,
+   "best_model_score_in_callback": "tensor(18.7681)",
+   "hparams": {
+    "resblock": "mrf",
+    "mb_expansion": [
+     1,
+     1,
+     1
+    ],
+    "mb_kernel_size": "<absent>",
+    "mb_blocks_per_stage": "<absent>",
+    "use_snake": true,
+    "use_mrd": true,
+    "max_epochs": 1500,
+    "gradient_clip_val": null,
+    "precision": "bf16",
+    "batch_size": 16
+   },
+   "has_mrd": true,
+   "decoder_params_folded": 1154560,
+   "stages": {
+    "0": [
+     {
+      "block": 0,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 128,
+      "hidden": 128,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ],
+    "1": [
+     {
+      "block": 0,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 64,
+      "hidden": 64,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ],
+    "2": [
+     {
+      "block": 0,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 3
+     },
+     {
+      "block": 1,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 5
+     },
+     {
+      "block": 2,
+      "C": 32,
+      "hidden": 32,
+      "t": 1,
+      "dw_kernel": 7
+     }
+    ]
+   },
+   "mtime_utc": "2026-09-17T20:56:56.149264Z"
+  }
+ }
+}

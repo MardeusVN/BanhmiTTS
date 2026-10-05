@@ -1,0 +1,1 @@
+Waveform decoder of the BanhmiTTS baseline. Three upsampling stages use factors of 8, 8, and 4, respectively. Each stage averages three dense ResBlock2 branches with kernels 3, 5, and 7 and dilation pairs (1,2), (2,6), and (3,12). Each branch consists of two residual convolution steps.

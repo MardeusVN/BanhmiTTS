@@ -1,0 +1,140 @@
+/home/capstone/env/lib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+=== MRF SWEEP (Conv/ConvTranspose only) ===
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_none.onnx --submodules __none__ --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_none.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_none.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::none: wer=0.12719685044917242 size=63.9MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_flow_only.onnx --submodules flow --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_flow_only.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_flow_only.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::flow_only: wer=0.14216154759525335 size=40.5MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_flow_finallayer.onnx --submodules flow --op-types Conv,ConvTranspose --exclude-leaf-substrings conv_post,head/out --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_flow_finallayer.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_flow_finallayer.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::flow_finallayer: wer=0.12128432266048365 size=40.5MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_dp_only.onnx --submodules dp --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_dp_only.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_dp_only.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::dp_only: wer=0.12660391637945817 size=62.4MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_dec_only.onnx --submodules dec --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+QUANTIZE FAILED mrf::dec_only:
+ib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+Traceback (most recent call last):
+  File "/home/capstone/scripts/ptq_quantize.py", line 120, in <module>
+    main()
+  File "/home/capstone/scripts/ptq_quantize.py", line 105, in main
+    quantize_static(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quantize.py", line 781, in quantize_static
+    quantizer.quantize_model()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 212, in quantize_model
+    op_quantizer.quantize()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/operators/conv.py", line 195, in quantize
+    quantized_bias_name = self.quantizer.quantize_bias_static(node.input[2], node.input[0], node.input[1])
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 807, in quantize_bias_static
+    did_update, new_weight_scale = self._adjust_weight_scale_for_int32_bias(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 689, in _adjust_weight_scale_for_int32_bias
+    bias_float_data = tensor_proto_to_array(bias_tp)
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quant_utils.py", line 1037, in tensor_proto_to_array
+    if initializer.data_type in (onnx_proto.TensorProto.FLOAT, onnx_proto.TensorProto.FLOAT16):
+AttributeError: 'NoneType' object has no attribute 'data_type'
+
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_only.onnx --submodules enc_p --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_only.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_only.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::enc_p_only: wer=0.14152544583039936 size=46.1MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_flow_enc_p.onnx --submodules flow,enc_p --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_flow_enc_p.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_flow_enc_p.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::flow_enc_p: wer=0.11930242616001131 size=22.6MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_flow_dp.onnx --submodules flow,dp --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_flow_dp.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_flow_dp.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::flow_dp: wer=0.12257077803517431 size=39.0MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_flow_dec.onnx --submodules flow,dec --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+QUANTIZE FAILED mrf::flow_dec:
+ib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+Traceback (most recent call last):
+  File "/home/capstone/scripts/ptq_quantize.py", line 120, in <module>
+    main()
+  File "/home/capstone/scripts/ptq_quantize.py", line 105, in main
+    quantize_static(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quantize.py", line 781, in quantize_static
+    quantizer.quantize_model()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 212, in quantize_model
+    op_quantizer.quantize()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/operators/conv.py", line 195, in quantize
+    quantized_bias_name = self.quantizer.quantize_bias_static(node.input[2], node.input[0], node.input[1])
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 807, in quantize_bias_static
+    did_update, new_weight_scale = self._adjust_weight_scale_for_int32_bias(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 689, in _adjust_weight_scale_for_int32_bias
+    bias_float_data = tensor_proto_to_array(bias_tp)
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quant_utils.py", line 1037, in tensor_proto_to_array
+    if initializer.data_type in (onnx_proto.TensorProto.FLOAT, onnx_proto.TensorProto.FLOAT16):
+AttributeError: 'NoneType' object has no attribute 'data_type'
+
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_flow_enc_p_dp.onnx --submodules flow,enc_p,dp --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_flow_enc_p_dp.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_flow_enc_p_dp.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::flow_enc_p_dp: wer=0.10777548818570488 size=21.1MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_dp.onnx --submodules enc_p,dp --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_dp.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_dp.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::enc_p_dp: wer=0.11619572000067356 size=44.6MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_dp_finallayer.onnx --submodules enc_p,dp --op-types Conv,ConvTranspose --exclude-leaf-substrings conv_post,head/out --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+Wrote /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_dp_finallayer.onnx
+$ /home/capstone/env/bin/python /home/capstone/scripts/eval_wer_cheap.py /home/capstone/quantized_models/ptq_sweep/mrf_enc_p_dp_finallayer.onnx --dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --n-samples 25
+DONE mrf::enc_p_dp_finallayer: wer=0.1417998356992165 size=44.6MB
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_everything.onnx --submodules enc_p,dp,flow,dec --op-types Conv,ConvTranspose --exclude-leaf-substrings  --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+QUANTIZE FAILED mrf::everything:
+ib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+Traceback (most recent call last):
+  File "/home/capstone/scripts/ptq_quantize.py", line 120, in <module>
+    main()
+  File "/home/capstone/scripts/ptq_quantize.py", line 105, in main
+    quantize_static(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quantize.py", line 781, in quantize_static
+    quantizer.quantize_model()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 212, in quantize_model
+    op_quantizer.quantize()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/operators/conv.py", line 195, in quantize
+    quantized_bias_name = self.quantizer.quantize_bias_static(node.input[2], node.input[0], node.input[1])
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 807, in quantize_bias_static
+    did_update, new_weight_scale = self._adjust_weight_scale_for_int32_bias(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 689, in _adjust_weight_scale_for_int32_bias
+    bias_float_data = tensor_proto_to_array(bias_tp)
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quant_utils.py", line 1037, in tensor_proto_to_array
+    if initializer.data_type in (onnx_proto.TensorProto.FLOAT, onnx_proto.TensorProto.FLOAT16):
+AttributeError: 'NoneType' object has no attribute 'data_type'
+
+$ /home/capstone/env/bin/python /home/capstone/scripts/ptq_quantize.py /home/capstone/quantized_models/ptq_sweep/mrf_fp32.onnx /home/capstone/quantized_models/ptq_sweep/mrf_everything_except_finallayer.onnx --submodules enc_p,dp,flow,dec --op-types Conv,ConvTranspose --exclude-leaf-substrings conv_post,head/out --calibration-dataset /home/capstone/BanhmiTTS/training_output/ljspeech/medium/dataset.jsonl --calibration-sentences 60
+QUANTIZE FAILED mrf::everything_except_finallayer:
+ib/python3.10/site-packages/pytorch_lightning/utilities/imports.py:22: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+Traceback (most recent call last):
+  File "/home/capstone/scripts/ptq_quantize.py", line 120, in <module>
+    main()
+  File "/home/capstone/scripts/ptq_quantize.py", line 105, in main
+    quantize_static(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quantize.py", line 781, in quantize_static
+    quantizer.quantize_model()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 212, in quantize_model
+    op_quantizer.quantize()
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/operators/conv.py", line 195, in quantize
+    quantized_bias_name = self.quantizer.quantize_bias_static(node.input[2], node.input[0], node.input[1])
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 807, in quantize_bias_static
+    did_update, new_weight_scale = self._adjust_weight_scale_for_int32_bias(
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py", line 689, in _adjust_weight_scale_for_int32_bias
+    bias_float_data = tensor_proto_to_array(bias_tp)
+  File "/home/capstone/env/lib/python3.10/site-packages/onnxruntime/quantization/quant_utils.py", line 1037, in tensor_proto_to_array
+    if initializer.data_type in (onnx_proto.TensorProto.FLOAT, onnx_proto.TensorProto.FLOAT16):
+AttributeError: 'NoneType' object has no attribute 'data_type'
+
+SWEEP COMPLETE

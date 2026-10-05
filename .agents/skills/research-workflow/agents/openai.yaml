@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Workflow"
+  short_description: "Plan and execute evidence-based writing"
+  default_prompt: "Use $research-workflow for this research-writing project."
