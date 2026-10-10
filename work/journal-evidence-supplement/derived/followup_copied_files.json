@@ -1,0 +1,10 @@
+[
+ {
+  "copy": "source-files/q01_ENVIRONMENT_AT_ARCHIVE_2026-10-03T220816Z.json",
+  "source": "WSL:/home/capstone/paper_evidence/q01_2026-10-03T220747Z/ENVIRONMENT_AT_ARCHIVE.json",
+  "sha256_source": "089893c538a5564e7f3beaa92f780714c127fbd1db31d41fb03aae80078c737d",
+  "sha256_copy": "089893c538a5564e7f3beaa92f780714c127fbd1db31d41fb03aae80078c737d",
+  "source_mtime_utc": "2026-10-03T22:08:22.223988+00:00",
+  "recorded_observed_at_utc": "2026-10-03T22:08:16.182264+00:00"
+ }
+]

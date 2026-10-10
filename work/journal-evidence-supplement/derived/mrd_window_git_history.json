@@ -1,0 +1,43 @@
+{
+ "banhmi_commits_touching_file": [
+  {
+   "commit": "66274ebb66f19c7d4d26ea805d102f8ae1a3f512",
+   "author_time": "2026-09-28T20:33:56+07:00",
+   "author_name": "DazielNguyen",
+   "subject": "Add BigVGAN/Vocos vocoders, F0 predictor, QAT quantization, configs and reports",
+   "same_author_email_as_66274eb": true
+  },
+  {
+   "commit": "9fe33bd20f6c0f18f5f509a52d60c469254fac08",
+   "author_time": "2026-07-22T17:38:02+07:00",
+   "author_name": "mardeus",
+   "subject": "first commit",
+   "same_author_email_as_66274eb": false
+  }
+ ],
+ "banhmi_first_commit_lines_with_window_or_stft": [
+  "9:   vanilla Piper): scores the STFT magnitude at several time-frequency",
+  "112:     \"\"\"Single-resolution STFT-magnitude discriminator (UnivNet).\"\"\"",
+  "134:         spec = torch.stft("
+ ],
+ "banhmi_worktree_lines_with_window": [
+  "118:         self.register_buffer(\"hann_window\", torch.hann_window(win_length))",
+  "141:                 window=self.hann_window, center=False, return_complex=True,"
+ ],
+ "banhmi_first_commit_docstring_lines_7_10": [
+  "  in one periodicity.",
+  "- MultiResolutionDiscriminator (UnivNet-style, EdgeTTS addition beyond",
+  "  vanilla Piper): scores the STFT magnitude at several time-frequency",
+  "  resolutions instead of the raw waveform."
+ ],
+ "edgetts_commits_adding_hann_window_in_models_py": [
+  {
+   "commit": "badf3812a636a9abbf1dc7190ab7524c3be9f232",
+   "author_time": "2026-07-10T18:31:51+07:00",
+   "author_name": "DazielNguyen",
+   "subject": "Add ablation training scripts, eval tools, EDA, and paper draft",
+   "same_author_email_as_66274eb": false
+  }
+ ],
+ "note": "Commit author identifies who committed, not who wrote each line. 66274eb is a bulk commit (2026-09-28). E-mail addresses are omitted; only whether they equal the 66274eb author e-mail is kept."
+}

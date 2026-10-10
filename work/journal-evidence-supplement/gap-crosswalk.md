@@ -31,10 +31,11 @@ Các file của gói cũ được kiểm **lại sự tồn tại và hash ngày
 
 | Yêu cầu | Trạng thái | Locator |
 |---|---|---|
-| CPU, OS, số thread lúc chạy | **Missing** | Log không ghi (`runtime-metadata.md`) |
-| Python lúc chạy | Newly supplied (một phần) | Python 3.10.x từ đường dẫn site-packages trong log |
-| PyTorch lúc chạy | Newly supplied (gián tiếp) | Fingerprint `weight_norm.py:144/145` (`derived/harvard_runtime_fingerprints.json`) |
-| Whisper version / weights | Missing (lúc chạy); hiện tại tách riêng | Fingerprint `transcribe.py:130`; METADATA và hash `small.pt` hiện tại |
+| CPU, OS lúc chạy | **Newly supplied (follow-up, cùng lần boot)** | Q01 `lscpu`/kernel lúc 22:08Z; WSL boot 29/09, trước lần chạy (`followup-2026-10-05.md §3`) |
+| Số thread lúc chạy | **Missing** | Script, lệnh khởi chạy và log đều không ghi |
+| Python lúc chạy | Newly supplied | 3.10.x từ log; 3.10.20 ở Q01 22:08Z |
+| PyTorch lúc chạy | **Newly supplied (bracketed)** | `env` 2.13.0+cu130 ghi lúc 18:10Z và 22:08Z; `piper_env` 2.14.1 ghi 30/09 và 22:08Z; không có lệnh cài ở giữa; fingerprint `weight_norm.py:144/145` |
+| Whisper version / weights | Version: newly supplied (near-contemporaneous, Q01). Weights: Missing (lúc chạy) | Fingerprint `transcribe.py:130`; Q01; METADATA và hash `small.pt` hiện tại |
 | UTMOSv2 revision / weights | Newly supplied (một phần) | **Đường dẫn weights ghi lúc chạy** (4 dòng); revision và hash: chỉ có hiện tại (`direct_url.json` commit `cc2700db…`, hash `c8149d98…`) |
 | Seed, precision, SR, timing, warm-up | Already supplied | `JEP/evidence/B_harvard/raw/scripts_original/synth_*.py`, `score.py`; `JEP/JOURNAL_EVIDENCE_CONTEXT.md §3.2` |
 | Lệnh / env / log | Already supplied + Newly supplied | Như mục 2 |
@@ -43,7 +44,7 @@ Các file của gói cũ được kiểm **lại sự tồn tại và hash ngày
 
 | Yêu cầu | Trạng thái | Locator |
 |---|---|---|
-| Cài đặt MRD | Already supplied (code) + **Newly supplied** (bằng chứng checkpoint: Hann window; thay đổi so với commit đầu) | `training-confounders.md`; `derived/mrd_hann_window_keys_static.json` |
+| Cài đặt MRD | Already supplied (code) + **Newly supplied** (bằng chứng checkpoint: Hann window; thay đổi so với commit đầu, thời điểm khoanh vùng 22–28/07, trước khi train MRF/SEQ) | `training-confounders.md`; `derived/mrd_hann_window_keys_static.json`; `derived/mrd_window_all_checkpoints_static.json`; `followup-2026-10-05.md §2` |
 | Bộ STFT được cấu hình | **Missing** (ghi lúc chạy) / có code hiện tại + commit đầu | Hparams không lưu; `discriminators.py:157`; commit `9fe33bd` dòng 152 |
 | Manifest lưu lúc train | **Unrecoverable / Missing** | Không có file manifest của từng phiên; đối chiếu qua TensorBoard (gói cũ) |
 | Số bước bị bỏ | **Newly supplied** | SEQ: 22 bước khác nhau (`derived/training_log_events.json`); baseline/MRF: code chưa có cơ chế |
@@ -67,7 +68,7 @@ Các file của gói cũ được kiểm **lại sự tồn tại và hash ngày
 | Kiểm trùng Harvard–LJSpeech | Already supplied + Newly supplied (output gốc lúc dựng) | `JEP/evidence/C_data_split/data_split_checks_recomputed.json`; `source-files/transcript_excerpts_2026-10-03.md` L33635 |
 | Harvard dùng để tuning/chọn | Already supplied (bằng chứng mốc thời gian); ngoài transcript: UNKNOWN | `JEP/JOURNAL_EVIDENCE_CONTEXT.md §4.4` |
 | Split/lịch sử của Piper | **Unrecoverable** từ nguồn hiện có | Hparams checkpoint; model card |
-| Baseline kế thừa Piper từ commit nào | **Missing** | `counts-and-data-provenance.md §2` |
+| Baseline kế thừa Piper từ commit nào | **Author account only** (05/10): không fork; viết lại theo ý tưởng Piper và kết hợp một phần VITS2 | `followup-2026-10-05.md §1`; comment tự khai trong code |
 | Upstream / license khối IR | Already supplied | `MV/mobilenetv2-verification.md §1` |
 | Nguồn cảm hứng MobileNetV2 / BigVGAN | **Author account only** | `MV/author-responses.md` |
 

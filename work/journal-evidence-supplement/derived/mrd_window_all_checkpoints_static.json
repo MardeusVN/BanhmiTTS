@@ -1,0 +1,1452 @@
+{
+ "method": "zip member data.pkl read as bytes; regex on key strings; no unpickling",
+ "summary": {
+  "checkpoints_scanned": 127,
+  "hifigan_family_with_mrd": 57,
+  "hifigan_family_with_mrd_and_hann_window_keys": 57,
+  "earliest_mtime_hifigan_mrd": "2026-08-05T03:51:39.138168+00:00",
+  "note": "mtime is an observation about when the file was last written, not a code version. Vocos-decoder runs (key model_g.dec.head.istft.window) use a different MRD class whose buffer is named 'window'."
+ },
+ "checkpoints": [
+  {
+   "path": "/home/capstone/baseline_default_run/checkpoints/best-epoch=60-val_loss_mel=22.7673.ckpt",
+   "bytes": 867027492,
+   "mtime_utc_observed": "2026-08-26T08:49:42.838269+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_default_run/checkpoints/best-epoch=61-val_loss_mel=22.4300.ckpt",
+   "bytes": 867027492,
+   "mtime_utc_observed": "2026-08-26T08:54:21.197439+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_default_run/checkpoints/best-epoch=63-val_loss_mel=22.7988.ckpt",
+   "bytes": 867027492,
+   "mtime_utc_observed": "2026-08-26T09:03:41.670677+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_default_run/checkpoints/last.ckpt",
+   "bytes": 867027428,
+   "mtime_utc_observed": "2026-08-26T17:07:16.884546+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 868467409,
+   "mtime_utc_observed": "2026-09-07T14:50:35.536580+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=144-val_loss_mel=19.2735.ckpt",
+   "bytes": 868467409,
+   "mtime_utc_observed": "2026-09-07T14:19:44.226030+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=73-val_loss_mel=19.2682.ckpt",
+   "bytes": 868467409,
+   "mtime_utc_observed": "2026-09-07T06:56:12.683556+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=93-val_loss_mel=19.2383.ckpt",
+   "bytes": 868467409,
+   "mtime_utc_observed": "2026-09-07T08:59:41.381651+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=149.ckpt",
+   "bytes": 868467409,
+   "mtime_utc_observed": "2026-09-07T14:50:33.876481+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_run_full/lightning_logs/version_1/checkpoints/best-epoch=150-val_loss_mel=20.9814.ckpt",
+   "bytes": 870570075,
+   "mtime_utc_observed": "2026-08-19T04:30:00.529809+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_run_full/lightning_logs/version_1/checkpoints/last.ckpt",
+   "bytes": 870570075,
+   "mtime_utc_observed": "2026-08-19T05:41:04.536524+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1191-val_loss_mel=19.7893.ckpt",
+   "bytes": 867027556,
+   "mtime_utc_observed": "2026-09-01T21:56:17.474226+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1274-val_loss_mel=19.8152.ckpt",
+   "bytes": 867027556,
+   "mtime_utc_observed": "2026-09-02T04:22:42.019516+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+   "bytes": 867027556,
+   "mtime_utc_observed": "2026-09-02T20:46:28.071569+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=99-val_loss_mel=22.3122.ckpt",
+   "bytes": 867027364,
+   "mtime_utc_observed": "2026-08-27T01:35:28.492511+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/baseline_v2_noclip/checkpoints/last.ckpt",
+   "bytes": 867027556,
+   "mtime_utc_observed": "2026-09-02T21:31:42.749182+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/best-epoch=37-val_loss_mel=23.9454.ckpt",
+   "bytes": 863851081,
+   "mtime_utc_observed": "2026-09-20T22:06:10.769417+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/best-epoch=42-val_loss_mel=23.9251.ckpt",
+   "bytes": 863851081,
+   "mtime_utc_observed": "2026-09-20T22:32:30.562359+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/best-epoch=44-val_loss_mel=23.4986.ckpt",
+   "bytes": 863851081,
+   "mtime_utc_observed": "2026-09-20T22:42:50.001513+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep/checkpoints/last.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-21T08:04:29.397022+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/best-epoch=126-val_loss_mel=21.5039.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T08:36:46.585034+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/best-epoch=135-val_loss_mel=21.6198.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T09:20:45.257213+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/best-epoch=137-val_loss_mel=21.6275.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T09:30:27.574987+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_PRENAN_BROKEN/checkpoints/last.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T09:40:15.300225+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/best-epoch=101-val_loss_mel=22.4081.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T18:26:52.185046+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/best-epoch=72-val_loss_mel=22.6077.ckpt",
+   "bytes": 863851081,
+   "mtime_utc_observed": "2026-09-20T16:07:15.400963+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/best-epoch=97-val_loss_mel=22.5437.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T18:07:40.224139+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mb_sequential_111_run_1500ep_v2_NaN_ep47/checkpoints/last.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-20T18:31:46.799704+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_441_run_100ep/checkpoints/best-epoch=58-val_loss_mel=22.3013.ckpt",
+   "bytes": 866952521,
+   "mtime_utc_observed": "2026-09-10T17:08:22.211664+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_441_run_100ep/checkpoints/best-epoch=61-val_loss_mel=22.4552.ckpt",
+   "bytes": 866952521,
+   "mtime_utc_observed": "2026-09-10T17:40:37.789274+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_441_run_100ep/checkpoints/best-epoch=63-val_loss_mel=22.3400.ckpt",
+   "bytes": 866952521,
+   "mtime_utc_observed": "2026-09-10T17:55:24.541452+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_441_run_100ep/checkpoints/last.ckpt",
+   "bytes": 866952521,
+   "mtime_utc_observed": "2026-09-10T18:17:32.968368+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_mrd_run_100ep/checkpoints/best-epoch=74-val_loss_mel=22.0246.ckpt",
+   "bytes": 869307977,
+   "mtime_utc_observed": "2026-09-10T06:47:05.274287+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_mrd_run_100ep/checkpoints/best-epoch=82-val_loss_mel=22.0358.ckpt",
+   "bytes": 869307977,
+   "mtime_utc_observed": "2026-09-10T07:52:02.591106+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_mrd_run_100ep/checkpoints/best-epoch=90-val_loss_mel=21.8761.ckpt",
+   "bytes": 869307977,
+   "mtime_utc_observed": "2026-09-10T09:13:34.432086+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_mrd_run_100ep/checkpoints/last.ckpt",
+   "bytes": 869307977,
+   "mtime_utc_observed": "2026-09-10T09:13:35.610538+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_run_100ep/checkpoints/best-epoch=5-val_loss_mel=32.2869.ckpt",
+   "bytes": 865861284,
+   "mtime_utc_observed": "2026-09-09T20:53:32.270503+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_run_100ep/checkpoints/best-epoch=6-val_loss_mel=30.8327.ckpt",
+   "bytes": 865861284,
+   "mtime_utc_observed": "2026-09-09T20:58:31.998575+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_run_100ep/checkpoints/best-epoch=7-val_loss_mel=31.1773.ckpt",
+   "bytes": 865861284,
+   "mtime_utc_observed": "2026-09-09T21:03:23.463072+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mbconv_run_100ep/checkpoints/last.ckpt",
+   "bytes": 865861284,
+   "mtime_utc_observed": "2026-09-09T21:03:24.502404+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 865886910,
+   "mtime_utc_observed": "2026-09-19T07:18:36.399793+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=149-val_loss_mel=18.8201.ckpt",
+   "bytes": 865886910,
+   "mtime_utc_observed": "2026-09-19T07:18:33.854898+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=47-val_loss_mel=18.8270.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-18T19:29:29.276692+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=97-val_loss_mel=18.7768.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-19T01:27:50.699374+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_1500_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=149.ckpt",
+   "bytes": 865886910,
+   "mtime_utc_observed": "2026-09-19T07:18:34.895207+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-15T19:13:40.796681+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=46-val_loss_mel=19.3070.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-15T07:16:49.550603+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=47-val_loss_mel=19.3185.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-15T07:25:34.735499+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=97-val_loss_mel=19.2989.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-15T13:24:00.352551+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=149.ckpt",
+   "bytes": 865886846,
+   "mtime_utc_observed": "2026-09-15T19:13:38.987701+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+   "bytes": 864465901,
+   "mtime_utc_observed": "2026-09-17T13:20:38.423094+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1473-val_loss_mel=18.8570.ckpt",
+   "bytes": 864465901,
+   "mtime_utc_observed": "2026-09-17T20:51:45.399987+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1474-val_loss_mel=18.8665.ckpt",
+   "bytes": 864465901,
+   "mtime_utc_observed": "2026-09-17T20:56:56.149264+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/mrf_111_run_500ep/checkpoints/last.ckpt",
+   "bytes": 864465901,
+   "mtime_utc_observed": "2026-09-17T23:06:22.343527+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_gradclip_test/checkpoints/best-epoch=1993-val_loss_mel=18.7387.ckpt",
+   "bytes": 870570330,
+   "mtime_utc_observed": "2026-08-25T22:21:49.994775+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_gradclip_test/checkpoints/best-epoch=2002-val_loss_mel=19.2459.ckpt",
+   "bytes": 870570905,
+   "mtime_utc_observed": "2026-08-25T23:24:55.281501+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_gradclip_test/checkpoints/best-epoch=2035-val_loss_mel=19.2568.ckpt",
+   "bytes": 870570905,
+   "mtime_utc_observed": "2026-08-26T03:12:43.926000+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_gradclip_test/checkpoints/last.ckpt",
+   "bytes": 870570905,
+   "mtime_utc_observed": "2026-08-26T03:53:42.518757+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_run_full/lightning_logs/version_0/checkpoints/best-epoch=1992-val_loss_mel=18.9497.ckpt",
+   "bytes": 870569883,
+   "mtime_utc_observed": "2026-08-05T03:51:39.138168+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_run_full/lightning_logs/version_0/checkpoints/epoch1992_snakebeta_linear.ckpt",
+   "bytes": 870554625,
+   "mtime_utc_observed": "2026-08-26T09:12:17.561859+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_run_full/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 870569883,
+   "mtime_utc_observed": "2026-08-05T04:30:06.187077+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_snakebeta_test/checkpoints/best-epoch=2002-val_loss_mel=19.1692.ckpt",
+   "bytes": 870570713,
+   "mtime_utc_observed": "2026-08-26T10:17:00.382195+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_snakebeta_test/checkpoints/best-epoch=2019-val_loss_mel=19.1368.ckpt",
+   "bytes": 870570713,
+   "mtime_utc_observed": "2026-08-26T11:50:24.272282+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_snakebeta_test/checkpoints/best-epoch=2027-val_loss_mel=19.1248.ckpt",
+   "bytes": 870570713,
+   "mtime_utc_observed": "2026-08-26T12:34:18.927567+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/overnight_snakebeta_test/checkpoints/last.ckpt",
+   "bytes": 870570713,
+   "mtime_utc_observed": "2026-08-26T13:51:48.351059+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/baseline_v2_noclip/checkpoints/best-epoch=1489-val_loss_mel=19.7882.ckpt",
+   "bytes": 867027556,
+   "mtime_utc_observed": "2026-09-02T20:46:28.071569+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/mrf_111_run_500ep/checkpoints/best-epoch=1386-val_loss_mel=18.7681.ckpt",
+   "bytes": 864465901,
+   "mtime_utc_observed": "2026-09-17T13:20:38.423094+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/piper_original/lj-med_1000.ckpt",
+   "bytes": 845889993,
+   "mtime_utc_observed": "2026-09-30T19:38:56.339255+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/paper_evidence/q01_2026-10-03T220747Z/raw/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-29T23:19:08.022518+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/piper_original/lj-med_1000.ckpt",
+   "bytes": 845889993,
+   "mtime_utc_observed": "2026-09-30T19:38:56.339255+00:00",
+   "mrd_keys_present": false,
+   "mrd_window_keys": [],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/best-epoch=588-val_loss_mel=19.5091.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-23T11:08:31.113469+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/best-epoch=660-val_loss_mel=19.5662.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-23T16:21:11.986249+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/best-epoch=662-val_loss_mel=19.5483.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-23T16:29:55.323674+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_NaN_ep470_ARCHIVED/checkpoints/last.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-23T16:47:19.456232+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1442-val_loss_mel=19.0136.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-29T23:19:08.022518+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1449-val_loss_mel=19.0172.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-30T00:00:42.593387+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_final/checkpoints/best-epoch=1450-val_loss_mel=19.0257.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-30T00:06:33.290404+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/seq111_final/checkpoints/last.ckpt",
+   "bytes": 863851145,
+   "mtime_utc_observed": "2026-09-30T04:54:06.203461+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.hann_window",
+    "model_d_mrd.discriminators.1.hann_window",
+    "model_d_mrd.discriminators.2.hann_window"
+   ],
+   "decoder_istft_window_key": false
+  },
+  {
+   "path": "/home/capstone/vocos_run_full/lightning_logs/version_0/checkpoints/best-epoch=464-val_loss_mel=18.2628.ckpt",
+   "bytes": 962958870,
+   "mtime_utc_observed": "2026-08-07T12:26:11.979737+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_run_full/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 962958870,
+   "mtime_utc_observed": "2026-08-07T15:35:05.612731+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test/checkpoints/best-epoch=12-val_loss_mel=19.7195.ckpt",
+   "bytes": 817558472,
+   "mtime_utc_observed": "2026-09-05T07:05:27.428220+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test/checkpoints/best-epoch=14-val_loss_mel=19.7207.ckpt",
+   "bytes": 817558472,
+   "mtime_utc_observed": "2026-09-05T07:15:27.446344+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test/checkpoints/best-epoch=7-val_loss_mel=19.5729.ckpt",
+   "bytes": 817558472,
+   "mtime_utc_observed": "2026-09-05T06:40:34.183405+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test/checkpoints/last.ckpt",
+   "bytes": 817558472,
+   "mtime_utc_observed": "2026-09-05T07:30:21.763623+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test_v2/checkpoints/best-epoch=112-val_loss_mel=19.6551.ckpt",
+   "bytes": 817558536,
+   "mtime_utc_observed": "2026-09-05T17:23:04.852356+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test_v2/checkpoints/best-epoch=7-val_loss_mel=19.3850.ckpt",
+   "bytes": 817558472,
+   "mtime_utc_observed": "2026-09-05T08:20:34.129166+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test_v2/checkpoints/best-epoch=97-val_loss_mel=19.6435.ckpt",
+   "bytes": 817558536,
+   "mtime_utc_observed": "2026-09-05T16:10:43.858361+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_f0_test_v2/checkpoints/last.ckpt",
+   "bytes": 817558536,
+   "mtime_utc_observed": "2026-09-06T04:40:53.004379+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 817657709,
+   "mtime_utc_observed": "2026-09-08T06:56:20.717948+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=103-val_loss_mel=19.0470.ckpt",
+   "bytes": 817657709,
+   "mtime_utc_observed": "2026-09-08T04:41:30.205783+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=78-val_loss_mel=19.0499.ckpt",
+   "bytes": 817657709,
+   "mtime_utc_observed": "2026-09-08T01:54:54.588806+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-best-epoch=98-val_loss_mel=19.0114.ckpt",
+   "bytes": 817657709,
+   "mtime_utc_observed": "2026-09-08T04:09:08.544295+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_qat_flow_enc_p_dp/lightning_logs/version_0/checkpoints/qat-last-epoch=124.ckpt",
+   "bytes": 817657709,
+   "mtime_utc_observed": "2026-09-08T06:56:18.814470+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_0/checkpoints/best-epoch=16-val_loss_mel=23.8519.ckpt",
+   "bytes": 816170262,
+   "mtime_utc_observed": "2026-08-11T14:19:29.010772+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 816170262,
+   "mtime_utc_observed": "2026-08-11T14:24:23.075353+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_1/checkpoints/best-epoch=55-val_loss_mel=20.8253.ckpt",
+   "bytes": 816170390,
+   "mtime_utc_observed": "2026-08-11T18:25:53.677424+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_1/checkpoints/last.ckpt",
+   "bytes": 816170390,
+   "mtime_utc_observed": "2026-08-11T20:00:37.378227+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_2/checkpoints/best-epoch=204-val_loss_mel=19.7497.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-12T06:35:18.860108+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_2/checkpoints/last.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-12T12:12:01.284459+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_3/checkpoints/best-epoch=279-val_loss_mel=19.6771.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-12T12:57:08.579767+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_3/checkpoints/last.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-12T13:17:19.747280+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_4/checkpoints/best-epoch=306-val_loss_mel=19.6675.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-12T15:23:04.789647+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_full/lightning_logs/version_4/checkpoints/last.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-12T15:42:53.026443+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v2/lightning_logs/version_0/checkpoints/best-epoch=1271-val_loss_mel=18.7216.ckpt",
+   "bytes": 816170326,
+   "mtime_utc_observed": "2026-08-16T21:24:00.890062+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v2/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 816170326,
+   "mtime_utc_observed": "2026-08-17T05:11:52.873091+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v2/lightning_logs/version_1/checkpoints/best-epoch=1447-val_loss_mel=18.7704.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-17T10:54:54.239115+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v2/lightning_logs/version_1/checkpoints/last.ckpt",
+   "bytes": 816170454,
+   "mtime_utc_observed": "2026-08-17T14:47:36.166994+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v3_monitored/lightning_logs/version_0/checkpoints/best-epoch=0-val_loss_mel=37.1848.ckpt",
+   "bytes": 816170453,
+   "mtime_utc_observed": "2026-08-19T05:56:38.536578+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v3_monitored/lightning_logs/version_0/checkpoints/best-epoch=1-val_loss_mel=33.7901.ckpt",
+   "bytes": 816170964,
+   "mtime_utc_observed": "2026-08-19T06:02:35.162451+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v3_monitored/lightning_logs/version_0/checkpoints/best-epoch=2-val_loss_mel=33.0427.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T06:08:04.630889+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v3_monitored/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T06:08:05.856035+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_0/checkpoints/best-epoch=45-val_loss_mel=21.2952.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T10:05:38.562401+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_0/checkpoints/best-epoch=51-val_loss_mel=20.8619.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T10:35:07.490854+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_0/checkpoints/best-epoch=52-val_loss_mel=21.3392.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T10:40:07.199247+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T10:44:53.168076+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_1/checkpoints/best-epoch=54-val_loss_mel=21.1901.ckpt",
+   "bytes": 816171092,
+   "mtime_utc_observed": "2026-08-19T15:23:24.680377+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_1/checkpoints/best-epoch=55-val_loss_mel=20.9887.ckpt",
+   "bytes": 816171284,
+   "mtime_utc_observed": "2026-08-19T15:40:18.589815+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_1/checkpoints/best-epoch=57-val_loss_mel=21.2660.ckpt",
+   "bytes": 816171284,
+   "mtime_utc_observed": "2026-08-19T16:13:23.397042+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v4_clipped/lightning_logs/version_1/checkpoints/last.ckpt",
+   "bytes": 816171284,
+   "mtime_utc_observed": "2026-08-19T16:13:24.690058+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/checkpoints/best-epoch=1203-val_loss_mel=19.4643.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-24T14:51:29.977979+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/checkpoints/best-epoch=1274-val_loss_mel=19.4528.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-24T21:05:08.218620+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/checkpoints/best-epoch=1279-val_loss_mel=19.4569.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-24T21:29:31.908531+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/checkpoints/last.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-25T15:08:11.497710+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/lightning_logs/version_0/checkpoints/best-epoch=303-val_loss_mel=19.9390.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-20T17:31:06.520413+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/lightning_logs/version_0/checkpoints/best-epoch=410-val_loss_mel=19.9986.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-21T02:13:30.930015+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/lightning_logs/version_0/checkpoints/best-epoch=414-val_loss_mel=20.0608.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-21T02:32:53.247332+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  },
+  {
+   "path": "/home/capstone/vocos_small_run_v5_fixed/lightning_logs/version_0/checkpoints/last.ckpt",
+   "bytes": 816171156,
+   "mtime_utc_observed": "2026-08-21T05:55:52.403617+00:00",
+   "mrd_keys_present": true,
+   "mrd_window_keys": [
+    "model_d_mrd.discriminators.0.window",
+    "model_d_mrd.discriminators.1.window",
+    "model_d_mrd.discriminators.2.window"
+   ],
+   "decoder_istft_window_key": true
+  }
+ ]
+}

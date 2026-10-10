@@ -21,7 +21,11 @@ def sha(p):
     return h.hexdigest()
 
 
-copied = {c["copy"].replace("\\", "/"): c for c in json.load(open(os.path.join(PKG, "derived", "copied_source_files.json"))) if c.get("copy")}
+copied = {}
+for name in ("copied_source_files.json", "followup_copied_files.json"):
+    for c in json.load(open(os.path.join(PKG, "derived", name))):
+        if c.get("copy"):
+            copied[c["copy"].replace("\\", "/")] = c
 # Files copied outside collect_supplement.py; byte equality with the origin checked 2026-10-05 (sha256sum on WSL).
 TRANSCRIPT = "C:/Users/duyng/.claude/projects/c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl"
 MANUAL = {
@@ -30,8 +34,12 @@ MANUAL = {
     "source-files/count_scripts/count_params.py": ("WSL:/home/capstone/scripts/harvard/count_params.py", {"source_mtime_utc": "2026-10-03T20:33:15Z", "first_output_record": "transcript L33836 2026-10-03T20:33:22Z", "runtime_hash": None}),
     "source-files/count_scripts/count_outputs_transcript_records.md": (TRANSCRIPT + " lines L23613, L28740, L28903, L32267, L33836", {"record_sha256": "per entry in file", "runtime_hash": None}),
     "source-files/transcript_excerpts_2026-10-03.md": (TRANSCRIPT + " lines L33343, L33590-33591, L33634-33635, L33639, L33645", {"record_sha256": "per entry in file", "runtime_hash": None}),
+    "source-files/transcript_excerpts_followup_2026-10-05.md": (TRANSCRIPT + " lines L1, L227-228, L32420, L32424, L32480-32481, L32834, L32841; 789d504d-fccc-4c74-9d7b-d2cb1197e5a1.jsonl lines L114-115",
+                                                               {"record_sha256": "per entry in file", "runtime_hash": None}),
 }
 ROLE = [
+    ("source-files/q01_ENVIRONMENT_AT_ARCHIVE", "near_contemporaneous_record: Q01 environment snapshot 2026-10-03T22:08:16Z (53 min after the Harvard run)",
+     "Self-labelled 'CURRENT environment at archive time'; bridged to the run only by same WSL boot + no recorded installs (see followup-2026-10-05.md §3)."),
     ("source-files/training_logs/", "original_raw: training stdout log (contemporaneous)", "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."),
     ("source-files/hparams/", "original_raw: Lightning hparams.yaml per session (contemporaneous)", "Written by Lightning at session start; not hash-locked at the time."),
     ("source-files/launch_scripts/", "original_raw: launch/resume shell script", "Current bytes of the script file; execution record is the training log."),
@@ -56,6 +64,7 @@ for r, _, fs in os.walk(PKG):
                 break
         c = copied.get(rel)
         loc, origin = (c["source"], {"source_mtime_utc": c.get("source_mtime_utc"), "source_ctime_utc": c.get("source_ctime_utc"),
+                                     "recorded_observed_at_utc": c.get("recorded_observed_at_utc"),
                                      "runtime_hash": None}) if c else MANUAL.get(rel, (None, None))
         if rel.startswith("source-files/count_scripts/") and rel.endswith(".py"):
             lim = "Byte-equal to origin on 2026-10-05; mtime is an observation only, not proof these bytes ran at the recorded output."

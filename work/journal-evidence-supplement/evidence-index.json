@@ -1,12 +1,12 @@
 {
- "created_utc": "2026-10-05T09:29:52.141194+00:00",
+ "created_utc": "2026-10-05T09:57:44.273027+00:00",
  "package": "work/journal-evidence-supplement",
  "method_note": "Read-only. No checkpoint unpickled in this round (bytes hashed; pickle bytes searched for key strings). Earlier rounds (2026-10-04/05) read checkpoints with torch.load(weights_only=False); fields derived from those reads are labelled in the reports.",
  "files": [
   {
    "path": "README.md",
-   "sha256_now": "3a3d00859c299349e1f745b8861d42337821f4cb0bfb4c7e94b1a3316f0d5fac",
-   "bytes": 4070,
+   "sha256_now": "0d3b9bf3521011753c53cfa3072286c8953fb55a26efce8a37b9f7869d2358d9",
+   "bytes": 4927,
    "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
    "original_locator": null,
    "origin_recorded": null,
@@ -14,8 +14,17 @@
   },
   {
    "path": "counts-and-data-provenance.md",
-   "sha256_now": "da66f8ca76b4c59ae1f614ee35bab80cf0b8d137b1ce332f45f807f31066e4e5",
-   "bytes": 6628,
+   "sha256_now": "64ec2c4f5e0f29e4deb1e8cfa89f7b597f37057770031beeea358524733f6a07",
+   "bytes": 6932,
+   "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Synthesis; cite the underlying sources."
+  },
+  {
+   "path": "followup-2026-10-05.md",
+   "sha256_now": "182e16d289d0af64e8beb5160fb39451c95087096d00fb4bafbe65733219aa5c",
+   "bytes": 9617,
    "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
    "original_locator": null,
    "origin_recorded": null,
@@ -23,8 +32,8 @@
   },
   {
    "path": "gap-crosswalk.md",
-   "sha256_now": "bbd4771949a9b0261a54c95e0ce9d9cc3d6fa753fd1ed2594ff6d2a7f681c248",
-   "bytes": 7278,
+   "sha256_now": "854b187186ab663d0162da7ad4877cc43daf5ad98a9b61dd83034349c87babe9",
+   "bytes": 7823,
    "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
    "original_locator": null,
    "origin_recorded": null,
@@ -32,8 +41,8 @@
   },
   {
    "path": "missing-information.md",
-   "sha256_now": "5efeb86128315af73a74f7a7171d330b362042152fba19cb08a6b56639879919",
-   "bytes": 2526,
+   "sha256_now": "4060d185aede67284b3800554838c955630f44642613009598c506ece6c9e77e",
+   "bytes": 2950,
    "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
    "original_locator": null,
    "origin_recorded": null,
@@ -50,8 +59,8 @@
   },
   {
    "path": "runtime-metadata.md",
-   "sha256_now": "7de476cd48dd4487b48a2a39b6217a50440dda20be5510212d6d4e4e70ea0197",
-   "bytes": 5866,
+   "sha256_now": "a93d5c63a1bf519d11df933d229e72896d8335818273dade3038542ac48fcbe9",
+   "bytes": 7264,
    "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
    "original_locator": null,
    "origin_recorded": null,
@@ -59,8 +68,8 @@
   },
   {
    "path": "training-confounders.md",
-   "sha256_now": "18454b5c976aa168dc040d0cbe28e32271f5336834a3945cb3a742f01f38a939",
-   "bytes": 5191,
+   "sha256_now": "b80b0a538869479ec07fe778e55178b662facec1d067b58e5e25f07f50ed1818",
+   "bytes": 5547,
    "source_type": "report_this_round (Markdown synthesis; not primary evidence)",
    "original_locator": null,
    "origin_recorded": null,
@@ -70,6 +79,24 @@
    "path": "derived/copied_source_files.json",
    "sha256_now": "614fd07a992605191750cc9753a86cde2f42f385b036c5d6d19209a942c2cc9e",
    "bytes": 8250,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/environment_bracketing.json",
+   "sha256_now": "c1b42c643f0fcba10b2630fc761c8384b4a1f8e0f149a1b96f65a68725c02f18",
+   "bytes": 6861,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/followup_copied_files.json",
+   "sha256_now": "d6f6ee22a706e34bbc40b3d158be2ba2c5b5cf699b86777de45045813dffbab1",
+   "bytes": 481,
    "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
    "original_locator": null,
    "origin_recorded": null,
@@ -103,6 +130,24 @@
    "limits": "Derived; see generating script."
   },
   {
+   "path": "derived/mrd_window_all_checkpoints_static.json",
+   "sha256_now": "bea3f2129b46c87772bca399434a242419458c7bd0a2d2a92ab439fe90da1079",
+   "bytes": 52767,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
+   "path": "derived/mrd_window_git_history.json",
+   "sha256_now": "5e78226ccb4faa493f032ee2813153e0120f830aaa4f95ca4f5272ebe3a97f5a",
+   "bytes": 1814,
+   "source_type": "recomputed_this_round: derived from sources by scripts/collect_supplement.py",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Derived; see generating script."
+  },
+  {
    "path": "derived/training_log_events.json",
    "sha256_now": "569931cf827c96d9665ec68d795de205d7b8cda2ecff1e4f2e5c7375e7c8aeb4",
    "bytes": 3231,
@@ -122,8 +167,17 @@
   },
   {
    "path": "scripts/build_index.py",
-   "sha256_now": "cf0550da44add55d4f3c071fd3cd676b626e250933dd703ccc15d7c094f80be5",
-   "bytes": 8034,
+   "sha256_now": "23bb7b454270a5467c249a3d7aff3351d00e98f55e9b1cd0fd0565b08a2ca729",
+   "bytes": 8868,
+   "source_type": "script_this_round",
+   "original_locator": null,
+   "origin_recorded": null,
+   "limits": "Read-only collection/indexing."
+  },
+  {
+   "path": "scripts/collect_followup.py",
+   "sha256_now": "d5b17808522f7030874a04c066bb38648feb71c993e92231313bc8e3f732ef5f",
+   "bytes": 10312,
    "source_type": "script_this_round",
    "original_locator": null,
    "origin_recorded": null,
@@ -139,11 +193,37 @@
    "limits": "Read-only collection/indexing."
   },
   {
+   "path": "source-files/q01_ENVIRONMENT_AT_ARCHIVE_2026-10-03T220816Z.json",
+   "sha256_now": "089893c538a5564e7f3beaa92f780714c127fbd1db31d41fb03aae80078c737d",
+   "bytes": 31565,
+   "source_type": "near_contemporaneous_record: Q01 environment snapshot 2026-10-03T22:08:16Z (53 min after the Harvard run)",
+   "original_locator": "WSL:/home/capstone/paper_evidence/q01_2026-10-03T220747Z/ENVIRONMENT_AT_ARCHIVE.json",
+   "origin_recorded": {
+    "source_mtime_utc": "2026-10-03T22:08:22.223988+00:00",
+    "source_ctime_utc": null,
+    "recorded_observed_at_utc": "2026-10-03T22:08:16.182264+00:00",
+    "runtime_hash": null
+   },
+   "limits": "Self-labelled 'CURRENT environment at archive time'; bridged to the run only by same WSL boot + no recorded installs (see followup-2026-10-05.md §3)."
+  },
+  {
    "path": "source-files/transcript_excerpts_2026-10-03.md",
    "sha256_now": "2a2b266eed6c50f45c51b68ac9a9af4e584cfdc8b25edef79c890ac0b0db213b",
    "bytes": 4553,
    "source_type": "transcript_record: verbatim tool_use/tool_result",
    "original_locator": "C:/Users/duyng/.claude/projects/c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl lines L33343, L33590-33591, L33634-33635, L33639, L33645",
+   "origin_recorded": {
+    "record_sha256": "per entry in file",
+    "runtime_hash": null
+   },
+   "limits": "Transcript file itself not included (growing)."
+  },
+  {
+   "path": "source-files/transcript_excerpts_followup_2026-10-05.md",
+   "sha256_now": "f364c681bed35792f9812a02556711edaee6a1586fe5b9e239f524756ba34a9f",
+   "bytes": 6546,
+   "source_type": "transcript_record: verbatim tool_use/tool_result",
+   "original_locator": "C:/Users/duyng/.claude/projects/c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl lines L1, L227-228, L32420, L32424, L32480-32481, L32834, L32841; 789d504d-fccc-4c74-9d7b-d2cb1197e5a1.jsonl lines L114-115",
    "origin_recorded": {
     "record_sha256": "per entry in file",
     "runtime_hash": null
@@ -210,6 +290,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-26T17:44:44.696579+00:00",
     "source_ctime_utc": "2026-08-26T17:44:44.696579+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -223,6 +304,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-27T03:59:54.061899+00:00",
     "source_ctime_utc": "2026-08-27T03:59:54.061899+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -236,6 +318,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-31T21:08:39.798170+00:00",
     "source_ctime_utc": "2026-08-31T21:08:39.798170+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -249,6 +332,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-10T18:42:14.745107+00:00",
     "source_ctime_utc": "2026-09-10T18:42:14.745107+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -262,6 +346,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-12T21:03:29.713916+00:00",
     "source_ctime_utc": "2026-09-12T21:03:29.713916+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -275,6 +360,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-16T03:22:29.644459+00:00",
     "source_ctime_utc": "2026-09-16T03:22:29.644459+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -288,6 +374,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-23T16:56:10.598467+00:00",
     "source_ctime_utc": "2026-09-23T16:56:10.598467+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -301,6 +388,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-28T12:44:21.858691+00:00",
     "source_ctime_utc": "2026-09-28T12:44:21.858691+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -314,6 +402,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-29T15:34:01.707035+00:00",
     "source_ctime_utc": "2026-09-29T15:34:01.707035+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Written by Lightning at session start; not hash-locked at the time."
@@ -327,6 +416,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-26T17:44:33.897448+00:00",
     "source_ctime_utc": "2026-08-26T17:44:33.897448+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Current bytes of the script file; execution record is the training log."
@@ -340,6 +430,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-27T03:59:44.749915+00:00",
     "source_ctime_utc": "2026-08-27T03:59:44.749915+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Current bytes of the script file; execution record is the training log."
@@ -353,6 +444,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-20T04:29:49.661585+00:00",
     "source_ctime_utc": "2026-08-20T04:29:49.661585+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Describes the CURRENT install, not the historical run."
@@ -366,6 +458,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-24T14:19:59.107533+00:00",
     "source_ctime_utc": "2026-08-24T14:19:59.107533+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Describes the CURRENT install, not the historical run."
@@ -379,6 +472,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-08-24T14:19:59.139611+00:00",
     "source_ctime_utc": "2026-08-24T14:19:59.139611+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Describes the CURRENT install, not the historical run."
@@ -392,6 +486,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-02T21:31:54.292449+00:00",
     "source_ctime_utc": "2026-09-02T21:31:54.292449+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
@@ -405,6 +500,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-14T16:42:19.550210+00:00",
     "source_ctime_utc": "2026-09-14T16:42:19.550210+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
@@ -418,6 +514,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-17T23:06:34.965264+00:00",
     "source_ctime_utc": "2026-09-17T23:06:34.965264+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
@@ -431,6 +528,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-12T14:55:38.912563+00:00",
     "source_ctime_utc": "2026-09-12T14:55:38.912563+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
@@ -444,6 +542,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-28T12:37:45.233422+00:00",
     "source_ctime_utc": "2026-09-28T12:37:45.233422+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
@@ -457,6 +556,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-29T07:53:18.468843+00:00",
     "source_ctime_utc": "2026-09-29T07:53:18.468843+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."
@@ -470,6 +570,7 @@
    "origin_recorded": {
     "source_mtime_utc": "2026-09-30T04:54:18.084214+00:00",
     "source_ctime_utc": "2026-09-30T04:54:18.084214+00:00",
+    "recorded_observed_at_utc": null,
     "runtime_hash": null
    },
    "limits": "Copied bytes; mtime/ctime of source recorded; no runtime hash existed."

@@ -1,0 +1,71 @@
+{
+ "wsl_boot_utc_from_proc_stat_btime": "2026-09-29T15:32:21Z",
+ "observed_utc": "2026-10-05T09:54:25.359541+00:00",
+ "transcript_files_scanned": 24,
+ "earliest_record_overall": "2026-07-28T10:43:49.410Z",
+ "earliest_record_per_file": {
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl": "2026-07-28T10:43:49.410Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a89f7043e5fbfc742.jsonl": "2026-07-28T10:45:35.312Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a1da17d128920ac59.jsonl": "2026-07-28T10:45:48.667Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a1166d4f4d8663722.jsonl": "2026-07-28T10:58:30.796Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project-vnni-test-package/cec71ce0-ed64-419c-9187-7c9940ef2cb5.jsonl": "2026-08-23T10:21:11.398Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a8a93b9618f1e26e2.jsonl": "2026-08-24T13:59:08.279Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a1becfcb9a35e3ffe.jsonl": "2026-08-24T14:06:42.565Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-aca48f9191bcd3f4d.jsonl": "2026-08-24T14:09:38.039Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a2b03afd338ecfe54.jsonl": "2026-08-24T14:14:00.761Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a8b60729f5fa22c4b.jsonl": "2026-08-24T14:49:29.603Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a24408641214d63a7.jsonl": "2026-08-25T17:38:53.228Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-ab7473715bca74425.jsonl": "2026-08-26T08:33:23.086Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a7b0a3b894807dcef.jsonl": "2026-09-08T11:41:22.313Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a817f892cff99e57a.jsonl": "2026-09-08T11:41:38.526Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-a36e31db2359ccac4.jsonl": "2026-09-08T11:41:53.775Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project-BanhmiTTS/0a693b3e-2f01-468f-9c37-8621f84dd22e.jsonl": "2026-09-11T07:39:53.345Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project-EdgeTTS/4a6b9dd9-e9e7-44f7-aaa4-e9343c088c58.jsonl": "2026-09-11T07:45:23.876Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/e735f766-5eed-4505-86cd-77ec3a53ef24/subagents/agent-ab238a72ad66898ac.jsonl": "2026-09-11T08:04:31.640Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/18f5b728-e92a-4cca-bf67-e93f55731469.jsonl": "2026-09-19T14:12:00.371Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/b2dc4e80-bcfe-428b-85c4-baa27b8a8b98.jsonl": "2026-09-20T08:54:02.560Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project-BanhmiTTS/10784461-b792-4677-8b1b-43e180162d81.jsonl": "2026-09-28T12:54:41.635Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project-FPT-TTS-Scratch/ca86cda5-957a-42d0-b0f5-60f27bfdebec.jsonl": "2026-09-28T13:50:11.564Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project-piper-tts-enhance-paper-main/b2543198-2454-4c5f-8e6c-ecee3daab53f.jsonl": "2026-09-28T14:12:58.975Z",
+  "c--Users-duyng-OneDrive-Documents-Repository-FPT-Graduation-Project/789d504d-fccc-4c74-9d7b-d2cb1197e5a1.jsonl": "2026-10-01T07:40:18.175Z"
+ },
+ "install_commands_between_boot_and_q01_archive": [
+  {
+   "file": "e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl",
+   "line": 32416,
+   "timestamp": "2026-09-30T19:41:52.987Z",
+   "command_head": "wsl -e bash -lc \"\n/home/capstone/env/bin/python3.10 -m venv /home/capstone/piper_env\n/home/capstone/piper_env/bin/python -m pip install --upgrade pip -q\necho 'venv created'\n/home/capstone/piper_env/bin/python --version\n\"\n"
+  },
+  {
+   "file": "e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl",
+   "line": 32420,
+   "timestamp": "2026-09-30T19:42:07.928Z",
+   "command_head": "wsl -e bash -lc \"\n/home/capstone/piper_env/bin/python -m pip install -q 'torch>=1.11.0,<2' --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -15\n\"\n"
+  },
+  {
+   "file": "e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl",
+   "line": 32427,
+   "timestamp": "2026-09-30T19:42:26.329Z",
+   "command_head": "wsl -e bash -lc \"\n/home/capstone/piper_env/bin/python -m pip install -q 'pytorch-lightning~=1.7.0' 'cython>=0.29.0,<1' 'numpy>=1.19.0,<1.24' 'librosa>=0.9.2,<1' 2>&1 | tail -20\necho '--- done ---'\n/home/capstone/piper_env/bin/python -c 'imp"
+  },
+  {
+   "file": "e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl",
+   "line": 32437,
+   "timestamp": "2026-09-30T19:42:36.129Z",
+   "command_head": "wsl -e bash -lc \"\n/home/capstone/piper_env/bin/python -m pip install -q 'pip<24.1'\n/home/capstone/piper_env/bin/python -m pip --version\n/home/capstone/piper_env/bin/python -m pip install -q 'pytorch-lightning~=1.7.0' 2>&1 | tail -20\necho '-"
+  },
+  {
+   "file": "e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl",
+   "line": 32441,
+   "timestamp": "2026-09-30T19:43:49.462Z",
+   "command_head": "wsl -e bash -lc \"\n/home/capstone/env/bin/python -m pip index versions torchmetrics 2>&1 | head -3 || true\n/home/capstone/piper_env/bin/python -m pip install -q 'torchmetrics<0.11' 2>&1 | tail -15\n/home/capstone/piper_env/bin/python -c 'impo"
+  },
+  {
+   "file": "e735f766-5eed-4505-86cd-77ec3a53ef24.jsonl",
+   "line": 32445,
+   "timestamp": "2026-09-30T19:44:01.971Z",
+   "command_head": "wsl -e bash -lc \"\n/home/capstone/piper_env/bin/python -m pip install -q 'cython>=0.29.0,<1' 'numpy>=1.19.0,<1.24' 'librosa>=0.9.2,<1' 2>&1 | tail -15\necho '--- build monotonic_align ---'\ncd '/mnt/c/Users/duyng/OneDrive/Documents/Repository/"
+  }
+ ],
+ "limits": "Only commands issued through recorded Claude Code sessions are visible. Commands typed in a separate terminal are not. The boot time is read now (2026-10-05); a boot time earlier than the Harvard run means the WSL VM was not restarted between the run and now."
+}
